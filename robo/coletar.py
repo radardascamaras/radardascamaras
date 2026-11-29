@@ -83,9 +83,34 @@ def go_wpapi(v):
                 achados.append((f'{mm.group(1)}/20{mm.group(2)}', f'Acórdão-Consulta n. {mm.group(1)}/20{mm.group(2)}', u))
     return achados
 
-METODOS = {'mg_seq': mg_seq, 'es_seq': es_seq, 'sp_lista': sp_lista, 'go_wpapi': go_wpapi}
+def es_prejulgados(v):
+    achados = []
+    for pg in ('prejulgado', 'sumula-de-jurisprudencia'):
+        _, html = curl(f'https://www.tcees.tc.br/jurisprudencia/{pg}/')
+        for u in sorted(set(re.findall(r'href="([^"]+\.pdf)"', html, re.I))):
+            m = re.search(r'(PREJULGADO|S%C3%9AMULA|SÚMULA)-N[^-]*-0*(\d+)', u, re.I)
+            if m and u not in v['TCE-ES-jurisprudencia']['urls']:
+                tipo = 'Prejulgado' if m.group(1).upper().startswith('P') else 'Súmula'
+                achados.append((('pre' if tipo == 'Prejulgado' else 'sum') + m.group(2), f'{tipo} n. {m.group(2)}', u))
+    return achados
+
+def sp_sumulas(v):
+    n = v['TCE-SP-sumulas']['ultimo'] + 1; achados = []
+    while True:
+        u = f'https://www.tce.sp.gov.br/legislacao/resolucao/resolucao-052019/sumula-{n}'
+        cod, html = curl(u)
+        if cod != '200' or f'SÚMULA Nº {n}' not in html: break
+        achados.append((f'sum{n}', f'Súmula n. {n}', u)); n += 1
+    return achados
+
+METODOS = {'es_prejulgados': es_prejulgados, 'sp_sumulas': sp_sumulas, 'mg_seq': mg_seq, 'es_seq': es_seq, 'sp_lista': sp_lista, 'go_wpapi': go_wpapi}
 
 def texto(arq):
+    if arq.endswith('.html'):
+        import html as H
+        t = open(arq, encoding='utf-8', errors='ignore').read()
+        t = re.sub(r'<script.*?</script>|<style.*?</style>', '', t, flags=re.S)
+        return H.unescape(re.sub(r'<(br|p|div|li|h\d)[^>]*>', '\n\n', re.sub(r'</?(span|a|strong|em|b|i)[^>]*>', '', t))).replace('\r', '')
     if arq.endswith('.docx'):
         import docx
         return '\n'.join(p.text for p in docx.Document(arq).paragraphs)
@@ -104,8 +129,10 @@ def main():
         for t in rel['tribunais']:
             for n in t['novos']:
                 if n['http'] != '200': continue
-                s = t['sigla']
-                if s == 'TCM-GO': v[s]['urls'].append(n['url'])
+                s = t['sigla']; met = n.get('metodo', t['metodo'])
+                if met == 'go_wpapi': v['TCM-GO']['urls'].append(n['url'])
+                elif met == 'es_prejulgados': v['TCE-ES-jurisprudencia']['urls'].append(n['url'])
+                elif met == 'sp_sumulas': v['TCE-SP-sumulas']['ultimo'] = max(v['TCE-SP-sumulas']['ultimo'], int(n['id'][3:]))
                 elif s in v: v[s]['ultimo'] = max(v[s]['ultimo'], int(n['id']))
         salvar_vistos(v); print('vistos.json atualizado'); return
     os.makedirs(SAIDA, exist_ok=True)
@@ -117,10 +144,12 @@ def main():
                 'acesso': 'ok' if cod.startswith(('2', '3')) else ('recusado pelo site' if cod in ('401', '403') else 'bloqueado/sem resposta'),
                 'novos': []}
         if t.get('dica'): item['dica'] = t['dica']
-        if item['acesso'] == 'ok' and t['metodo'] in METODOS:
+        mets = t['metodo'] if isinstance(t['metodo'], list) else [t['metodo']]
+        if item['acesso'] == 'ok':
+          for met in [m for m in mets if m in METODOS]:
             try:
-                for ident, nome, url in METODOS[t['metodo']](v):
-                    ext = '.docx' if url.lower().endswith('.docx') else '.pdf'
+                for ident, nome, url in METODOS[met](v):
+                    ext = '.docx' if url.lower().endswith('.docx') else ('.pdf' if url.lower().endswith('.pdf') else '.html')
                     base = os.path.join(SAIDA, f"{t['sigla']}_{re.sub(r'[^0-9A-Za-z]+', '-', ident)}")
                     c, _ = curl(url, saida=base + ext, t=120)
                     n, tr = (0, '')
@@ -128,7 +157,7 @@ def main():
                         tx = texto(base + ext); n, tr = trechos(tx)
                         open(base + '.txt', 'w', encoding='utf-8').write(tx)
                         open(base + '.camaras.txt', 'w', encoding='utf-8').write(tr)
-                    item['novos'].append({'id': ident, 'fonte': nome, 'url': url, 'http': c,
+                    item['novos'].append({'metodo': met, 'id': ident, 'fonte': nome, 'url': url, 'http': c,
                                           'trechos_camara': n, 'arquivo_texto': base + '.txt',
                                           'arquivo_trechos': base + '.camaras.txt'})
             except Exception as ex:

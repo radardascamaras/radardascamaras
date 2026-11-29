@@ -1,35 +1,174 @@
 [
- {"sigla":"TCE-ES","metodo":"es_seq","home":"https://www.tcees.tc.br/"},
- {"sigla":"TCE-MG","metodo":"mg_seq","home":"https://www.tce.mg.gov.br/"},
- {"sigla":"TCE-SP","metodo":"sp_lista","home":"https://www.tce.sp.gov.br/boletim-de-jurisprudencia/publicacoes"},
- {"sigla":"TCM-GO","metodo":"go_wpapi","home":"https://www.tcmgo.tc.br/"},
- {"sigla":"TCE-PR","metodo":"manual","home":"https://www.tce.pr.gov.br/","dica":"Boletim Informativo de Jurisprudência (BJ), arquivos .docx em www.tce.pr.gov.br/data/files/...; procurar o próximo número por busca na web"},
- {"sigla":"TCE-SC","metodo":"manual","home":"https://www.tcesc.tc.br/"},
- {"sigla":"TCE-RS","metodo":"manual","home":"https://tcers.tc.br/"},
- {"sigla":"TCM-BA","metodo":"manual","home":"https://www.tcm.ba.gov.br/"},
- {"sigla":"TCE-BA","metodo":"manual","home":"https://www.tce.ba.gov.br/"},
- {"sigla":"TCE-RJ","metodo":"manual","home":"https://www.tce.rj.gov.br/"},
- {"sigla":"TCM-RJ","metodo":"manual","home":"https://www.tcm.rj.gov.br/"},
- {"sigla":"TCM-SP","metodo":"manual","home":"https://portal.tcm.sp.gov.br/"},
- {"sigla":"TCE-PA","metodo":"manual","home":"https://www.tce.pa.gov.br/"},
- {"sigla":"TCM-PA","metodo":"manual","home":"https://www.tcm.pa.gov.br/"},
- {"sigla":"TCE-GO","metodo":"manual","home":"https://www.tce.go.gov.br/"},
- {"sigla":"TCE-MS","metodo":"manual","home":"https://www.tce.ms.gov.br/"},
- {"sigla":"TCE-MT","metodo":"manual","home":"https://www.tce.mt.gov.br/"},
- {"sigla":"TCE-CE","metodo":"manual","home":"https://www.tce.ce.gov.br/"},
- {"sigla":"TCE-PE","metodo":"manual","home":"https://www.tce.pe.gov.br/"},
- {"sigla":"TCE-PB","metodo":"manual","home":"https://www.tce.pb.gov.br/"},
- {"sigla":"TCE-RN","metodo":"manual","home":"https://www.tce.rn.gov.br/"},
- {"sigla":"TCE-AL","metodo":"manual","home":"https://www.tce.al.gov.br/"},
- {"sigla":"TCE-SE","metodo":"manual","home":"https://www.tce.se.gov.br/"},
- {"sigla":"TCE-PI","metodo":"manual","home":"https://www.tcepi.tc.br/"},
- {"sigla":"TCE-MA","metodo":"manual","home":"https://www.tce.ma.gov.br/"},
- {"sigla":"TCE-TO","metodo":"manual","home":"https://www.tce.to.gov.br/"},
- {"sigla":"TCE-AM","metodo":"manual","home":"https://www2.tce.am.gov.br/"},
- {"sigla":"TCE-RO","metodo":"manual","home":"https://www.tce.ro.gov.br/"},
- {"sigla":"TCE-AC","metodo":"manual","home":"https://www.tce.ac.gov.br/"},
- {"sigla":"TCE-AP","metodo":"manual","home":"https://www.tce.ap.gov.br/"},
- {"sigla":"TCE-RR","metodo":"manual","home":"https://www.tce.rr.gov.br/"},
- {"sigla":"TCDF","metodo":"manual","home":"https://www.tc.df.gov.br/"},
- {"sigla":"TCU","metodo":"manual","home":"https://portal.tcu.gov.br/"}
+ {
+  "sigla": "TCE-ES",
+  "metodo": [
+   "es_seq",
+   "es_prejulgados"
+  ],
+  "home": "https://www.tcees.tc.br/"
+ },
+ {
+  "sigla": "TCE-MG",
+  "metodo": "mg_seq",
+  "home": "https://www.tce.mg.gov.br/"
+ },
+ {
+  "sigla": "TCE-SP",
+  "metodo": [
+   "sp_lista",
+   "sp_sumulas"
+  ],
+  "home": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia/publicacoes"
+ },
+ {
+  "sigla": "TCM-GO",
+  "metodo": "go_wpapi",
+  "home": "https://www.tcmgo.tc.br/"
+ },
+ {
+  "sigla": "TCE-PR",
+  "metodo": "manual",
+  "home": "https://www.tce.pr.gov.br/",
+  "dica": "Boletim Informativo de Jurisprudência (BJ), arquivos .docx em www.tce.pr.gov.br/data/files/...; procurar o próximo número por busca na web"
+ },
+ {
+  "sigla": "TCE-SC",
+  "metodo": "manual",
+  "home": "https://www.tcesc.tc.br/"
+ },
+ {
+  "sigla": "TCE-RS",
+  "metodo": "manual",
+  "home": "https://tcers.tc.br/"
+ },
+ {
+  "sigla": "TCM-BA",
+  "metodo": "manual",
+  "home": "https://www.tcm.ba.gov.br/"
+ },
+ {
+  "sigla": "TCE-BA",
+  "metodo": "manual",
+  "home": "https://www.tce.ba.gov.br/"
+ },
+ {
+  "sigla": "TCE-RJ",
+  "metodo": "manual",
+  "home": "https://www.tce.rj.gov.br/"
+ },
+ {
+  "sigla": "TCM-RJ",
+  "metodo": "manual",
+  "home": "https://www.tcm.rj.gov.br/"
+ },
+ {
+  "sigla": "TCM-SP",
+  "metodo": "manual",
+  "home": "https://portal.tcm.sp.gov.br/"
+ },
+ {
+  "sigla": "TCE-PA",
+  "metodo": "manual",
+  "home": "https://www.tce.pa.gov.br/"
+ },
+ {
+  "sigla": "TCM-PA",
+  "metodo": "manual",
+  "home": "https://www.tcm.pa.gov.br/"
+ },
+ {
+  "sigla": "TCE-GO",
+  "metodo": "manual",
+  "home": "https://www.tce.go.gov.br/"
+ },
+ {
+  "sigla": "TCE-MS",
+  "metodo": "manual",
+  "home": "https://www.tce.ms.gov.br/"
+ },
+ {
+  "sigla": "TCE-MT",
+  "metodo": "manual",
+  "home": "https://www.tce.mt.gov.br/"
+ },
+ {
+  "sigla": "TCE-CE",
+  "metodo": "manual",
+  "home": "https://www.tce.ce.gov.br/"
+ },
+ {
+  "sigla": "TCE-PE",
+  "metodo": "manual",
+  "home": "https://www.tce.pe.gov.br/"
+ },
+ {
+  "sigla": "TCE-PB",
+  "metodo": "manual",
+  "home": "https://www.tce.pb.gov.br/"
+ },
+ {
+  "sigla": "TCE-RN",
+  "metodo": "manual",
+  "home": "https://www.tce.rn.gov.br/"
+ },
+ {
+  "sigla": "TCE-AL",
+  "metodo": "manual",
+  "home": "https://www.tce.al.gov.br/"
+ },
+ {
+  "sigla": "TCE-SE",
+  "metodo": "manual",
+  "home": "https://www.tce.se.gov.br/"
+ },
+ {
+  "sigla": "TCE-PI",
+  "metodo": "manual",
+  "home": "https://www.tcepi.tc.br/"
+ },
+ {
+  "sigla": "TCE-MA",
+  "metodo": "manual",
+  "home": "https://www.tce.ma.gov.br/"
+ },
+ {
+  "sigla": "TCE-TO",
+  "metodo": "manual",
+  "home": "https://www.tce.to.gov.br/"
+ },
+ {
+  "sigla": "TCE-AM",
+  "metodo": "manual",
+  "home": "https://www2.tce.am.gov.br/"
+ },
+ {
+  "sigla": "TCE-RO",
+  "metodo": "manual",
+  "home": "https://www.tce.ro.gov.br/"
+ },
+ {
+  "sigla": "TCE-AC",
+  "metodo": "manual",
+  "home": "https://www.tce.ac.gov.br/"
+ },
+ {
+  "sigla": "TCE-AP",
+  "metodo": "manual",
+  "home": "https://www.tce.ap.gov.br/"
+ },
+ {
+  "sigla": "TCE-RR",
+  "metodo": "manual",
+  "home": "https://www.tce.rr.gov.br/"
+ },
+ {
+  "sigla": "TCDF",
+  "metodo": "manual",
+  "home": "https://www.tc.df.gov.br/"
+ },
+ {
+  "sigla": "TCU",
+  "metodo": "manual",
+  "home": "https://portal.tcu.gov.br/"
+ }
 ]

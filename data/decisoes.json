@@ -970,8 +970,617 @@
    "verbas-indenizatorias",
    "pessoal"
   ],
-  "escopo": "aplicavel",
+  "escopo": "especifica",
   "fonte": "Informativo de Jurisprudência n. 331",
   "fonte_url": "https://www.tce.mg.gov.br/IMG/InformativoJurisprudencia/IJ%20331.pdf"
+ },
+ {
+  "processo": "TC-2280/2012",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-009-remuneracao-servidores-lei",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 009",
+  "orgao": "Plenário",
+  "relator": "Marco Antonio da Silva (em substituição)",
+  "data": "2016-07-26",
+  "titulo": "A câmara pode fixar ou alterar a remuneração de seus servidores por resolução?",
+  "tese": "Não. O TCE-ES negou validade a dispositivo de resolução da câmara que tratava da remuneração de servidores, porque a remuneração dos servidores públicos só pode ser fixada ou alterada por lei específica (art. 37, X, da CF). A competência para dispor sobre a organização da câmara não dispensa a lei para fixar remuneração.",
+  "contexto": "Prestação de contas anual da Câmara de Cachoeiro de Itapemirim (Resolução 14/94). Decisão: Acórdão TC-743/2016.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Prejulgado n. 009",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/2018/01/PREJULGADO-Nº-009.pdf"
+ },
+ {
+  "processo": "TC-1347/2017",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-021-13-vereadores-lei",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 021",
+  "orgao": "Plenário",
+  "relator": "Sebastião Carlos Ranna de Macedo",
+  "data": "2017-08-01",
+  "titulo": "O 13º dos vereadores pode ser instituído por resolução da câmara?",
+  "tese": "Não, segundo este prejulgado. O TCE-ES negou validade a resolução da câmara que previa o pagamento de décimo terceiro aos vereadores, por violação ao princípio da reserva legal: a vantagem deve ser prevista em lei específica.",
+  "contexto": "Tomada de contas especial envolvendo resolução da Câmara Municipal de Cachoeiro de Itapemirim (Resolução 190/2008). Decisão: Acórdão TC-962/2017.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 021",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/2018/01/PREJULGADO-Nº-021.pdf"
+ },
+ {
+  "processo": "TC-3570/2010",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-022-fixacao-subsidio-ultima-sessao",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 022",
+  "orgao": "Plenário",
+  "relator": "João Luiz Cotta Lovatti (conselheiro substituto)",
+  "data": "2017-08-08",
+  "titulo": "A Lei Orgânica pode permitir fixar o subsídio dos vereadores até a última sessão legislativa?",
+  "tese": "Não. O TCE-ES negou validade à expressão \"até a última sessão legislativa\" da Lei Orgânica e à lei de fixação dela decorrente, por ofensa à regra da anterioridade do art. 29, VI, da CF e aos princípios do art. 37.",
+  "contexto": "Tomada de contas especial sobre a Lei Orgânica do Município da Serra e a Lei 3.296/2008. Decisão: Acórdão TC-1011/2017.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 022",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/2018/01/PREJULGADO-Nº-022.pdf"
+ },
+ {
+  "processo": "TC-02173/2012-6",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-048-13-vereadores-anterioridade",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 048",
+  "orgao": "Plenário",
+  "relator": "Domingos Augusto Taufner",
+  "data": "2019-03-26",
+  "titulo": "Lei que cria o 13º dos vereadores pode valer na mesma legislatura?",
+  "tese": "Não. O TCE-ES negou validade ao dispositivo de vigência imediata de lei municipal que permitia pagar décimo terceiro aos vereadores na própria legislatura, sem observar o princípio da anterioridade do art. 29 da CF.",
+  "contexto": "Prestação de contas anual de ordenador envolvendo a Lei 464/2009 de Governador Lindenberg. Decisão: Acórdão TC-00308/2019-8.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 048",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-Nº-048.pdf"
+ },
+ {
+  "processo": "TC-04859/2017-1",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-052-verba-presidente-camara",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 052",
+  "orgao": "Plenário",
+  "relator": "Sebastião Carlos Ranna de Macedo",
+  "data": "2019-07-30",
+  "titulo": "O presidente da câmara pode receber verba indenizatória pela presidência?",
+  "tese": "Não, nos moldes analisados. O TCE-ES negou validade à lei municipal que previa pagamento de verba indenizatória ao presidente da Câmara, por desconformidade com o art. 39, § 4º, da CF, que exige subsídio em parcela única, vedado o acréscimo de gratificação, adicional, verba de representação ou outra espécie remuneratória.",
+  "contexto": "Prestação de contas anual de ordenador envolvendo a Lei 6.671/2012 de Cachoeiro de Itapemirim. Decisão: Acórdão TC-00925/2019-1.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "verbas-indenizatorias"
+  ],
+  "fonte": "Prejulgado n. 052",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-Nº-052.pdf"
+ },
+ {
+  "processo": "TC-03517/2018-4",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-055-subsidio-anterioridade",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 055",
+  "orgao": "Plenário",
+  "relator": "Rodrigo Coelho do Carmo",
+  "data": "2019-09-10",
+  "titulo": "Lei de subsídio dos vereadores aprovada no fim da legislatura respeita a anterioridade?",
+  "tese": "Não, no caso analisado. O TCE-ES negou validade à lei de subsídio dos vereadores editada em dezembro, ao fim da legislatura, por violar o princípio da anterioridade (art. 29, VI, da CF), em linha com a IN TC-26/2010 e os Pareceres em Consulta TC-001/2018, 022/2017 e 025/2017.",
+  "contexto": "Prestação de contas anual de ordenador envolvendo a Lei 1.912/2016 de Marataízes. Decisão: Acórdão TC-01192/2019-1.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 055",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-Nº-055.pdf"
+ },
+ {
+  "processo": "TC-03533/2018-3",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-057-reajuste-vereadores-revisao-geral",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 057",
+  "orgao": "Plenário",
+  "relator": "Sebastião Carlos Ranna de Macedo",
+  "data": "2019-11-19",
+  "titulo": "Vereadores podem ter reajuste de subsídio fora da revisão geral anual?",
+  "tese": "Não. O TCE-ES negou validade a leis que concederam reajuste aos vereadores durante a legislatura em desacordo com o art. 37, X, da CF. O art. 37, X, admite alteração apenas por lei específica, com revisão geral anual sempre na mesma data e sem distinção de índices.",
+  "contexto": "Prestação de contas anual da Câmara Municipal de São Domingos do Norte (Leis 859/2017 e 883/2017). Decisão: Acórdão TC-01544/2019-1.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 057",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-Nº-057.pdf"
+ },
+ {
+  "processo": "TC-08512/2019-9",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-058-reposicao-subsidio",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 058",
+  "orgao": "Plenário",
+  "relator": "Domingos Augusto Taufner",
+  "data": "2019-12-03",
+  "titulo": "Lei de \"reposição\" do subsídio dos vereadores é válida?",
+  "tese": "Não, quando desrespeita o art. 37, X, da CF. O TCE-ES negou validade à lei que concedeu reposição nos subsídios dos vereadores, modulando os efeitos a partir do Parecer em Consulta 13/2017. A decisão foi depois reiterada em relação a nova lei do mesmo município (Prejulgados 070 e 074).",
+  "contexto": "Prestação de contas anual da Câmara Municipal de Alfredo Chaves (Lei 609/2017). Decisão: Acórdão TC-01645/2019-8.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 058",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-Nº-058.pdf"
+ },
+ {
+  "processo": "TC-12032/2019-2",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-062-teto-subsidio-29-vi",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 062",
+  "orgao": "Plenário",
+  "relator": "Rodrigo Coelho do Carmo",
+  "data": "2020-07-16",
+  "titulo": "O subsídio dos vereadores pode passar do teto do art. 29, VI, da CF?",
+  "tese": "Não. O TCE-ES negou validade a dispositivo de lei municipal por confronto com o art. 29, VI, \"b\", da CF, que limita o subsídio dos vereadores, nos municípios de 10.001 a 50.000 habitantes, a 30% do subsídio dos deputados estaduais.",
+  "contexto": "Tomada de contas especial envolvendo a Lei 1.061/2009 de Pancas. Decisão: Acórdão TC-00533/2020-4.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 062",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-No-062.pdf"
+ },
+ {
+  "processo": "TC-16518/2019-3",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-069-remuneracao-assessoria-juridica",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 069",
+  "orgao": "Plenário",
+  "relator": "Rodrigo Coelho do Carmo",
+  "data": "2021-07-22",
+  "titulo": "A remuneração da assessoria jurídica da câmara pode ser fixada por resolução?",
+  "tese": "Não. O TCE-ES negou validade a resolução da câmara sobre a remuneração dos cargos de assessoria jurídica e fixou regime de transição de até 12 meses para que a câmara aprove lei em sentido estrito sobre o tema.",
+  "contexto": "Representação envolvendo a Resolução 06/2019 da Câmara Municipal de Barra de São Francisco. Decisão: Acórdão TC-00922/2021-5.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Prejulgado n. 069",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-No-069.pdf"
+ },
+ {
+  "processo": "TC-05419/2020-6",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-077-abono-natalino-vereadores",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 077",
+  "orgao": "Plenário",
+  "relator": "Rodrigo Coelho do Carmo",
+  "data": "2022-11-10",
+  "titulo": "Abono natalino a vereadores pode ser concedido por resolução da câmara?",
+  "tese": "Não. O TCE-ES negou validade a resoluções que concederam abono natalino aos vereadores, por desacordo com o art. 37, X, da CF, com nulidade das normas no caso concreto e efeitos modulados a partir do acórdão.",
+  "contexto": "Denúncia envolvendo resoluções da Câmara Municipal de São Mateus (2017 a 2019). Decisão: Acórdão TC-01384/2022-1.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Prejulgado n. 077",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-No-077.pdf"
+ },
+ {
+  "processo": "TC-06327/2019-6",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcees-prejulgado-079-procurador-legislativo-experiencia",
+  "tribunal": "TCE-ES",
+  "tipo": "Prejulgado (incidente de inconstitucionalidade)",
+  "numero": "Prejulgado 079",
+  "orgao": "Plenário",
+  "relator": "Márcia Jaccoud Freitas (conselheira substituta)",
+  "data": "2023-02-09",
+  "titulo": "Concurso para procurador da câmara pode exigir experiência na área pública?",
+  "tese": "Não. O TCE-ES negou validade à exigência de \"comprovação de exercício profissional da área pública\" para o cargo de Procurador Jurídico Legislativo, por afronta aos princípios da razoabilidade, moralidade, impessoalidade e isonomia.",
+  "contexto": "Edital de concurso do município de Apiacá (Lei 928/2017). Decisão: Acórdão TC-00091/2023-8.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Prejulgado n. 079",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/137/PREJULGADO-No-079.pdf"
+ },
+ {
+  "processo": "Resolução 05/2019",
+  "data_tipo": "publicado em",
+  "escopo": "especifica",
+  "slug": "tcesp-sumula-52-sessoes-extraordinarias-verba-gabinete",
+  "tribunal": "TCE-SP",
+  "tipo": "Súmula",
+  "numero": "Súmula 52",
+  "orgao": "Tribunal Pleno",
+  "relator": "—",
+  "data": "2019-07-18",
+  "titulo": "Vereador pode receber por sessão extraordinária ou verba de gabinete?",
+  "tese": "Não. A Súmula 52 do TCE-SP veda o pagamento de sessões extraordinárias ou de verbas de gabinete a vereadores. Ela substituiu a antiga Súmula 45, que também incluía o 13º salário na vedação.",
+  "contexto": "Enunciado aprovado pela Resolução 05/2019 (DOE de 18/07/2019), com base em diversos julgados do Tribunal Pleno.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "verbas-indenizatorias"
+  ],
+  "fonte": "Súmulas de jurisprudência do TCE-SP",
+  "fonte_url": "https://www.tce.sp.gov.br/legislacao/resolucao/resolucao-052019/sumula-52"
+ },
+ {
+  "processo": "Resolução 10/2016",
+  "data_tipo": "publicado em",
+  "escopo": "aplicavel",
+  "slug": "tcesp-sumula-46-adiantamento-agente-politico",
+  "tribunal": "TCE-SP",
+  "tipo": "Súmula",
+  "numero": "Súmula 46",
+  "orgao": "Tribunal Pleno",
+  "relator": "—",
+  "data": "2016-12-15",
+  "titulo": "O presidente da câmara pode ser o responsável por adiantamento?",
+  "tese": "Não. A Súmula 46 do TCE-SP veda designar agente político como responsável por adiantamento (art. 68 da Lei 4.320/1964). Na câmara, a vedação alcança os vereadores, inclusive o presidente.",
+  "contexto": "Enunciado aprovado pela Resolução 10/2016 (DOE de 15/12/2016).",
+  "assuntos": [
+   "controle-interno"
+  ],
+  "fonte": "Súmulas de jurisprudência do TCE-SP",
+  "fonte_url": "https://www.tce.sp.gov.br/legislacao/resolucao/resolucao-052019/sumula-46"
+ },
+ {
+  "processo": "AC-CON 004/2016",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-004-2016-alteracao-loa",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 004/2016",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2016-03-23",
+  "titulo": "Como a LOA aprovada pode ser alterada?",
+  "tese": "Só por créditos adicionais ou por transposição, remanejamento ou transferência de recursos entre categorias de programação ou órgãos, sempre com prévia autorização em lei específica de iniciativa do Prefeito (arts. 165 a 167 da CF e arts. 42 a 45 da Lei 4.320/1964).",
+  "contexto": "Consulta da Câmara Municipal de Ouro Verde.",
+  "assuntos": [
+   "orcamento-emendas"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 004/16)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 005/2016",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-005-2016-cursos-vereadores",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 005/2016",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2016-04-06",
+  "titulo": "A câmara pode pagar cursos e seminários para os vereadores?",
+  "tese": "Sim, desde que tenham pertinência com as funções da vereança, haja autorização legal e prévia dotação orçamentária. Essas despesas não são despesa com pessoal para fins da LRF.",
+  "contexto": "Consulta da Câmara Municipal de Mairipotaba.",
+  "assuntos": [
+   "verbas-indenizatorias"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 005/16)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 008/2016",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-008-2016-isonomia-controlador",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 008/2016",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2016-06-08",
+  "titulo": "Norma genérica de isonomia garante ao controlador da câmara a mesma remuneração do Executivo?",
+  "tese": "Não. Mesmo havendo norma municipal genérica de isonomia entre os Poderes, só lei específica fixa ou altera remuneração, vedada vinculação ou equiparação. A igualdade para o Controlador Interno do Legislativo só existe se a lei fixar valor igual ao do Executivo.",
+  "contexto": "Consulta da Câmara Municipal de Palmelo.",
+  "assuntos": [
+   "controle-interno",
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 008/16)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 016/2016",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-016-2016-vereador-servidor-previdencia",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 016/2016",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2016-10-05",
+  "titulo": "Servidor efetivo que vira vereador contribui para qual regime previdenciário?",
+  "tese": "Afastado do cargo para o mandato, continua vinculado ao RPPS de origem, com contribuição sobre a remuneração do cargo efetivo; se o afastamento for com ônus para a câmara, ela faz o desconto e o repasse. Se acumular cargo e mandato, contribui para o RPPS e para o RGPS.",
+  "contexto": "Consulta da Câmara Municipal de Santa Rita do Araguaia.",
+  "assuntos": [
+   "pessoal",
+   "subsidio-vereadores"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 016/16)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 018/2016",
+  "data_tipo": "publicado em",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-018-2016-nepotismo-secretario",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 018/2016",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2016-11-11",
+  "titulo": "O Secretário da câmara está sujeito à regra do nepotismo?",
+  "tese": "Sim. O cargo de Secretário do Poder Legislativo é cargo em comissão, e não de agente político; por isso, sua nomeação está sujeita à proibição de nepotismo (Súmula Vinculante 13 do STF).",
+  "contexto": "Consulta da Câmara Municipal de Itaberaí.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 018/16)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 009/2017",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-009-2017-base-calculo-duodecimo",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 009/2017",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2017-03-15",
+  "titulo": "Quais receitas entram na base de cálculo do duodécimo?",
+  "tese": "Entram as receitas realizadas no exercício anterior: tributárias (IPTU, ITBI, ISS, taxas, contribuições de melhoria, multas e juros, dívida ativa tributária) e transferências constitucionais (IOF-ouro, IRRF, ITR, ICMS, FPM, IPI e CIDE). Receitas de serviços de água e esgoto não entram, por não serem tributárias (art. 29-A da CF).",
+  "contexto": "Consulta da Câmara Municipal de Aparecida de Goiânia.",
+  "assuntos": [
+   "duodecimo-limites"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 009/17)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 010/2017",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-010-2017-controle-interno-funcao-confianca",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 010/2017",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2017-04-05",
+  "titulo": "O chefe do controle interno da câmara pode ter função de confiança?",
+  "tese": "Não. O servidor efetivo titular do cargo de Chefe do Controle Interno da Câmara não pode exercer, ao mesmo tempo, função de confiança no mesmo Poder, porque as atribuições são incompatíveis e violam a segregação de funções.",
+  "contexto": "Consulta da Câmara Municipal de Silvânia.",
+  "assuntos": [
+   "controle-interno"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 010/17)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 023/2018",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-023-2018-vereador-preso-subsidio",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 023/2018",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2018-11-21",
+  "titulo": "Vereador preso preventivamente continua recebendo subsídio?",
+  "tese": "Não, salvo decisão judicial em sentido contrário. Se houver decisão judicial mantendo o pagamento, a despesa continua na despesa com pessoal da câmara mesmo após a posse do suplente (art. 29-A da CF e arts. 19 e 20 da LRF).",
+  "contexto": "Consulta da Câmara Municipal de Hidrolândia.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 023/18)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 008/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-008-2019-advogado-jornada",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 008/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-05-22",
+  "titulo": "O advogado da câmara pode ser dispensado do controle de jornada?",
+  "tese": "Não. O advogado público se submete às regras de jornada de todos os servidores. É possível substituir o ponto por mecanismos alternativos de frequência e produtividade, desde que previstos em ato próprio.",
+  "contexto": "Consulta da Câmara Municipal de Quirinópolis.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 008/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 012/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-012-2019-concurso-taxa-inscricao",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 012/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-06-12",
+  "titulo": "O concurso da câmara pode ser pago com as taxas de inscrição?",
+  "tese": "Sim. O Executivo pode licitar empresa para o concurso da câmara e remunerá-la com as taxas de inscrição, inclusive por número de inscritos, com valores mínimo e máximo no contrato. As taxas são receita pública e devem ser contabilizadas pela Lei 4.320/1964; eventuais sobras vão para as receitas ordinárias do município.",
+  "contexto": "Consulta da Câmara Municipal de Caldazinha.",
+  "assuntos": [
+   "pessoal",
+   "licitacoes-contratos"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 012/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 014/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-014-2019-cessao-estagiarios",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 014/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-07-10",
+  "titulo": "A câmara pode ceder estagiários a outros órgãos?",
+  "tese": "Não. A cessão é instituto típico do regime dos servidores; o estágio é ato educativo supervisionado (Lei 11.788/2008) e seu desvirtuamento pode gerar prejuízo à Administração.",
+  "contexto": "Consulta da Câmara Municipal de Edéia.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 014/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 016/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-016-2019-taxas-concurso-29a",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 016/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-08-14",
+  "titulo": "A câmara pode arrecadar as taxas do seu próprio concurso?",
+  "tese": "Sim, sem criar conta especial. O gasto com o concurso, até o valor arrecadado com inscrições, não entra no limite do art. 29-A; o que exceder entra. A sobra deve ser recolhida ao Executivo, e as taxas não contam como repasse de duodécimo.",
+  "contexto": "Consulta da Câmara Municipal de Cachoeira Dourada.",
+  "assuntos": [
+   "duodecimo-limites",
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 016/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 018/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-018-2019-advogado-ex-prefeito",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 018/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-08-14",
+  "titulo": "A câmara pode pagar advogado para defender o ex-prefeito no julgamento das contas?",
+  "tese": "Não. Não há previsão legal para contratar advogado dativo ou pagar honorários para a defesa do ex-prefeito no julgamento do parecer prévio pela câmara; a despesa pode configurar improbidade administrativa.",
+  "contexto": "Consulta da Câmara Municipal de Paraúna.",
+  "assuntos": [
+   "julgamento-contas-prefeito"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 018/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 020/2019",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-020-2019-auxilio-alimentacao-servidores",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 020/2019",
+  "orgao": "Tribunal Pleno",
+  "relator": "não informado no ementário",
+  "data": "2019-09-04",
+  "titulo": "Como a câmara institui auxílio-alimentação para seus servidores?",
+  "tese": "A iniciativa da lei é privativa do Legislativo. Exige lei em sentido estrito, previsão no orçamento e na LDO e cumprimento dos arts. 16 e 17 da LRF. O auxílio é indenizatório, não se incorpora, não se estende a inativos e não entra no limite de 70% da folha do art. 29-A, § 1º.",
+  "contexto": "Consulta da Câmara Municipal de Bom Jesus de Goiás.",
+  "assuntos": [
+   "verbas-indenizatorias",
+   "pessoal"
+  ],
+  "fonte": "Ementário de Acórdãos-Consulta do TCM-GO (AC-CON n. 020/19)",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-EMENTAS-sem-hiperlinks.pdf"
+ },
+ {
+  "processo": "AC-CON 006/2020",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-006-2020-plano-saude",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 006/2020",
+  "orgao": "Tribunal Pleno",
+  "relator": "Flávio Monteiro de Andrada Luna (conselheiro substituto)",
+  "data": "2020-05-13",
+  "titulo": "A câmara pode contratar plano de saúde para servidores e vereadores?",
+  "tese": "Para servidores, sim, com lei autorizativa (adesão e contribuição voluntárias), autorização específica na LDO, dotação na LOA, requisitos da LRF e licitação. A extensão do benefício aos agentes políticos é vedada. A parte patronal não é despesa bruta com pessoal para o art. 19 da LRF.",
+  "contexto": "Consulta da Câmara Municipal de Quirinópolis.",
+  "assuntos": [
+   "pessoal",
+   "subsidio-vereadores"
+  ],
+  "fonte": "Acórdão-Consulta n. 6/2020",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/07/AC-CON-00006-20.pdf"
+ },
+ {
+  "processo": "AC-CON 010/2022",
+  "data_tipo": "sessão de",
+  "escopo": "especifica",
+  "slug": "tcmgo-accon-010-2022-auxilio-alimentacao-vereadores",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "AC-CON 010/2022",
+  "orgao": "Tribunal Pleno",
+  "relator": "Flávio Monteiro de Andrada Luna (conselheiro substituto)",
+  "data": "2022-06-08",
+  "titulo": "Vereadores podem receber auxílio-alimentação?",
+  "tese": "Sim. A câmara pode instituir o auxílio por lei ordinária de sua iniciativa, com previsão no orçamento, autorização específica na LDO e cumprimento dos arts. 16 e 17 da LRF. O valor deve ser igual para todos e razoável. Por ser indenizatório, não se sujeita à anterioridade do art. 29, VI, nem se incorpora ao subsídio.",
+  "contexto": "Consulta da Câmara Municipal de Bom Jesus de Goiás.",
+  "assuntos": [
+   "verbas-indenizatorias",
+   "subsidio-vereadores"
+  ],
+  "fonte": "Acórdão-Consulta n. 10/2022",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/07/AC-CON-00010-22.pdf"
  }
 ]

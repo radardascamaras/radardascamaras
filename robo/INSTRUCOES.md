@@ -8,6 +8,7 @@ e publicá-las em radardascamaras.com.br.
 python3 robo/coletar.py
 ```
 Gera `robo/saida/relatorio.json`, com o status de acesso de cada tribunal e os documentos novos.
+Além de informativos, o robô acompanha prejulgados e súmulas do TCE-ES, súmulas do TCE-SP e acórdãos-consulta do TCM-GO.
 Para cada documento novo há o texto completo (`*.txt`) e os trechos que mencionam câmara, vereador, duodécimo etc. (`*.camaras.txt`).
 
 ## 2. Tribunais com método "manual" e acesso "ok"
@@ -44,10 +45,12 @@ Cada decisão vira uma entrada em `data/decisoes.json`, com o mesmo esquema das 
 - `tese`: 2 a 4 frases, em linguagem clara
 - `contexto`: de que câmara e de que tipo de processo se trata
 - `assuntos`: só slugs da lista `ASSUNTOS` do `build.py`
-- `escopo`: `especifica` ou `aplicavel`
+- `escopo`: `especifica` (tema próprio de câmara/vereadores) ou `aplicavel` (regra geral que também vale para a câmara)
 - `fonte`, `fonte_url`
 
 Regras:
+- Em todo tribunal (não só nos manuais), vale procurar também consultas, prejulgados e súmulas novas quando houver página pública para isso.
+- Não inclua entendimento já revogado ou superado (ex.: notas "Revogada pela..." nos ementários).
 - Escreva com suas palavras. Não cite nomes de pessoas físicas, exceto o relator.
 - Não invente dado que não esteja no documento.
 - Se o tribunal for novo, inclua-o no dicionário `TRIBUNAIS` do `build.py`.
