@@ -2134,5 +2134,26 @@
   "escopo": "especifica",
   "fonte": "Informativo de Jurisprudência TCE-CE n. 7/2026",
   "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=06669/2025-7&tipo=processos"
+ },
+ {
+  "slug": "tcece-parecer-previo-256-2025-credito-suplementar-sem-autorizacao",
+  "tribunal": "TCE-CE",
+  "tipo": "Parecer Prévio",
+  "numero": "Parecer Prévio 256/2025",
+  "processo": "07481/2021-0",
+  "orgao": "Pleno",
+  "relator": "Soraia Thomaz",
+  "data": "2025-12-16",
+  "data_tipo": "sessão de",
+  "titulo": "O prefeito pode abrir crédito suplementar além do limite da LOA e a Câmara autorizar depois?",
+  "tese": "Não. A abertura de créditos suplementares depende de autorização legislativa prévia (art. 167, V, da CF e art. 42 da Lei 4.320/1964). Lei posterior que amplia o limite de suplementação não convalida decretos editados antes dela. Para o TCE-CE, a flexibilidade orçamentária não autoriza o Executivo a esvaziar a competência constitucional da Câmara sobre o orçamento.",
+  "contexto": "Contas de governo de prefeito, exercício de 2020: a LOA autorizava suplementar 10%, e leis posteriores elevaram o limite para 60% e 70%, mas parte dos créditos foi aberta antes delas. O Pleno emitiu parecer prévio pela desaprovação das contas; DOE de 23/1/2026.",
+  "assuntos": [
+   "separacao-poderes",
+   "orcamento-emendas"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Informativo de Jurisprudência TCE-CE n. 12/2025",
+  "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=07481/2021-0&tipo=processos"
  }
 ]
