@@ -2051,5 +2051,88 @@
   "escopo": "aplicavel",
   "fonte": "Parecer em Consulta TC-7/2026 (inteiro teor)",
   "fonte_url": "https://www.tcees.tc.br/"
+ },
+ {
+  "slug": "tcece-consulta-737-2026-vereador-licenciado-secretario-subsidio",
+  "tribunal": "TCE-CE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 737/2026",
+  "processo": "10488/2025-1",
+  "orgao": "Pleno",
+  "relator": "Valdomiro Távora",
+  "data": "2026-01-30",
+  "data_tipo": "sessão de",
+  "titulo": "Quem paga o subsídio do vereador licenciado para ser secretário municipal, e o do suplente?",
+  "tese": "A Câmara. Se o vereador licenciado para assumir secretaria municipal optar pelo subsídio do mandato, o pagamento cabe, em regra, integralmente à Câmara, sem que o Executivo tenha de recompor o valor, salvo se a Lei Orgânica do Município previr compensação entre os Poderes. O subsídio do suplente convocado também é pago integralmente pela Câmara, que deve planejar seu orçamento para isso.",
+  "contexto": "Resposta a consulta; DOE de 4/3/2026.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE-CE, jan. 2026",
+  "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=10488/2025-1&tipo=processos"
+ },
+ {
+  "slug": "tcece-pcg-556-2026-revisao-geral-subsidio-vereadores-anterioridade",
+  "tribunal": "TCE-CE",
+  "tipo": "Prestação de Contas de Gestão",
+  "numero": "Acórdão 556/2026",
+  "processo": "17709/2024-8",
+  "orgao": "Primeira Câmara",
+  "relator": "Valdomiro Távora",
+  "data": "2026-01-23",
+  "data_tipo": "sessão de",
+  "titulo": "A Câmara pode aplicar revisão geral anual ao subsídio dos vereadores?",
+  "tese": "Não sem respaldo legal e respeito à anterioridade. O TCE-CE considerou indevida a revisão geral anual (art. 37, X, da CF) concedida aos subsídios dos vereadores sem base legal e em desacordo com o art. 29, VI, da CF. As contas da Câmara foram julgadas irregulares, com devolução dos valores pagos a mais e multa ao gestor. Também foram apontadas falhas no registro de depreciação e amortização do patrimônio, com determinação de regularizar o inventário de bens.",
+  "contexto": "Prestação de contas de gestão de Câmara Municipal, exercício de 2023; DOE de 9/2/2026.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "patrimonio"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE-CE, jan. 2026",
+  "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=17709/2024-8&tipo=processos"
+ },
+ {
+  "slug": "tcece-pcg-857-2026-controle-interno-terceirizado-camara",
+  "tribunal": "TCE-CE",
+  "tipo": "Prestação de Contas de Gestão",
+  "numero": "Acórdão 857/2026",
+  "processo": "09915/2024-4",
+  "orgao": "Primeira Câmara",
+  "relator": "Valdomiro Távora",
+  "data": "2026-02-06",
+  "data_tipo": "sessão de",
+  "titulo": "A Câmara pode contratar consultoria privada para fazer o controle interno?",
+  "tese": "Não. Para o TCE-CE, terceirizar as funções de controle interno burla o concurso público e compromete a independência que a função exige; elas devem ser exercidas por servidores efetivos (STF, RE 1.264.676). No caso, a Câmara também delegava a terceiros serviços permanentes, como folha, assessoria jurídica e contábil. As contas foram julgadas irregulares, com multa e determinação de plano de ação para estruturar o quadro efetivo.",
+  "contexto": "Prestação de contas de gestão de Câmara Municipal, exercício de 2023; também houve recomendação sobre restos a pagar sem disponibilidade financeira; DOE de 2/3/2026.",
+  "assuntos": [
+   "controle-interno",
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE-CE n. 2/2026",
+  "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=09915/2024-4&tipo=processos"
+ },
+ {
+  "slug": "tcece-consulta-5770-2026-subsidio-vereadores-escalonado",
+  "tribunal": "TCE-CE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 5770/2026",
+  "processo": "06669/2025-7",
+  "orgao": "Pleno",
+  "relator": "Onélia Leite",
+  "data": "2026-07-14",
+  "data_tipo": "sessão de",
+  "titulo": "O subsídio dos vereadores pode ser fixado de forma escalonada para a próxima legislatura?",
+  "tese": "Sim, em tese. A legislatura anterior pode fixar subsídios com aumentos graduais, desde que aprove de uma vez todos os valores de cada etapa e suas datas de vigência, sem margem para revisão posterior, gatilhos automáticos ou reajustes durante o mandato beneficiado. Devem ser respeitados os limites constitucionais, a LRF, a adequação orçamentária e a Lei Orgânica.",
+  "contexto": "Resposta a consulta; DOE de 13/8/2026.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE-CE n. 7/2026",
+  "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=06669/2025-7&tipo=processos"
  }
 ]
