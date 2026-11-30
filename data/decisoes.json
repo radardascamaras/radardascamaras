@@ -1602,5 +1602,433 @@
   "escopo": "especifica",
   "fonte": "Boletim Informativo de Jurisprudência n. 187",
   "fonte_url": "https://www.tce.pr.gov.br/data/files/EC/50/37/FE/76850A105B26850A026B6394/BJ%20187%20_rev_.pdf"
+ },
+ {
+  "slug": "tcepe-prejulgado-79-inativos-pensionistas-limite-70",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 79 (Acórdão 2061/2026)",
+  "processo": "25101410-1",
+  "orgao": "Tribunal Pleno",
+  "relator": "Marcos Nóbrega",
+  "data": "2026-10-06",
+  "data_tipo": "publicado em",
+  "titulo": "Inativos e pensionistas entram no limite de 70% da folha da Câmara?",
+  "tese": "Sim, a partir do exercício de 2025. As despesas com inativos e pensionistas passam a contar no limite de 70% da receita da Câmara com folha de pagamento (art. 29-A, § 1º, da CF). Para quem teve vínculo efetivo com a Câmara e recebe pelo RPPS, entra no cálculo apenas o ônus financeiro adicional que o Legislativo gera ao Tesouro municipal, como aportes suplementares ou cobertura de déficit.",
+  "contexto": "Enunciado de Prejulgado n. 79, fixado em resposta a consulta; também divulgado no Boletim de Jurisprudência n. 16 do TCE-PE (set./out. 2026).",
+  "assuntos": [
+   "duodecimo-limites",
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Enunciados de Prejulgados do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/publicacoes/enunciados-prejulgados"
+ },
+ {
+  "slug": "tcepe-prejulgado-66-camara-advogado-assistencia-gratuita",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 66 (Acórdão 974/2026)",
+  "processo": "25101771-0",
+  "orgao": "Tribunal Pleno",
+  "relator": "Ruy Ricardo Harten",
+  "data": "2026-05-22",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode contratar advogado para dar assistência jurídica gratuita à população?",
+  "tese": "Não. Prestar assistência jurídica gratuita à população não é atribuição da Câmara Municipal, e sim do Poder Executivo. Por isso a Câmara não pode contratar advogados com essa finalidade.",
+  "contexto": "Enunciado de Prejulgado n. 66, fixado em resposta a consulta; também divulgado no Boletim de Jurisprudência n. 14 do TCE-PE (mai./jun. 2026).",
+  "assuntos": [
+   "separacao-poderes",
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Enunciados de Prejulgados do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/publicacoes/enunciados-prejulgados"
+ },
+ {
+  "slug": "tcepe-prejulgado-54-decimo-terceiro-ferias-vereadores",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 54 (Acórdão 73/2026)",
+  "processo": "25101319-4",
+  "orgao": "Tribunal Pleno",
+  "relator": "Valdecir Pascoal",
+  "data": "2026-01-30",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode receber 13º e terço de férias? Precisa respeitar a anterioridade?",
+  "tese": "Pode, desde que haja previsão em lei ou resolução municipal; o direito não decorre automaticamente da Constituição. Para o TCE-PE, essas parcelas são compatíveis com o subsídio em parcela única (STF, Tema 484), e a regra da anterioridade (art. 29, VI, da CF) vale apenas para o subsídio mensal. Assim, a lei ou resolução que institui 13º e férias dos vereadores pode ser editada no curso do próprio mandato.",
+  "contexto": "Enunciado de Prejulgado n. 54, fixado em consulta e ratificado nos Acórdãos 300/2026, 577/2026 (que o revisou) e 1967/2026; divulgado nos Boletins de Jurisprudência n. 12, 13 e 16 do TCE-PE. O TCE-ES tem entendimento diferente quanto à anterioridade.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Enunciados de Prejulgados do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/publicacoes/enunciados-prejulgados"
+ },
+ {
+  "slug": "tcepe-prejulgado-38-subsidio-prefeito-anterioridade",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 38 (Acórdão 1792/2025)",
+  "processo": "25101104-5",
+  "orgao": "Tribunal Pleno",
+  "relator": "Ranilson Ramos",
+  "data": "2025-09-02",
+  "data_tipo": "publicado em",
+  "titulo": "Quem fixa o subsídio do prefeito, e para quando?",
+  "tese": "A Câmara Municipal, com iniciativa exclusiva, fixa o subsídio dos agentes políticos do Executivo para a legislatura seguinte, em respeito à anterioridade (art. 29, V e VI, da CF) e às regras da LRF. O TCE-PE poderá rever o entendimento quando o STF julgar o mérito do Tema 1192 de Repercussão Geral.",
+  "contexto": "Enunciado de Prejulgado n. 38, fixado em resposta a consulta.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "separacao-poderes"
+  ],
+  "escopo": "especifica",
+  "fonte": "Enunciados de Prejulgados do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/publicacoes/enunciados-prejulgados"
+ },
+ {
+  "slug": "tcepe-prejulgado-29-sessao-extraordinaria-indenizacao",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 29 (Acórdão 1501/2025)",
+  "processo": "25100297-4",
+  "orgao": "Tribunal Pleno",
+  "relator": "Dirceu Rodolfo de Melo Júnior",
+  "data": "2025-07-29",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode receber parcela indenizatória por sessão extraordinária?",
+  "tese": "Não. Com base nos arts. 57, § 7º, e 29 da Constituição, a Câmara Municipal não pode pagar aos vereadores parcela indenizatória pelo comparecimento a sessões legislativas extraordinárias.",
+  "contexto": "Enunciado de Prejulgado n. 29, fixado em resposta a consulta.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "verbas-indenizatorias"
+  ],
+  "escopo": "especifica",
+  "fonte": "Enunciados de Prejulgados do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/publicacoes/enunciados-prejulgados"
+ },
+ {
+  "slug": "tcepe-consulta-1859-2024-reajuste-subsidio-vereadores",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1859/2024",
+  "processo": "24100841-4",
+  "orgao": "Tribunal Pleno",
+  "relator": "Eduardo Lyra Porto",
+  "data": "2024-12-31",
+  "data_tipo": "julgado até",
+  "titulo": "A Câmara pode reajustar o subsídio dos vereadores?",
+  "tese": "Pode, desde que respeite a anterioridade da legislatura, os limites constitucionais da remuneração dos vereadores e os limites da Lei de Responsabilidade Fiscal.",
+  "contexto": "Resposta a consulta; divulgada no Boletim de Jurisprudência n. 7 do TCE-PE (out./dez. 2024).",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 7",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=24100841-4&idProcesso=213706&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=1859/2024"
+ },
+ {
+  "slug": "tcepe-consulta-1277-2025-fundeb-base-duodecimo",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1277/2025",
+  "processo": "25100510-0",
+  "orgao": "Tribunal Pleno",
+  "relator": "Marcos Loreto",
+  "data": "2025-09-30",
+  "data_tipo": "julgado até",
+  "titulo": "Receitas do FUNDEB entram na base de cálculo do duodécimo da Câmara?",
+  "tese": "Não. As receitas recebidas do FUNDEB ficam fora da base de cálculo do repasse à Câmara de Vereadores prevista no art. 29-A da Constituição.",
+  "contexto": "Resposta a consulta; divulgada no Boletim de Jurisprudência n. 10 do TCE-PE (jul./set. 2025).",
+  "assuntos": [
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 10",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=25100510-0&idProcesso=251287&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=1277/2025"
+ },
+ {
+  "slug": "tcepe-conformidade-1286-2025-verba-representacao-presidente",
+  "tribunal": "TCE-PE",
+  "tipo": "Auditoria de Conformidade",
+  "numero": "Acórdão 1286/2025",
+  "processo": "20100047-7",
+  "orgao": "Segunda Câmara",
+  "relator": "Marcos Nóbrega",
+  "data": "2025-09-30",
+  "data_tipo": "julgado até",
+  "titulo": "Quem pode receber verba de representação na Câmara?",
+  "tese": "Só o Presidente da Câmara. No Legislativo municipal, nenhum outro cargo pode ter verba de representação.",
+  "contexto": "Processo de conformidade em Câmara Municipal; divulgado no Boletim de Jurisprudência n. 10 do TCE-PE (jul./set. 2025).",
+  "assuntos": [
+   "subsidio-vereadores",
+   "verbas-indenizatorias"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 10",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=20100047-7&idProcesso=43876&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=1286/2025"
+ },
+ {
+  "slug": "tcepe-conformidade-2308-2025-cargos-comissao-percentual-minimo",
+  "tribunal": "TCE-PE",
+  "tipo": "Auditoria de Conformidade",
+  "numero": "Acórdão 2308/2025",
+  "processo": "24100426-3",
+  "orgao": "Primeira Câmara",
+  "relator": "Marcos Flávio Tenório de Almeida",
+  "data": "2025-12-31",
+  "data_tipo": "julgado até",
+  "titulo": "O Presidente da Câmara precisa regulamentar o percentual mínimo de cargos em comissão para servidores efetivos?",
+  "tese": "Sim. Cabe ao Chefe do Legislativo tomar as medidas administrativas e legislativas para regulamentar em lei o art. 37, V, da Constituição, definindo condições e percentuais mínimos de cargos em comissão a serem ocupados por servidores de carreira, de acordo com as necessidades do órgão. O fundamento é a decisão do STF na ADO 44.",
+  "contexto": "Processo de conformidade em Câmara Municipal; divulgado no Boletim de Jurisprudência n. 11 do TCE-PE (out./dez. 2025).",
+  "assuntos": [
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 11",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=24100426-3&idProcesso=204755&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=2308/2025"
+ },
+ {
+  "slug": "tcepe-consulta-253-2026-antecipacao-duodecimo",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 253/2026",
+  "processo": "26100103-6",
+  "orgao": "Tribunal Pleno",
+  "relator": "Eduardo Lyra Porto",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "A Prefeitura pode antecipar o duodécimo da Câmara se tiver dinheiro em caixa?",
+  "tese": "Não. Mesmo com disponibilidade financeira e orçamentária, o Executivo não pode antecipar o duodécimo. A antecipação contraria o conceito constitucional de duodécimo, o cronograma mensal de desembolso da LRF e o planejamento orçamentário.",
+  "contexto": "Resposta a consulta; divulgada no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=26100103-6&idProcesso=290446&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=253/2026"
+ },
+ {
+  "slug": "tcepe-consulta-493-2026-camara-restituicao-rgps",
+  "tribunal": "TCE-PE",
+  "tipo": "Consulta",
+  "numero": "Acórdão 493/2026",
+  "processo": "25101478-2",
+  "orgao": "Tribunal Pleno",
+  "relator": "Carlos Pimentel",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "A Câmara pode pedir de volta contribuições pagas a mais ao INSS?",
+  "tese": "Não. A Câmara não tem legitimidade, nem administrativa nem judicial, para pedir a restituição de valores pagos a maior ao RGPS, porque se trata de pretensão patrimonial alheia às suas prerrogativas. O que for recuperado pertence ao Município e entra nos seus cofres sem vinculação a nenhum órgão.",
+  "contexto": "Resposta a consulta; divulgada no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "duodecimo-limites",
+   "separacao-poderes"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=25101478-2&idProcesso=278118&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=493/2026"
+ },
+ {
+  "slug": "tcepe-ed-694-2026-irrepetibilidade-agentes-politicos",
+  "tribunal": "TCE-PE",
+  "tipo": "Embargos de Declaração",
+  "numero": "Acórdão 694/2026",
+  "processo": "24100843-8ED001",
+  "orgao": "Tribunal Pleno",
+  "relator": "Eduardo Lyra Porto",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "Agente político que recebeu a mais de boa-fé fica dispensado de devolver?",
+  "tese": "Não. Para o TCE-PE, a tese de que verbas alimentares recebidas de boa-fé não precisam ser devolvidas não se aplica a agentes políticos, porque a remuneração deles é definida pela Constituição e deles se exige conhecimento dos limites constitucionais. A regra vale também para vereadores.",
+  "contexto": "Embargos de declaração; divulgados no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=24100843-8ED001&idProcesso=290476&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=694/2026"
+ },
+ {
+  "slug": "tcepe-ed-730-2026-ex-presidente-camara-licitacao-cpl",
+  "tribunal": "TCE-PE",
+  "tipo": "Embargos de Declaração",
+  "numero": "Acórdão 730/2026",
+  "processo": "24100765-3ED001",
+  "orgao": "Primeira Câmara",
+  "relator": "Ricardo Rios",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "Presidente da Câmara e comissão de licitação podem ser responsabilizados juntos?",
+  "tese": "Sim. Não há contradição em responsabilizar o ex-presidente da Câmara e os membros da comissão permanente de licitação pelo mesmo certame. O presidente responde pelas decisões estruturantes, como autorizar, adjudicar e optar por terceirizar em vez de chamar aprovados em concurso vigente; a comissão responde pela condução irregular do certame.",
+  "contexto": "Embargos de declaração em processo sobre licitação de Câmara Municipal; divulgados no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=24100765-3ED001&idProcesso=301833&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=730/2026"
+ },
+ {
+  "slug": "tcepe-conformidade-672-2026-assessoria-juridica-procurador",
+  "tribunal": "TCE-PE",
+  "tipo": "Auditoria de Conformidade",
+  "numero": "Acórdão 672/2026",
+  "processo": "25101064-8",
+  "orgao": "Segunda Câmara",
+  "relator": "Adriano Cisneiros",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "Câmara que já tem procurador pode contratar assessoria jurídica?",
+  "tese": "Só se demonstrar a necessidade, com solicitação formal e relatórios detalhados das atividades. Sem isso, a contratação de assessoria jurídica por Câmara que já possui Procurador-Geral fere a economicidade e a eficiência e pode gerar determinação e multa.",
+  "contexto": "Processo de conformidade em Câmara Municipal; divulgado no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "licitacoes-contratos",
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=25101064-8&idProcesso=257728&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=672/2026"
+ },
+ {
+  "slug": "tcepe-conformidade-672-2026-diarias-complemento-salarial",
+  "tribunal": "TCE-PE",
+  "tipo": "Auditoria de Conformidade",
+  "numero": "Acórdão 672/2026",
+  "processo": "25101064-8",
+  "orgao": "Segunda Câmara",
+  "relator": "Adriano Cisneiros",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "Diárias pagas todo mês a vereadores e servidores podem virar complemento salarial?",
+  "tese": "Não. A concessão reiterada e mensal de diárias que ultrapassam 50% da remuneração líquida anual de vereadores e servidores caracteriza desvio de finalidade, pois transforma verba indenizatória e eventual em complemento de salário. A prática pode gerar determinação e multa.",
+  "contexto": "Processo de conformidade em Câmara Municipal; divulgado no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "verbas-indenizatorias"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=25101064-8&idProcesso=257728&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=672/2026"
+ },
+ {
+  "slug": "tcepe-conformidade-608-2026-emendas-entidades-beneficiarias",
+  "tribunal": "TCE-PE",
+  "tipo": "Auditoria de Conformidade",
+  "numero": "Acórdão 608/2026",
+  "processo": "25100084-9",
+  "orgao": "Segunda Câmara",
+  "relator": "Marcos Loreto",
+  "data": "2026-04-30",
+  "data_tipo": "julgado até",
+  "titulo": "Quem verifica se a entidade indicada em emenda parlamentar está regular?",
+  "tese": "O Poder Legislativo. Cabe a ele verificar previamente se as entidades beneficiárias indicadas nas emendas parlamentares cumprem os requisitos de documentação e qualificação da LDO. No mesmo julgado, o TCE-PE afirmou que o pedido de programação financeira das emendas impositivas deve seguir o rito simplificado do decreto, sem etapas burocráticas não regulamentadas que atrasem a execução.",
+  "contexto": "Processo de conformidade; divulgado no Boletim de Jurisprudência n. 13 do TCE-PE (mar./abr. 2026).",
+  "assuntos": [
+   "orcamento-emendas"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim de Jurisprudência TCE-PE n. 13",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia/documento/download-documento?numeroProcesso=25100084-9&idProcesso=236873&origemProcesso=ETCE&tipoDocumento=ACORDAO&numeroAcordao=608/2026"
+ },
+ {
+  "slug": "tcepe-sumula-parecer-previo-rescisao-contas-julgadas",
+  "tribunal": "TCE-PE",
+  "tipo": "Súmula",
+  "numero": "(enunciado vigente)",
+  "processo": "—",
+  "orgao": "Tribunal Pleno",
+  "relator": "—",
+  "data": "2026-11-30",
+  "data_tipo": "consultado em",
+  "titulo": "O parecer prévio pode ser revisto depois que a Câmara julgou as contas do prefeito?",
+  "tese": "Não. Interpretando o art. 83 da sua Lei Orgânica conforme a Constituição, o TCE-PE entende que, depois que a Câmara de Vereadores julga as contas do prefeito, o parecer prévio já não pode ser revisto em pedido de rescisão.",
+  "contexto": "Súmula do TCE-PE sobre parecer prévio; número e data de aprovação não constam do texto consultado.",
+  "assuntos": [
+   "julgamento-contas-prefeito"
+  ],
+  "escopo": "especifica",
+  "fonte": "Súmulas do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia"
+ },
+ {
+  "slug": "tcepe-sumula-dois-tercos-numero-quebrado",
+  "tribunal": "TCE-PE",
+  "tipo": "Súmula",
+  "numero": "(enunciado vigente)",
+  "processo": "—",
+  "orgao": "Tribunal Pleno",
+  "relator": "—",
+  "data": "2026-11-30",
+  "data_tipo": "consultado em",
+  "titulo": "Como calcular os dois terços para a Câmara rejeitar o parecer prévio?",
+  "tese": "Quando dois terços dos vereadores resultarem em número fracionado, arredonda-se para o número inteiro imediatamente superior. Só com esse número de votos a Câmara pode deixar de seguir o parecer prévio do TCE-PE.",
+  "contexto": "Súmula do TCE-PE sobre parecer prévio; número e data de aprovação não constam do texto consultado.",
+  "assuntos": [
+   "julgamento-contas-prefeito"
+  ],
+  "escopo": "especifica",
+  "fonte": "Súmulas do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia"
+ },
+ {
+  "slug": "tcepe-sumula-parecer-previo-decurso-prazo",
+  "tribunal": "TCE-PE",
+  "tipo": "Súmula",
+  "numero": "(enunciado vigente)",
+  "processo": "—",
+  "orgao": "Tribunal Pleno",
+  "relator": "—",
+  "data": "2026-11-30",
+  "data_tipo": "consultado em",
+  "titulo": "A Câmara pode aprovar as contas do prefeito por decurso de prazo?",
+  "tese": "Não. Os vereadores precisam se pronunciar expressamente sobre o parecer prévio do TCE-PE. Norma local que admita apreciação por decurso de prazo ou outro procedimento ficto é inconstitucional.",
+  "contexto": "Súmula do TCE-PE sobre parecer prévio; número e data de aprovação não constam do texto consultado.",
+  "assuntos": [
+   "julgamento-contas-prefeito"
+  ],
+  "escopo": "especifica",
+  "fonte": "Súmulas do TCE-PE",
+  "fonte_url": "https://portal.tce.pe.gov.br/jurisprudencia"
+ },
+ {
+  "slug": "tcees-parecer-consulta-19-2026-decimo-terceiro-ferias-vereadores",
+  "tribunal": "TCE-ES",
+  "tipo": "Parecer em Consulta",
+  "numero": "Parecer em Consulta TC-19/2026",
+  "processo": "TC-02143/2026",
+  "orgao": "Plenário",
+  "relator": "Davi Diniz de Carvalho",
+  "data": "2026-09-21",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode receber 13º e terço de férias? A lei precisa ser da legislatura anterior?",
+  "tese": "Pode, mas só se houver lei ordinária municipal específica, de iniciativa da Câmara, aprovada e publicada antes das eleições, na legislatura anterior à dos pagamentos. A lei também deve respeitar o art. 21, II, da LRF (180 dias finais do mandato do presidente da Câmara) e os limites constitucionais e fiscais. Não é possível pagar essas parcelas retroativamente a vereadores de legislaturas anteriores.",
+  "contexto": "Consulta formulada pela Câmara Municipal de Jerônimo Monteiro. O TCE-PE adota entendimento diferente quanto à anterioridade (Prejulgado 54).",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência n. 139",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/44/Informativo-de-Jurisprudencia-139.pdf"
+ },
+ {
+  "slug": "tcees-acordao-653-2026-vereador-informacoes-executivo",
+  "tribunal": "TCE-ES",
+  "tipo": "Representação",
+  "numero": "Acórdão TC-653/2026",
+  "processo": "TC-2699/2026",
+  "orgao": "Plenário",
+  "relator": "Domingos Augusto Taufner",
+  "data": "2026-09-14",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode recorrer ao Tribunal de Contas quando o prefeito não responde seus pedidos de informação?",
+  "tese": "Não. O TCE-ES não conhece representação de vereador baseada apenas na recusa ou omissão do Executivo em fornecer informações pedidas no exercício do mandato. A proteção dessa prerrogativa deve ser buscada no Judiciário, inclusive por mandado de segurança, e, havendo indício de ilícito, o vereador pode acionar o Ministério Público.",
+  "contexto": "Representação de vereador contra a Prefeitura de Colatina por falta de resposta a requerimentos; o Plenário não conheceu por falta de competência.",
+  "assuntos": [
+   "separacao-poderes",
+   "transparencia"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência n. 139",
+  "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/44/Informativo-de-Jurisprudencia-139.pdf"
  }
 ]

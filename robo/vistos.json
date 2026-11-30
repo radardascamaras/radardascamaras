@@ -3,7 +3,7 @@
   "ultimo": 341
  },
  "TCE-ES": {
-  "ultimo": 138
+  "ultimo": 139
  },
  "TCE-SP": {
   "ultimo": 58
@@ -217,5 +217,22 @@
  },
  "TCE-SP-sumulas": {
   "ultimo": 52
+ },
+ "TCE-PE": {
+  "ultimo": 16,
+  "nota": "Boletim de Jurisprudência (BJ 7 a 16 analisados em 30/11/2026, enviados pelo usuário)"
+ },
+ "TCE-PE-informativo-julgamento": {
+  "ultimo": 4
+ },
+ "TCE-PE-prejulgados": {
+  "vistos": [
+   29,
+   38,
+   54,
+   66,
+   79
+  ],
+  "nota": "lista filtrada por \"câmara municipal\" em 30/11/2026"
  }
 }

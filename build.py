@@ -30,6 +30,7 @@ TRIBUNAIS = {
  'TCE-SP': ('tce-sp', 'Tribunal de Contas do Estado de São Paulo'),
  'TCM-GO': ('tcm-go', 'Tribunal de Contas dos Municípios do Estado de Goiás'),
  'TCE-PR': ('tce-pr', 'Tribunal de Contas do Estado do Paraná'),
+ 'TCE-PE': ('tce-pe', 'Tribunal de Contas do Estado de Pernambuco'),
 }
 MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 
