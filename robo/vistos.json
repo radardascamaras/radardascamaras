@@ -119,8 +119,11 @@
   ]
  },
  "TCE-PR": {
-  "ultimo": 185,
-  "urls": []
+  "ultimo": 187,
+  "urls": [
+   "https://www.tce.pr.gov.br/data/files/C2/00/8F/0E/81850A108F84120A026B6394/BJ%20186%20_rev_.pdf",
+   "https://www.tce.pr.gov.br/data/files/EC/50/37/FE/76850A105B26850A026B6394/BJ%20187%20_rev_.pdf"
+  ]
  },
  "TCE-ES-jurisprudencia": {
   "urls": [

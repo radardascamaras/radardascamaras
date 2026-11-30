@@ -1582,5 +1582,25 @@
   ],
   "fonte": "Acórdão-Consulta n. 10/2022",
   "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/07/AC-CON-00010-22.pdf"
+ },
+ {
+  "slug": "tcepr-pca-879-2026-camara-superavit-fontes-livres",
+  "tribunal": "TCE-PR",
+  "tipo": "Prestação de Contas Anual",
+  "numero": "Acórdão 879/2026",
+  "processo": "192736/2025",
+  "orgao": "Segunda Câmara",
+  "relator": "Augustinho Zucchi",
+  "data": "2026-04-13",
+  "data_tipo": "sessão de",
+  "titulo": "A Câmara pode encerrar o exercício com superávit financeiro em fontes livres?",
+  "tese": "Não. Para o TCE-PR, manter superávit financeiro em fontes livres no encerramento do exercício contraria as normas legais e constitucionais e leva à irregularidade das contas da Câmara, com multa ao gestor (art. 87, IV, \"g\", da LC estadual 113/2005). Mesmo um valor pequeno não afasta a irregularidade, sobretudo quando passa de R$ 1.500,00 (10% do valor do § 5º do art. 1º da Resolução 60/2017 do TCE-PR).",
+  "contexto": "Prestação de contas anual da Câmara Municipal de Sertanópolis, exercício de 2024, julgada irregular; reitera o Acórdão 803/24 da Segunda Câmara; veiculado no DETC de 24/4/2026.",
+  "assuntos": [
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 187",
+  "fonte_url": "https://www.tce.pr.gov.br/data/files/EC/50/37/FE/76850A105B26850A026B6394/BJ%20187%20_rev_.pdf"
  }
 ]
