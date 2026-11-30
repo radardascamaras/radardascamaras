@@ -238,5 +238,9 @@
  "TCE-CE": {
   "ultimo": "2026-10",
   "nota": "Informativos mensais (numeração reinicia a cada ano); out/2025 a out/2026 analisados em 30/11/2026, enviados pelo usuário"
+ },
+ "TCE-SC": {
+  "ultimo": 145,
+  "nota": "Informativos 129-131 e 133-145 analisados em 30/11/2026 (enviados pelo usuário); n. 132 não analisado"
  }
 }

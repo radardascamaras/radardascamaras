@@ -2127,7 +2127,7 @@
   "data_tipo": "sessão de",
   "titulo": "O subsídio dos vereadores pode ser fixado de forma escalonada para a próxima legislatura?",
   "tese": "Sim, em tese. A legislatura anterior pode fixar subsídios com aumentos graduais, desde que aprove de uma vez todos os valores de cada etapa e suas datas de vigência, sem margem para revisão posterior, gatilhos automáticos ou reajustes durante o mandato beneficiado. Devem ser respeitados os limites constitucionais, a LRF, a adequação orçamentária e a Lei Orgânica.",
-  "contexto": "Resposta a consulta; DOE de 13/8/2026.",
+  "contexto": "Resposta a consulta; DOE de 13/8/2026. O TCE/SC considerou irregular a fixação escalonada em caso concreto (Decisão 170/2026).",
   "assuntos": [
    "subsidio-vereadores"
   ],
@@ -2155,5 +2155,393 @@
   "escopo": "aplicavel",
   "fonte": "Informativo de Jurisprudência TCE-CE n. 12/2025",
   "fonte_url": "https://www.tce.ce.gov.br/contexto-consulta-geral?texto=07481/2021-0&tipo=processos"
+ },
+ {
+  "slug": "tcesc-rep-128-2025-contas-prefeito-quorum-dois-tercos",
+  "tribunal": "TCE-SC",
+  "tipo": "Representação",
+  "numero": "Acórdão 128/2025",
+  "processo": "REP 23/80011995",
+  "orgao": "Plenário",
+  "relator": "Aderson Flores",
+  "data": "2025-05-23",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode derrubar o parecer prévio do Tribunal por maioria absoluta?",
+  "tese": "Não. Para afastar o parecer prévio que recomendava a rejeição das contas do prefeito, é preciso o voto de dois terços dos vereadores, como exigem a Constituição e a Lei Orgânica. O TCE/SC julgou irregular a aprovação feita só por maioria absoluta e multou o então presidente da Câmara.",
+  "contexto": "Representação de ex-vereadores sobre o julgamento das contas de 2016 do prefeito de Abelardo Luz; a Câmara deve enviar ao Tribunal o novo decreto legislativo editado por ordem judicial.",
+  "assuntos": [
+   "julgamento-contas-prefeito"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 130",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=23%2F80011995"
+ },
+ {
+  "slug": "tcesc-prejulgado-2515-servidor-efetivo-mandato-vereador",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 2515 (Decisão 570/2025)",
+  "processo": "CON 25/00004583",
+  "orgao": "Plenário",
+  "relator": "Luiz Roberto Herbst",
+  "data": "2025-06-03",
+  "data_tipo": "publicado em",
+  "titulo": "Servidor efetivo eleito vereador pode acumular o cargo e o mandato?",
+  "tese": "Pode, se houver compatibilidade de horários, considerando não só as sessões plenárias mas todas as atividades do mandato; nesse caso recebe vencimento e subsídio. Se não houver, deve se afastar e optar por uma das remunerações. Se o cargo efetivo for na própria Câmara e envolver assessoria ou apoio aos vereadores, o afastamento é necessário mesmo com horários compatíveis, pelo conflito de interesses. O estágio probatório não impede o afastamento, mas a avaliação fica suspensa.",
+  "contexto": "Resposta a consulta; Prejulgado n. 2515.",
+  "assuntos": [
+   "pessoal",
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 131",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00004583"
+ },
+ {
+  "slug": "tcesc-consulta-958-2025-revisao-geral-agentes-politicos-primeiro-ano",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Decisão 958/2025",
+  "processo": "CON 25/00013817",
+  "orgao": "Plenário",
+  "relator": "Sabrina Nunes Iocken",
+  "data": "2025-08-28",
+  "data_tipo": "publicado em",
+  "titulo": "A revisão geral anual alcança o subsídio de agentes políticos já no primeiro ano de mandato?",
+  "tese": "Sim, se a lei de revisão previr expressamente a extensão aos agentes políticos. A revisão se aplica na data de vigência da lei específica, no percentual fixado, a todos os cargos, independentemente de as vagas estarem ocupadas ou de o mandato já ter começado. O TCE/SC ressalvou que o entendimento pode mudar com o julgamento do Tema 1192 pelo STF.",
+  "contexto": "Reforma do item 6 do Prejulgado n. 2102.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 133",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00013817"
+ },
+ {
+  "slug": "tcesc-consulta-1113-2025-revisao-geral-vereadores-marco-temporal",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Decisão 1113/2025",
+  "processo": "CON 25/00094477",
+  "orgao": "Plenário",
+  "relator": "Cleber Muniz Gavi (conselheiro substituto)",
+  "data": "2025-10-02",
+  "data_tipo": "publicado em",
+  "titulo": "Qual o marco temporal da revisão geral anual do subsídio dos vereadores?",
+  "tese": "A data da última revisão efetivamente concedida, mesmo que tenha sido implementada com atraso. Entre uma revisão e outra deve haver no mínimo 12 meses; se houver atraso, a revisão pode cobrir o período acumulado desde a última, mas não pode incluir períodos anteriores não contemplados pelas revisões passadas.",
+  "contexto": "Alteração da alínea \"c\" do item 1 do Prejulgado n. 1686.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 135",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00094477"
+ },
+ {
+  "slug": "tcesc-prejulgado-2543-camara-patrocinio-vereador-mirim",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 2543 (Decisão 1354/2025)",
+  "processo": "CON 25/00153317",
+  "orgao": "Plenário",
+  "relator": "Cleber Muniz Gavi (conselheiro substituto)",
+  "data": "2025-11-27",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode receber patrocínio privado para custear o programa Vereador Mirim?",
+  "tese": "Não. O duodécimo é a fonte exclusiva de receita da Câmara (arts. 29-A e 168 da CF), por isso ela não pode receber recursos por patrocínio ou instrumentos semelhantes para custear seus programas. Pode, porém, firmar acordos de cooperação para executá-los, sem transferência de recursos financeiros, com finalidade pública, transparência e sem promover a imagem do parceiro privado.",
+  "contexto": "Resposta a consulta; Prejulgado n. 2543.",
+  "assuntos": [
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 136",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00153317"
+ },
+ {
+  "slug": "tcesc-in-40-2025-fiscalizacao-emendas-parlamentares",
+  "tribunal": "TCE-SC",
+  "tipo": "Processo normativo",
+  "numero": "Instrução Normativa TC-40/2025",
+  "processo": "PNO 25/80035960",
+  "orgao": "Plenário",
+  "relator": "Adircélio de Moraes Ferreira Júnior",
+  "data": "2025-12-08",
+  "data_tipo": "publicado em",
+  "titulo": "Que regras de transparência valem para as emendas parlamentares municipais?",
+  "tese": "O TCE/SC passou a fiscalizar as emendas parlamentares estaduais e municipais em todo o ciclo, da aprovação na LOA ao beneficiário final. Os órgãos jurisdicionados devem divulgar informações completas das emendas em sistema de acesso público, garantir a rastreabilidade dos recursos (art. 163-A da CF e ADPF 854), identificar cada emenda de forma padronizada e integrar os sistemas de planejamento, orçamento, finanças e controle interno, com prazo até 1º/1/2026.",
+  "contexto": "Instrução Normativa editada pelo Tribunal.",
+  "assuntos": [
+   "orcamento-emendas",
+   "transparencia"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 137",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F80035960"
+ },
+ {
+  "slug": "tcesc-consulta-47-2026-revisao-geral-iniciativa-cada-poder",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Decisão 47/2026",
+  "processo": "CON 25/00060734",
+  "orgao": "Plenário",
+  "relator": "Wilson Rogério Wan-Dall",
+  "data": "2026-02-13",
+  "data_tipo": "publicado em",
+  "titulo": "A revisão geral anual dos servidores da Câmara depende de lei de iniciativa própria?",
+  "tese": "Sim. A revisão geral anual (art. 37, X, da CF) tem caráter geral, mas é concedida por lei específica observada a iniciativa de cada Poder. A lei pode alcançar agentes políticos se houver previsão expressa; no caso dos vereadores, também deve respeitar os arts. 29, VI e VII, 29-A e 37, XI, da CF.",
+  "contexto": "Reforma dos Prejulgados n. 2102 e 1686 e revogação do Prejulgado n. 1499.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "pessoal",
+   "separacao-poderes"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 138",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00060734"
+ },
+ {
+  "slug": "tcesc-prejulgado-2553-suplente-licenca-maternidade-vereadora",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 2553 (Decisão 276/2026)",
+  "processo": "CON 25/00136579",
+  "orgao": "Plenário",
+  "relator": "Sabrina Nunes Iocken (conselheira substituta)",
+  "data": "2026-03-09",
+  "data_tipo": "publicado em",
+  "titulo": "Quando a Câmara convoca suplente? E como fica a licença-maternidade da vereadora?",
+  "tese": "O suplente só é convocado se a licença do titular passar de 120 dias (art. 56, § 1º, da CF, por simetria), depois do afastamento formal, e o titular não pode voltar antes do fim da licença. Lei Orgânica e Regimento Interno devem garantir licença-maternidade à vereadora que a pedir formalmente; se ela preferir não usufruir, podem permitir participação remota com voto virtual.",
+  "contexto": "Prejulgado n. 2553 e novos itens no Prejulgado n. 2503.",
+  "assuntos": [
+   "pessoal",
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 139",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00136579"
+ },
+ {
+  "slug": "tcesc-prejulgado-2555-subsidio-prefeito-mesma-legislatura",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 2555 (Decisão 397/2026)",
+  "processo": "CON 24/00599640",
+  "orgao": "Plenário",
+  "relator": "Luiz Eduardo Cherem",
+  "data": "2026-03-26",
+  "data_tipo": "publicado em",
+  "titulo": "O subsídio do prefeito e dos secretários pode ser alterado na mesma legislatura? E o dos vereadores?",
+  "tese": "O de prefeito, vice e secretários pode, inclusive em ano eleitoral se a Lei Orgânica não proibir, observado o art. 21 da LRF. O dos vereadores não, por causa da anterioridade (art. 29, VI, da CF). A revisão geral anual só alcança esses agentes se a lei de revisão previr expressamente; não vale previsão de revisão automática para o futuro.",
+  "contexto": "Resposta a consulta; Prejulgado n. 2555. O tema está pendente no STF.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 139",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=24%2F00599640"
+ },
+ {
+  "slug": "tcesc-rec-53-2026-presidente-camara-subsidio-acima-teto",
+  "tribunal": "TCE-SC",
+  "tipo": "Recurso de Reconsideração",
+  "numero": "Acórdão 53/2026",
+  "processo": "REC 25/00162812",
+  "orgao": "Plenário",
+  "relator": "Luiz Eduardo Cherem",
+  "data": "2026-04-01",
+  "data_tipo": "publicado em",
+  "titulo": "Presidente da Câmara que continua recebendo acima do teto responde pelo dano?",
+  "tese": "Sim. O TCE/SC manteve débito e multa à presidente da Câmara que recebeu subsídio acima do limite do art. 29, VI, da CF. Depois da ciência formal da irregularidade, manter o pagamento configurou erro grosseiro, pois era dever da gestora corrigir de imediato.",
+  "contexto": "Recurso em tomada de contas especial de Câmara Municipal.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 140",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00162812"
+ },
+ {
+  "slug": "tcesc-consulta-499-2026-vereador-funcao-gratificada-executivo",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Decisão 499/2026",
+  "processo": "CON 26/00010666",
+  "orgao": "Plenário",
+  "relator": "Luiz Roberto Herbst",
+  "data": "2026-04-30",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode ocupar cargo em comissão ou função gratificada na Prefeitura?",
+  "tese": "Não, nem com horários compatíveis. A acumulação do mandato com cargo em comissão ou função gratificada na administração direta, autárquica ou fundacional é vedada (arts. 29, IX, e 54 da CF) e viola a separação dos Poderes, a moralidade e a impessoalidade.",
+  "contexto": "Alteração do item 3 do Prejulgado n. 69 em resposta a consulta.",
+  "assuntos": [
+   "pessoal",
+   "separacao-poderes"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 140",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=26%2F00010666"
+ },
+ {
+  "slug": "tcesc-consulta-538-2026-decimo-terceiro-vereadores-lei-anterior",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Decisão 538/2026",
+  "processo": "CON 25/00212003",
+  "orgao": "Plenário",
+  "relator": "Luiz Eduardo Cherem",
+  "data": "2026-05-13",
+  "data_tipo": "publicado em",
+  "titulo": "Se a Câmara não fixou o subsídio da nova legislatura, o 13º pode ser pago pela lei anterior?",
+  "tese": "Pode, se a lei anterior, que continua aplicável por falta de nova norma válida, previr o 13º. A legislatura em exercício deve regularizar a situação e fixar os subsídios da legislatura seguinte, respeitando a anterioridade.",
+  "contexto": "Reforma do Prejulgado n. 1602.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 141",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00212003"
+ },
+ {
+  "slug": "tcesc-prejulgado-2558-uniformes-vereadores-servidores",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta (prejulgado)",
+  "numero": "Prejulgado 2558 (Decisão 543/2026)",
+  "processo": "CON 25/00124210",
+  "orgao": "Plenário",
+  "relator": "José Nei Alberton Ascari",
+  "data": "2026-05-28",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode comprar uniformes para vereadores e servidores?",
+  "tese": "Pode, com motivação, previsão orçamentária e sem promoção de pessoas ou partidos. O uso é facultativo para os vereadores. A compra segue a Lei 14.133/2021, em regra por pregão eletrônico, com estudo técnico preliminar e termo de referência; a dispensa por valor é possível dentro do limite anual por unidade gestora, sem parcelamento. Equipamentos de segurança para fiscalizações também são permitidos.",
+  "contexto": "Resposta a consulta; Prejulgado n. 2558.",
+  "assuntos": [
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 141",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00124210"
+ },
+ {
+  "slug": "tcesc-rep-170-2026-subsidio-vereadores-escalonado-irregular",
+  "tribunal": "TCE-SC",
+  "tipo": "Representação",
+  "numero": "Decisão 170/2026",
+  "processo": "REP 25/00083513",
+  "orgao": "Primeira Câmara",
+  "relator": "Wilson Rogério Wan-Dall",
+  "data": "2026-07-07",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode fixar subsídio escalonado, com aumentos anuais, para a legislatura seguinte?",
+  "tese": "Não, para o TCE/SC. A fixação escalonada para 2025-2028, com reajustes anuais, viola a anterioridade e a moralidade. O Tribunal determinou que a Câmara pague durante toda a legislatura o valor fixado na lei, admitindo apenas a revisão geral anual com previsão legal específica.",
+  "contexto": "Representação sobre lei de subsídios de Câmara Municipal. O TCE-CE admite, em tese, a fixação escalonada (Acórdão 5770/2026).",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 143",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00083513"
+ },
+ {
+  "slug": "tcesc-enunciado-2565-estatuto-unico-servidores-camara",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Enunciado 2565 (Decisão 578/2026)",
+  "processo": "CON 25/00178573",
+  "orgao": "Plenário",
+  "relator": "Cleber Muniz Gavi (conselheiro substituto)",
+  "data": "2026-07-08",
+  "data_tipo": "publicado em",
+  "titulo": "A Câmara pode ter um estatuto próprio para seus servidores?",
+  "tese": "Não. O Estatuto dos Servidores Públicos Municipais vale para os servidores do Executivo e do Legislativo, e a Câmara não pode adotar estatuto específico por norma própria. Nova lei que regule integralmente o plano de cargos e salários revoga as anteriores.",
+  "contexto": "Enunciado de Consulta n. 2565, com remissão aos Enunciados n. 1732 e 1925.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 143",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00178573"
+ },
+ {
+  "slug": "tcesc-rla-242-2026-camara-comissionados-controle-interno",
+  "tribunal": "TCE-SC",
+  "tipo": "Auditoria de atos de pessoal",
+  "numero": "Decisão 242/2026",
+  "processo": "RLA 24/80079397",
+  "orgao": "Primeira Câmara",
+  "relator": "Sabrina Nunes Iocken (conselheira substituta)",
+  "data": "2026-08-03",
+  "data_tipo": "publicado em",
+  "titulo": "Quantos comissionados uma Câmara pode ter, e para quê?",
+  "tese": "O TCE/SC julgou irregulares o excesso de comissionados em relação aos efetivos, o uso de comissionados em funções burocráticas e técnicas, a falta de controle interno estruturado e a gratificação de fiscal de contrato a quem não tinha qualificação. Determinou concurso público, limite de dois assessores parlamentares por vereador, exoneração dos excedentes, concurso para controlador interno e restrição da gratificação de fiscal a servidores capacitados.",
+  "contexto": "Auditoria de atos de pessoal de Câmara de Vereadores.",
+  "assuntos": [
+   "pessoal",
+   "controle-interno"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 144",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=24%2F80079397"
+ },
+ {
+  "slug": "tcesc-rep-271-2026-camara-cargos-comissao-procurador",
+  "tribunal": "TCE-SC",
+  "tipo": "Representação",
+  "numero": "Decisão 271/2026",
+  "processo": "REP 24/80032595",
+  "orgao": "Primeira Câmara",
+  "relator": "Wilson Rogério Wan-Dall",
+  "data": "2026-08-27",
+  "data_tipo": "publicado em",
+  "titulo": "Assessor jurídico e de comunicação da Câmara podem ser cargos em comissão?",
+  "tese": "Não quando exercem funções técnicas, burocráticas ou operacionais. O TCE/SC determinou à Câmara extinguir esses cargos comissionados, limitar a comissão a direção, chefia e assessoramento, criar cargos efetivos de procurador e de contador, separar as atribuições do técnico em contabilidade das do controle interno e exigir nível superior para diretor financeiro.",
+  "contexto": "Representação sobre cargos e horas extras em Câmara Municipal.",
+  "assuntos": [
+   "pessoal",
+   "controle-interno"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 144",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=24%2F80032595"
+ },
+ {
+  "slug": "tcesc-enunciado-2571-diarias-vereadores-alteracao-voo",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Enunciado 2571 (Acórdão 114/2026)",
+  "processo": "CON 26/00095122",
+  "orgao": "Plenário",
+  "relator": "José Nei Alberton Ascari",
+  "data": "2026-09-03",
+  "data_tipo": "publicado em",
+  "titulo": "Vereador pode ficar com a diária se a companhia aérea pagou hotel e alimentação?",
+  "tese": "Não. Se a companhia aérea arcou com hospedagem e alimentação por atraso, cancelamento ou remarcação de voo, manter a diária integral seria ressarcir duas vezes a mesma despesa. É preciso prestar contas após o retorno, apurar os valores que perderam a finalidade e devolvê-los.",
+  "contexto": "Resposta a consulta; Enunciado de Consulta n. 2571.",
+  "assuntos": [
+   "verbas-indenizatorias"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 145",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=26%2F00095122"
+ },
+ {
+  "slug": "tcesc-enunciado-2572-servidor-vereador-remuneracao-origem",
+  "tribunal": "TCE-SC",
+  "tipo": "Consulta",
+  "numero": "Enunciado 2572 (Acórdão 135/2026)",
+  "processo": "CON 25/00162570",
+  "orgao": "Plenário",
+  "relator": "Aderson Flores",
+  "data": "2026-09-18",
+  "data_tipo": "publicado em",
+  "titulo": "Servidor afastado para ser vereador que opta pelo salário do cargo: quem paga?",
+  "tese": "O órgão de origem paga a remuneração do servidor que, por incompatibilidade de horários, se afastou e optou pela remuneração do cargo efetivo (art. 38, III, da CF), incluindo 13º e adicional de férias. Professor afastado para o mandato não pode ser pago com recursos do FUNDEB.",
+  "contexto": "Resposta a consulta; Enunciado de Consulta n. 2572.",
+  "assuntos": [
+   "pessoal"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência TCE/SC n. 145",
+  "fonte_url": "https://virtual.tce.sc.gov.br/pwa/#/processo?nu_proc=25%2F00162570"
  }
 ]
