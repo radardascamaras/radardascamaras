@@ -2030,5 +2030,26 @@
   "escopo": "especifica",
   "fonte": "Informativo de Jurisprudência n. 139",
   "fonte_url": "https://www.tcees.tc.br/wp-content/uploads/formidable/44/Informativo-de-Jurisprudencia-139.pdf"
+ },
+ {
+  "slug": "tcees-parecer-consulta-7-2026-guarda-descarte-documentos",
+  "tribunal": "TCE-ES",
+  "tipo": "Parecer em Consulta",
+  "numero": "Parecer em Consulta TC-7/2026",
+  "processo": "TC-05715/2025",
+  "orgao": "Plenário",
+  "relator": "Rodrigo Coelho do Carmo",
+  "data": "2026-04-23",
+  "data_tipo": "sessão de",
+  "titulo": "Por quanto tempo guardar documentos de despesas antes de descartá-los?",
+  "tese": "O TCE-ES não autoriza descarte de documentos: a gestão documental, incluindo guarda e eliminação, cabe às instituições arquivísticas de cada ente (Lei 8.159/1991, arts. 17 e 21). Mesmo assim, o Tribunal orienta guardar por 10 anos, contados do julgamento, os documentos ligados a contas de gestão, e não apenas os 5 anos da prescrição, porque prazo prescricional e prazo de guarda não se confundem. Os documentos das contas de governo devem ser guardados permanentemente.",
+  "contexto": "Consulta formulada por órgãos do Poder Executivo do Espírito Santo (gestão, controle, Arquivo Público e PRODEST). É regra geral que vale também para o acervo da Câmara. Deliberação unânime nos termos do voto-vista do conselheiro Sebastião Carlos Ranna de Macedo, acolhido pelo relator; o Tribunal também recomendou ao Executivo estadual revisar suas normas de temporalidade e destinação de documentos. Conferência do inteiro teor em www.tcees.tc.br, identificador 2E702-BB7AE-74424.",
+  "assuntos": [
+   "transparencia",
+   "patrimonio"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Parecer em Consulta TC-7/2026 (inteiro teor)",
+  "fonte_url": "https://www.tcees.tc.br/"
  }
 ]
