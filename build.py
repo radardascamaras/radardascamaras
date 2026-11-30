@@ -15,7 +15,7 @@ ADSENSE_CLIENT = ''
 NEWSLETTER_ACTION = ''
 NEWSLETTER_FIELD = 'EMAIL'
 # Estatística e públicos. Vazio = desligado. Só carregam depois que o visitante aceita os cookies.
-GA_ID = ''        # Google Analytics 4: ID de métricas, ex.: G-XXXXXXXXXX
+GA_ID = 'G-EGMNVLKD6W'        # Google Analytics 4: ID de métricas, ex.: G-XXXXXXXXXX
 META_PIXEL_ID = ''  # Meta (Facebook/Instagram): ID do Pixel, só números   # nome do campo de e-mail exigido pelo serviço
 
 ASSUNTOS = {
@@ -65,7 +65,8 @@ def tracking(root):
           "if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];"
           "s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
           f"fbq('init','{META_PIXEL_ID}');fbq('track','PageView');") if META_PIXEL_ID else ''
-    return f'''<div id="ck" class="ck" role="region" aria-label="Aviso de cookies" hidden><p>Usamos cookies para medir as visitas e melhorar o site, inclusive com ferramentas do Google e da Meta. Veja a <a href="{root}privacidade.html">política de privacidade</a>.</p>
+    quem = 'do Google e da Meta' if GA_ID and META_PIXEL_ID else ('do Google' if GA_ID else 'da Meta')
+    return f'''<div id="ck" class="ck" role="region" aria-label="Aviso de cookies" hidden><p>Usamos cookies para medir as visitas e melhorar o site, inclusive com ferramentas {quem}. Veja a <a href="{root}privacidade.html">política de privacidade</a>.</p>
 <div><button type="button" class="ui ck-n">Recusar</button><button type="button" class="ui ck-s">Aceitar</button></div></div>
 <script>(function(){{var K='radar-ck',v=null;try{{v=localStorage.getItem(K)}}catch(x){{}}
 function load(){{{ga}{fb}}}
