@@ -10,6 +10,10 @@ SITE_URL = 'https://radardascamaras.com.br'
 PREVIEW = '--preview' in sys.argv
 # Quando o AdSense for aprovado, cole aqui o seu ID (ca-pub-...). Vazio = sem anúncios.
 ADSENSE_CLIENT = ''
+# Pop-up de inscrição por e-mail. Cole aqui o endereço de envio (action) do formulário
+# do serviço de e-mail marketing (Brevo, Mailchimp etc.). Vazio = pop-up desligado.
+NEWSLETTER_ACTION = ''
+NEWSLETTER_FIELD = 'EMAIL'   # nome do campo de e-mail exigido pelo serviço
 
 ASSUNTOS = {
  'subsidio-vereadores': 'Subsídio dos vereadores',
@@ -49,6 +53,32 @@ def load():
 
 RADAR_LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fbeff3" stroke-width="2"/><circle cx="16" cy="16" r="8" fill="none" stroke="#fbeff3" stroke-opacity=".6" stroke-width="1.5"/><path d="M16 16 L27 9" stroke="#ff5a3c" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="11" r="2.4" fill="#ff5a3c"/></svg>'
 
+def newsletter_popup(root):
+    if not NEWSLETTER_ACTION:
+        return ''
+    return f'''<div id="nl" class="nl" role="dialog" aria-modal="true" aria-labelledby="nl-t" hidden>
+<div class="nl-box"><button type="button" class="nl-x" aria-label="Fechar">&times;</button>
+<p class="nl-k ui">Radar das Câmaras</p>
+<h2 id="nl-t">Receba as novas decisões por e-mail</h2>
+<p>Toda semana o Radar reúne o que os Tribunais de Contas decidiram sobre câmaras municipais. Deixe seu e-mail e receba o resumo.</p>
+<form id="nl-f" action="{e(NEWSLETTER_ACTION)}" method="post" target="nl-frame">
+<label class="sr" for="nl-e" style="position:absolute;left:-9999px">Seu e-mail</label>
+<input id="nl-e" name="{e(NEWSLETTER_FIELD)}" type="email" required autocomplete="email" placeholder="seu@email.com.br">
+<button type="submit" class="ui">Quero receber</button>
+<p class="nl-p">Usamos o e-mail só para enviar as atualizações; você pode cancelar quando quiser. Veja a <a href="{root}privacidade.html">política de privacidade</a>.</p>
+</form><p id="nl-ok" class="nl-ok" hidden>Pronto! Confira sua caixa de entrada para confirmar a inscrição.</p>
+<iframe name="nl-frame" title="envio" hidden></iframe></div></div>
+<script>(function(){{var K='radar-nl',d=document.getElementById('nl');if(!d)return;
+function g(){{try{{return localStorage.getItem(K)}}catch(x){{return null}}}}function s(v){{try{{localStorage.setItem(K,v)}}catch(x){{}}}}
+var v=g();if(v==='ok'||(v&&Date.now()-+v<30*864e5))return;var shown=0;
+function open(){{if(shown)return;shown=1;d.hidden=false;document.getElementById('nl-e').focus({{preventScroll:true}})}}
+function close(){{d.hidden=true;s(String(Date.now()))}}
+setTimeout(open,25000);addEventListener('scroll',function(){{if(scrollY>(document.body.scrollHeight-innerHeight)*.5)open()}},{{passive:true}});
+d.querySelector('.nl-x').onclick=close;d.addEventListener('click',function(ev){{if(ev.target===d)close()}});
+addEventListener('keydown',function(ev){{if(ev.key==='Escape'&&!d.hidden)close()}});
+document.getElementById('nl-f').addEventListener('submit',function(){{s('ok');setTimeout(function(){{document.getElementById('nl-f').hidden=true;document.getElementById('nl-ok').hidden=false;setTimeout(function(){{d.hidden=true}},4000)}},300)}});
+}})();</script>'''
+
 def page(title, desc, body, root, canonical, jsonld=None):
     ads = ''
     if ADSENSE_CLIENT and not PREVIEW:
@@ -73,6 +103,7 @@ def page(title, desc, body, root, canonical, jsonld=None):
 <div><a href="{root}assuntos.html">Assuntos</a><br><a href="{root}tribunais.html">Tribunais</a><br><a href="{root}sobre.html">Sobre o projeto</a></div>
 <div><a href="{root}privacidade.html">Política de privacidade</a><br><a href="{root}contato.html">Contato</a></div>
 </div><p class="wrap" style="margin-top:18px">Site independente, sem vínculo com os Tribunais de Contas. Os resumos não substituem o inteiro teor das decisões; consulte sempre a fonte oficial.</p></footer>
+{newsletter_popup(root)}
 </body></html>'''
 
 def ad_slot():
@@ -274,10 +305,12 @@ q.addEventListener('input',apply);apply();
         'Capacitação sob medida para câmaras municipais e regiões: subsídios, duodécimo, controle interno, pessoal e licitações com as decisões do Tribunal de Contas do seu estado.', b, '', 'cursos'))
     pages.append('cursos')
 
+    NL_PRIV = ('<h2>Inscrição por e-mail</h2><p>Se você se inscrever para receber as atualizações, seu e-mail será usado apenas para enviar o resumo das novas decisões. '
+               'O cadastro é guardado pelo serviço de envio de e-mails contratado pelo Radar, e você pode cancelar a inscrição a qualquer momento pelo link presente em cada mensagem.</p>') if NEWSLETTER_ACTION else ''
     inst('privacidade', 'Política de privacidade — Radar das Câmaras', 'Política de privacidade', f'''
 <p>Atualizada em {dbr(datetime.date.today().isoformat())}.</p>
 <h2>Dados coletados</h2><p>O site não exige cadastro. Podem ser coletados dados de navegação (páginas visitadas, tipo de navegador e dispositivo, endereço IP de forma anonimizada) por ferramentas de estatística e de publicidade.</p>
-<h2>Cookies e publicidade</h2><p>Este site pode exibir anúncios do Google AdSense. O Google e seus parceiros usam cookies para exibir anúncios com base em visitas anteriores a este e a outros sites. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (adssettings.google.com) e saber mais em policies.google.com/technologies/ads.</p>
+{NL_PRIV}<h2>Cookies e publicidade</h2><p>Este site pode exibir anúncios do Google AdSense. O Google e seus parceiros usam cookies para exibir anúncios com base em visitas anteriores a este e a outros sites. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (adssettings.google.com) e saber mais em policies.google.com/technologies/ads.</p>
 <h2>Seus direitos (LGPD)</h2><p>Você pode solicitar informações sobre o tratamento de seus dados, correção ou eliminação, pelo canal indicado na página de contato. Os dados são tratados com base no legítimo interesse e no consentimento, nos termos da Lei 13.709/2018.</p>
 <h2>Links externos</h2><p>As decisões apontam para os sites oficiais dos tribunais, que têm políticas próprias.</p>''')
     inst('contato', 'Contato — Radar das Câmaras', 'Contato', '''
