@@ -13,7 +13,10 @@ ADSENSE_CLIENT = ''
 # Pop-up de inscrição por e-mail. Cole aqui o endereço de envio (action) do formulário
 # do serviço de e-mail marketing (Brevo, Mailchimp etc.). Vazio = pop-up desligado.
 NEWSLETTER_ACTION = ''
-NEWSLETTER_FIELD = 'EMAIL'   # nome do campo de e-mail exigido pelo serviço
+NEWSLETTER_FIELD = 'EMAIL'
+# Estatística e públicos. Vazio = desligado. Só carregam depois que o visitante aceita os cookies.
+GA_ID = ''        # Google Analytics 4: ID de métricas, ex.: G-XXXXXXXXXX
+META_PIXEL_ID = ''  # Meta (Facebook/Instagram): ID do Pixel, só números   # nome do campo de e-mail exigido pelo serviço
 
 ASSUNTOS = {
  'subsidio-vereadores': 'Subsídio dos vereadores',
@@ -52,6 +55,24 @@ def load():
     return d
 
 RADAR_LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fbeff3" stroke-width="2"/><circle cx="16" cy="16" r="8" fill="none" stroke="#fbeff3" stroke-opacity=".6" stroke-width="1.5"/><path d="M16 16 L27 9" stroke="#ff5a3c" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="11" r="2.4" fill="#ff5a3c"/></svg>'
+
+def tracking(root):
+    if not (GA_ID or META_PIXEL_ID):
+        return ''
+    ga = (f"var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id={GA_ID}';document.head.appendChild(s);"
+          f"window.dataLayer=window.dataLayer||[];window.gtag=function(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{GA_ID}');") if GA_ID else ''
+    fb = ("!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};"
+          "if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];"
+          "s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
+          f"fbq('init','{META_PIXEL_ID}');fbq('track','PageView');") if META_PIXEL_ID else ''
+    return f'''<div id="ck" class="ck" role="region" aria-label="Aviso de cookies" hidden><p>Usamos cookies para medir as visitas e melhorar o site, inclusive com ferramentas do Google e da Meta. Veja a <a href="{root}privacidade.html">política de privacidade</a>.</p>
+<div><button type="button" class="ui ck-n">Recusar</button><button type="button" class="ui ck-s">Aceitar</button></div></div>
+<script>(function(){{var K='radar-ck',v=null;try{{v=localStorage.getItem(K)}}catch(x){{}}
+function load(){{{ga}{fb}}}
+if(v==='s')return load();if(v==='n')return;var c=document.getElementById('ck');c.hidden=false;
+function set(a){{try{{localStorage.setItem(K,a)}}catch(x){{}}c.hidden=true;if(a==='s')load()}}
+c.querySelector('.ck-s').onclick=function(){{set('s')}};c.querySelector('.ck-n').onclick=function(){{set('n')}};
+}})();</script>'''
 
 def newsletter_popup(root):
     if not NEWSLETTER_ACTION:
@@ -103,7 +124,7 @@ def page(title, desc, body, root, canonical, jsonld=None):
 <div><a href="{root}assuntos.html">Assuntos</a><br><a href="{root}tribunais.html">Tribunais</a><br><a href="{root}sobre.html">Sobre o projeto</a></div>
 <div><a href="{root}privacidade.html">Política de privacidade</a><br><a href="{root}contato.html">Contato</a></div>
 </div><p class="wrap" style="margin-top:18px">Site independente, sem vínculo com os Tribunais de Contas. Os resumos não substituem o inteiro teor das decisões; consulte sempre a fonte oficial.</p></footer>
-{newsletter_popup(root)}
+{newsletter_popup(root)}{tracking(root)}
 </body></html>'''
 
 def ad_slot():
@@ -307,10 +328,14 @@ q.addEventListener('input',apply);apply();
 
     NL_PRIV = ('<h2>Inscrição por e-mail</h2><p>Se você se inscrever para receber as atualizações, seu e-mail será usado apenas para enviar o resumo das novas decisões. '
                'O cadastro é guardado pelo serviço de envio de e-mails contratado pelo Radar, e você pode cancelar a inscrição a qualquer momento pelo link presente em cada mensagem.</p>') if NEWSLETTER_ACTION else ''
+    TRK_PRIV = ('<h2>Estatística e públicos</h2><p>Com a sua autorização no aviso de cookies, o site usa '
+                + ' e '.join(x for x in ['o Google Analytics' if GA_ID else '', 'o Pixel da Meta (Facebook e Instagram)' if META_PIXEL_ID else ''] if x)
+                + ' para medir as visitas e formar públicos para divulgação do Radar. Se você recusar, essas ferramentas não são carregadas. '
+                'Para mudar a escolha, limpe os dados do site no seu navegador.</p>') if (GA_ID or META_PIXEL_ID) else ''
     inst('privacidade', 'Política de privacidade — Radar das Câmaras', 'Política de privacidade', f'''
 <p>Atualizada em {dbr(datetime.date.today().isoformat())}.</p>
 <h2>Dados coletados</h2><p>O site não exige cadastro. Podem ser coletados dados de navegação (páginas visitadas, tipo de navegador e dispositivo, endereço IP de forma anonimizada) por ferramentas de estatística e de publicidade.</p>
-{NL_PRIV}<h2>Cookies e publicidade</h2><p>Este site pode exibir anúncios do Google AdSense. O Google e seus parceiros usam cookies para exibir anúncios com base em visitas anteriores a este e a outros sites. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (adssettings.google.com) e saber mais em policies.google.com/technologies/ads.</p>
+{NL_PRIV}{TRK_PRIV}<h2>Cookies e publicidade</h2><p>Este site pode exibir anúncios do Google AdSense. O Google e seus parceiros usam cookies para exibir anúncios com base em visitas anteriores a este e a outros sites. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (adssettings.google.com) e saber mais em policies.google.com/technologies/ads.</p>
 <h2>Seus direitos (LGPD)</h2><p>Você pode solicitar informações sobre o tratamento de seus dados, correção ou eliminação, pelo canal indicado na página de contato. Os dados são tratados com base no legítimo interesse e no consentimento, nos termos da Lei 13.709/2018.</p>
 <h2>Links externos</h2><p>As decisões apontam para os sites oficiais dos tribunais, que têm políticas próprias.</p>''')
     inst('contato', 'Contato — Radar das Câmaras', 'Contato', '''
