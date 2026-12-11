@@ -9,7 +9,7 @@ OUT = os.path.join(BASE, 'dist')
 SITE_URL = 'https://radardascamaras.com.br'
 PREVIEW = '--preview' in sys.argv
 # Quando o AdSense for aprovado, cole aqui o seu ID (ca-pub-...). Vazio = sem anúncios.
-ADSENSE_CLIENT = ''
+ADSENSE_CLIENT = 'ca-pub-6604758269869486'
 # Pop-up de inscrição por e-mail. Cole aqui o endereço de envio (action) do formulário
 # do serviço de e-mail marketing (Brevo, Mailchimp etc.). Vazio = pop-up desligado.
 NEWSLETTER_ACTION = ''
@@ -348,6 +348,8 @@ q.addEventListener('input',apply);apply();
     today = datetime.date.today().isoformat()
     sm = ''.join(f'<url><loc>{SITE_URL}/{p}</loc><lastmod>{today}</lastmod></url>' for p in pages)
     write('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
+    if ADSENSE_CLIENT:
+        write('ads.txt', f"google.com, {ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
     write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n')
     print(f'{len(pages)} páginas geradas em {OUT}')
 
