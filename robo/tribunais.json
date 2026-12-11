@@ -49,7 +49,8 @@
  {
   "sigla": "TCE-BA",
   "metodo": "manual",
-  "home": "https://www.tce.ba.gov.br/"
+  "home": "https://www.tce.ba.gov.br/",
+  "dica": "Abre no navegador no Brasil, mas não na coleta: bloqueia IP de fora do Brasil."
  },
  {
   "sigla": "TCE-RJ",
@@ -89,7 +90,8 @@
  {
   "sigla": "TCE-MT",
   "metodo": "manual",
-  "home": "https://www.tce.mt.gov.br/"
+  "home": "https://www.tce.mt.gov.br/",
+  "dica": "Boletim de Jurisprudência (BJ, bimestral) até o n. 87 (nov-dez/2023) e edição consolidada fev/2014–dez/2023 já analisados (download em www.tce.mt.gov.br/index.php/conteudo/download/...). A partir de 2024 procurar o \"Informativo de Precedentes TCE-MT\" (edição 1 em diante) por busca na web. Site bloqueia IP de fora do Brasil; se não baixar, pedir os PDFs ao Carlos."
  },
  {
   "sigla": "TCE-CE",
@@ -149,17 +151,20 @@
  {
   "sigla": "TCE-AC",
   "metodo": "manual",
-  "home": "https://www.tceac.tc.br/"
+  "home": "https://tceac.tc.br/site/",
+  "dica": "Informativo de Jurisprudência trimestral em tceac.tc.br/site/inicio/jurisprudencia/ (1º e 2º trimestres de 2026 já vistos, sem tema de câmara; o do 1º trimestre é imagem e precisa de OCR). Site bloqueia IP de fora do Brasil."
  },
  {
   "sigla": "TCE-AP",
   "metodo": "manual",
-  "home": "https://www.tce.ap.gov.br/"
+  "home": "https://www.tce.ap.gov.br/",
+  "dica": "Respostas a consultas em www.tce.ap.gov.br/jurisprudencia/respostas-consultas. Site bloqueia IP de fora do Brasil."
  },
  {
   "sigla": "TCE-RR",
   "metodo": "manual",
-  "home": "https://www.tcerr.tc.br/"
+  "home": "https://www.tcerr.tc.br/",
+  "dica": "Informativos em transparencia.tcerr.tc.br/#/sessoes/jurisprudencia/informativos (página em JavaScript). Site bloqueia IP de fora do Brasil."
  },
  {
   "sigla": "TCDF",

@@ -242,5 +242,13 @@
  "TCE-SC": {
   "ultimo": 145,
   "nota": "Informativos 129-131 e 133-145 analisados em 30/11/2026 (enviados pelo usuário); n. 132 não analisado"
+ },
+ "TCE-MT": {
+  "ultimo": 87,
+  "nota": "BJ até 87/2023 e consolidado 2014–2023 analisados em 11/12/2026"
+ },
+ "TCE-AC": {
+  "ultimo": 0,
+  "nota": "Informativos 1º e 2º tri/2026 vistos em 11/12/2026, sem tema de câmara"
  }
 }
