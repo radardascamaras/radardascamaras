@@ -12,6 +12,7 @@ PREVIEW = '--preview' in sys.argv
 ADSENSE_CLIENT = 'ca-pub-6604758269869486'
 # Pop-up de inscrição por e-mail. Cole aqui o endereço de envio (action) do formulário
 # do serviço de e-mail marketing (Brevo, Mailchimp etc.). Vazio = pop-up desligado.
+CONTATO_EMAIL = 'contato@radardascamaras.com.br'
 NEWSLETTER_ACTION = ''
 NEWSLETTER_FIELD = 'EMAIL'
 # Estatística e públicos. Vazio = desligado. Só carregam depois que o visitante aceita os cookies.
@@ -285,6 +286,10 @@ q.addEventListener('input',apply);apply();
     inst('sobre', 'Sobre — Radar das Câmaras', 'Sobre o Radar das Câmaras', '''
 <p>O Radar das Câmaras reúne, num só lugar, as decisões dos Tribunais de Contas que tratam da gestão das câmaras municipais: subsídio de vereadores, repasse do duodécimo, controle interno, pessoal, licitações, transparência e julgamento das contas do prefeito.</p>
 <p>Cada decisão traz um resumo em linguagem direta, a ficha com número, órgão julgador, relator e data, e o link para o documento oficial do tribunal. O acervo é atualizado periodicamente a partir dos informativos de jurisprudência publicados pelos próprios tribunais.</p>
+<h2>Quem mantém</h2>
+<p>O Radar das Câmaras é mantido por Carlos Átila Emerick Soares, advogado (OAB/ES 15.650) e servidor público com atuação no controle interno do Poder Legislativo municipal. Sugestões, correções e contatos: <a href="mailto:''' + CONTATO_EMAIL + '''">''' + CONTATO_EMAIL + '''</a>.</p>
+<h2>Como os resumos são feitos</h2>
+<p>Os informativos, ementários, súmulas e consultas dos Tribunais de Contas são acompanhados semanalmente. Desses documentos, são selecionadas apenas as decisões que tratam da câmara municipal ou que também se aplicam a ela. A seleção e a redação dos resumos contam com apoio de ferramentas de inteligência artificial, sempre a partir do texto oficial, que fica indicado em cada página. Se encontrar algum erro, avise pelo e-mail de contato.</p>
 <h2>Como ler as etiquetas</h2>
 <p><b>Específica de câmara</b>: a decisão trata diretamente de câmara municipal, vereadores ou Poder Legislativo municipal. <b>Aplicável à câmara</b>: decisão de alcance geral cujo entendimento também vale para as câmaras.</p>
 <h2>Aviso</h2>
@@ -337,13 +342,18 @@ q.addEventListener('input',apply);apply();
 <p>Atualizada em {dbr(datetime.date.today().isoformat())}.</p>
 <h2>Dados coletados</h2><p>O site não exige cadastro. Podem ser coletados dados de navegação (páginas visitadas, tipo de navegador e dispositivo, endereço IP de forma anonimizada) por ferramentas de estatística e de publicidade.</p>
 {NL_PRIV}{TRK_PRIV}<h2>Cookies e publicidade</h2><p>Este site pode exibir anúncios do Google AdSense. O Google e seus parceiros usam cookies para exibir anúncios com base em visitas anteriores a este e a outros sites. Você pode desativar a publicidade personalizada nas Configurações de anúncios do Google (adssettings.google.com) e saber mais em policies.google.com/technologies/ads.</p>
-<h2>Seus direitos (LGPD)</h2><p>Você pode solicitar informações sobre o tratamento de seus dados, correção ou eliminação, pelo canal indicado na página de contato. Os dados são tratados com base no legítimo interesse e no consentimento, nos termos da Lei 13.709/2018.</p>
+<h2>Seus direitos (LGPD)</h2><p>Você pode solicitar informações sobre o tratamento de seus dados, correção ou eliminação, pelo e-mail {CONTATO_EMAIL}. Os dados são tratados com base no legítimo interesse e no consentimento, nos termos da Lei 13.709/2018.</p>
 <h2>Links externos</h2><p>As decisões apontam para os sites oficiais dos tribunais, que têm políticas próprias.</p>''')
     inst('contato', 'Contato — Radar das Câmaras', 'Contato', '''
 <p>Sugestões de decisões, correções nos resumos ou interesse no curso: escreva para o e-mail de contato do Radar das Câmaras.</p>
-<p class="box">E-mail de contato: será publicado aqui quando o domínio estiver ativo.</p>
+<p class="box">E-mail: <a href="mailto:''' + CONTATO_EMAIL + '''">''' + CONTATO_EMAIL + '''</a></p>
+<p>Respondemos em até cinco dias úteis. Pedidos sobre dados pessoais (LGPD) também podem ser feitos por este e-mail.</p>
 <p class="aviso">O Radar das Câmaras não presta consultoria por este canal sobre casos concretos.</p>''')
 
+    write('404.html', page('Página não encontrada — Radar das Câmaras', 'Página não encontrada',
+        '<header class="top band"><div class="wrap"><h1>Página não encontrada</h1></div></header><main class="band"><div class="wrap prose">'
+        '<p>O endereço que você procurou não existe ou mudou de lugar.</p>'
+        '<p><a href="/">Voltar à página inicial</a>, ver os <a href="/assuntos.html">assuntos</a> ou os <a href="/tribunais.html">tribunais</a>.</p></div></main>', '/', '404'))
     # SEO
     today = datetime.date.today().isoformat()
     sm = ''.join(f'<url><loc>{SITE_URL}/{p}</loc><lastmod>{today}</lastmod></url>' for p in pages)
