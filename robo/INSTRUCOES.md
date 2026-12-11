@@ -57,8 +57,9 @@ Entra no site só o que trata da câmara municipal como órgão ou dos vereadore
 
 Não entra uma decisão sobre a prefeitura só porque um vereador fez a denúncia.
 
-Cada decisão vira uma entrada em `data/decisoes.json`, com o mesmo esquema das existentes:
-- `slug`: único
+**Nada é publicado sem a aprovação do Carlos** (o site afirma que cada novo resumo passa por revisão humana).
+Cada decisão vira uma entrada em **`data/pendentes.json`** (nunca direto em `data/decisoes.json`), com o mesmo esquema das publicadas:
+- `slug`: único (não pode repetir nenhum de `decisoes.json` nem de `pendentes.json`)
 - `tribunal`, `tipo`, `numero`, `processo`, `orgao`, `relator`
 - `data`: no formato AAAA-MM-DD
 - `data_tipo`
@@ -76,18 +77,26 @@ Regras:
 - Não invente dado que não esteja no documento.
 - Se o tribunal for novo, inclua-o no dicionário `TRIBUNAIS` do `build.py`.
 
-## 4. Publicar
+## 4. Guardar para revisão
 ```
-python3 build.py
 python3 robo/coletar.py --marcar        # registra como vistos os documentos coletados e limpa os pedidos atendidos
-git add -A && git commit -m "Robô: N decisões novas (AAAA-MM-DD)" && git push
+git add -A && git commit -m "Robô: N decisões para revisão (AAAA-MM-DD)" && git push
 ```
+Não rode `build.py` nesta etapa: o site só muda depois da aprovação.
 Faça o commit e o push mesmo quando não houver decisão nova, porque o `vistos.json` mudou.
 
-## 5. Resumo por e-mail
-O resumo deve conter:
-- quantas decisões novas entraram, com título e link de cada uma (https://radardascamaras.com.br/decisao/<slug>.html);
-- quantos documentos foram analisados;
-- o total de decisões no site;
-- a data da coleta da hospedagem e a lista dos tribunais sem acesso a partir dela ("recusado pelo site" ou "bloqueado/sem resposta");
-- qualquer falha: hospedagem sem coleta recente, pedidos não atendidos, erro no git push.
+## 5. Mensagem ao Carlos (SendUserMessage)
+- Se houver pendentes, comece com "N decisões aguardando sua revisão" e cole o texto completo de cada uma, como sai de
+  `python3 robo/publicar.py --listar` (inclui as que sobraram de semanas anteriores). Termine pedindo que ele responda
+  "pode publicar", ou diga quais números publicar, descartar ou ajustar (e como).
+- Depois: quantos documentos foram analisados; o total de decisões publicadas no site; a data da coleta da hospedagem e a
+  lista dos tribunais sem acesso a partir dela ("recusado pelo site" ou "bloqueado/sem resposta");
+- e qualquer falha: hospedagem sem coleta recente, pedidos não atendidos, erro no git push.
+
+## 6. Quando o Carlos responder
+A resposta chega nesta mesma sessão. Atualize o repositório (`git pull`) e:
+- ajustes pedidos: edite a entrada em `data/pendentes.json` exatamente como ele pediu (sem inventar dado que não esteja na fonte);
+- publicar: `python3 robo/publicar.py --todas` (ou os slugs aprovados); descartar: `python3 robo/publicar.py --descartar SLUG`;
+- `python3 build.py`, commit ("Publica N decisões revisadas (AAAA-MM-DD)") e push;
+- responda com o título e o link de cada decisão publicada (https://radardascamaras.com.br/decisao/<slug>.html) e o novo total.
+Se ele aprovar sem ressalvas algo que você mesmo duvidar, publique, mas comente a dúvida na resposta.

@@ -289,7 +289,7 @@ q.addEventListener('input',apply);apply();
 <h2>Quem mantém</h2>
 <p>O Radar das Câmaras é mantido por Carlos Átila Emerick Soares, advogado (OAB/ES 15.650) e servidor público com atuação no controle interno do Poder Legislativo municipal. Sugestões, correções e contatos: <a href="mailto:''' + CONTATO_EMAIL + '''">''' + CONTATO_EMAIL + '''</a>.</p>
 <h2>Como os resumos são feitos</h2>
-<p>Os informativos, ementários, súmulas e consultas dos Tribunais de Contas são acompanhados semanalmente. Desses documentos, são selecionadas apenas as decisões que tratam da câmara municipal ou que também se aplicam a ela. A seleção e a redação dos resumos contam com apoio de ferramentas de inteligência artificial, sempre a partir do texto oficial, que fica indicado em cada página. Se encontrar algum erro, avise pelo e-mail de contato.</p>
+<p>Os informativos, ementários, súmulas e consultas dos Tribunais de Contas são acompanhados semanalmente. Desses documentos, são selecionadas apenas as decisões que tratam da câmara municipal ou que também se aplicam a ela. A seleção e a redação dos resumos contam com apoio de ferramentas de inteligência artificial, sempre a partir do texto oficial, que fica indicado em cada página. Cada novo resumo passa por revisão técnica humana: só entra no site depois de lido e aprovado pelo responsável pelo Radar, que o confere com a decisão original. Se ainda assim encontrar algum erro, avise pelo e-mail de contato.</p>
 <h2>Como ler as etiquetas</h2>
 <p><b>Específica de câmara</b>: a decisão trata diretamente de câmara municipal, vereadores ou Poder Legislativo municipal. <b>Aplicável à câmara</b>: decisão de alcance geral cujo entendimento também vale para as câmaras.</p>
 <h2>Aviso</h2>
