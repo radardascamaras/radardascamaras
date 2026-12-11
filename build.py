@@ -12,7 +12,7 @@ PREVIEW = '--preview' in sys.argv
 ADSENSE_CLIENT = 'ca-pub-6604758269869486'
 # Pop-up de inscrição por e-mail. Cole aqui o endereço de envio (action) do formulário
 # do serviço de e-mail marketing (Brevo, Mailchimp etc.). Vazio = pop-up desligado.
-CONTATO_EMAIL = 'contato@radardascamaras.com.br'
+CONTATO_EMAIL = 'contato@caeso.com.br'
 NEWSLETTER_ACTION = ''
 NEWSLETTER_FIELD = 'EMAIL'
 # Estatística e públicos. Vazio = desligado. Só carregam depois que o visitante aceita os cookies.
