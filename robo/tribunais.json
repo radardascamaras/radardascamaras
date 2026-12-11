@@ -54,12 +54,12 @@
  {
   "sigla": "TCE-RJ",
   "metodo": "manual",
-  "home": "https://www.tce.rj.gov.br/"
+  "home": "https://www.tcerj.tc.br/portalnovo/"
  },
  {
   "sigla": "TCM-RJ",
   "metodo": "manual",
-  "home": "https://www.tcm.rj.gov.br/"
+  "home": "https://www.tcmrio.tc.br/"
  },
  {
   "sigla": "TCM-SP",
@@ -114,7 +114,7 @@
  {
   "sigla": "TCE-AL",
   "metodo": "manual",
-  "home": "https://www.tce.al.gov.br/"
+  "home": "https://www.tceal.tc.br/"
  },
  {
   "sigla": "TCE-SE",
@@ -129,7 +129,7 @@
  {
   "sigla": "TCE-MA",
   "metodo": "manual",
-  "home": "https://www.tce.ma.gov.br/"
+  "home": "https://www.tcema.tc.br/"
  },
  {
   "sigla": "TCE-TO",
@@ -149,7 +149,7 @@
  {
   "sigla": "TCE-AC",
   "metodo": "manual",
-  "home": "https://www.tce.ac.gov.br/"
+  "home": "https://www.tceac.tc.br/"
  },
  {
   "sigla": "TCE-AP",
@@ -159,7 +159,7 @@
  {
   "sigla": "TCE-RR",
   "metodo": "manual",
-  "home": "https://www.tce.rr.gov.br/"
+  "home": "https://www.tcerr.tc.br/"
  },
  {
   "sigla": "TCDF",
