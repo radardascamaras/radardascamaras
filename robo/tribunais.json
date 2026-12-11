@@ -60,7 +60,8 @@
  {
   "sigla": "TCM-RJ",
   "metodo": "manual",
-  "home": "https://www.tcmrio.tc.br/"
+  "home": "https://www.tcm.rj.gov.br/",
+  "dica": "Domínio correto é tcm.rj.gov.br (confirmado pelo Carlos em 11/12/2026). Na data, o site estava em \"Sistemas em Manutenção\"; tentar de novo nas próximas rodadas."
  },
  {
   "sigla": "TCM-SP",
