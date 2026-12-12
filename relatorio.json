@@ -1,0 +1,299 @@
+{
+ "gerado_em": "2026-12-12 03:00",
+ "tribunais": [
+  {
+   "sigla": "TCE-ES",
+   "metodo": [
+    "es_seq",
+    "es_prejulgados"
+   ],
+   "home": "https://www.tcees.tc.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-MG",
+   "metodo": "mg_seq",
+   "home": "https://www.tce.mg.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-SP",
+   "metodo": [
+    "sp_lista",
+    "sp_sumulas"
+   ],
+   "home": "https://www.tce.sp.gov.br/boletim-de-jurisprudencia/publicacoes",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCM-GO",
+   "metodo": "go_wpapi",
+   "home": "https://www.tcmgo.tc.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": [
+    {
+     "metodo": "go_wpapi",
+     "id": "19/2026",
+     "fonte": "Acórdão-Consulta n. 19/2026",
+     "url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00019-26.pdf",
+     "http": "200",
+     "arquivo": "TCM-GO_19-2026.pdf"
+    },
+    {
+     "metodo": "go_wpapi",
+     "id": "18/2026",
+     "fonte": "Acórdão-Consulta n. 18/2026",
+     "url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00018-26.pdf",
+     "http": "200",
+     "arquivo": "TCM-GO_18-2026.pdf"
+    }
+   ]
+  },
+  {
+   "sigla": "TCE-PR",
+   "metodo": "manual",
+   "home": "https://www.tce.pr.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": [],
+   "dica": "Boletim Informativo de Jurisprudência (BJ), arquivos .docx em www.tce.pr.gov.br/data/files/...; procurar o próximo número por busca na web"
+  },
+  {
+   "sigla": "TCE-SC",
+   "metodo": "manual",
+   "home": "https://www.tcesc.tc.br/",
+   "http": "403",
+   "acesso": "recusado pelo site",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-RS",
+   "metodo": "manual",
+   "home": "https://tcers.tc.br/",
+   "http": "403",
+   "acesso": "recusado pelo site",
+   "novos": []
+  },
+  {
+   "sigla": "TCM-BA",
+   "metodo": "manual",
+   "home": "https://www.tcm.ba.gov.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-BA",
+   "metodo": "manual",
+   "home": "https://www.tce.ba.gov.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": [],
+   "dica": "Abre no navegador no Brasil, mas não na coleta: bloqueia IP de fora do Brasil."
+  },
+  {
+   "sigla": "TCE-RJ",
+   "metodo": "manual",
+   "home": "https://www.tcerj.tc.br/portalnovo/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": []
+  },
+  {
+   "sigla": "TCM-RJ",
+   "metodo": "manual",
+   "home": "https://www.tcm.rj.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": [],
+   "dica": "Domínio correto é tcm.rj.gov.br (confirmado pelo Carlos em 11/12/2026). Na data, o site estava em \"Sistemas em Manutenção\"; tentar de novo nas próximas rodadas."
+  },
+  {
+   "sigla": "TCM-SP",
+   "metodo": "manual",
+   "home": "https://portal.tcm.sp.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-PA",
+   "metodo": "manual",
+   "home": "https://www.tce.pa.gov.br/",
+   "http": "302",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCM-PA",
+   "metodo": "manual",
+   "home": "https://www.tcm.pa.gov.br/",
+   "http": "403",
+   "acesso": "recusado pelo site",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-GO",
+   "metodo": "manual",
+   "home": "https://www.tce.go.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-MS",
+   "metodo": "manual",
+   "home": "https://www.tce.ms.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-MT",
+   "metodo": "manual",
+   "home": "https://www.tce.mt.gov.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": [],
+   "dica": "Boletim de Jurisprudência (BJ, bimestral) até o n. 87 (nov-dez/2023) e edição consolidada fev/2014–dez/2023 já analisados (download em www.tce.mt.gov.br/index.php/conteudo/download/...). A partir de 2024 procurar o \"Informativo de Precedentes TCE-MT\" (edição 1 em diante) por busca na web. Site bloqueia IP de fora do Brasil; se não baixar, pedir os PDFs ao Carlos."
+  },
+  {
+   "sigla": "TCE-CE",
+   "metodo": "manual",
+   "home": "https://www.tce.ce.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-PE",
+   "metodo": "manual",
+   "home": "https://www.tce.pe.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-PB",
+   "metodo": "manual",
+   "home": "https://www.tce.pb.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-RN",
+   "metodo": "manual",
+   "home": "https://www.tce.rn.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-AL",
+   "metodo": "manual",
+   "home": "https://www.tceal.tc.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-SE",
+   "metodo": "manual",
+   "home": "https://www.tce.se.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-PI",
+   "metodo": "manual",
+   "home": "https://www.tcepi.tc.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-MA",
+   "metodo": "manual",
+   "home": "https://www.tcema.tc.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-TO",
+   "metodo": "manual",
+   "home": "https://www.tce.to.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-AM",
+   "metodo": "manual",
+   "home": "https://www2.tce.am.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-RO",
+   "metodo": "manual",
+   "home": "https://www.tce.ro.gov.br/",
+   "http": "403",
+   "acesso": "recusado pelo site",
+   "novos": []
+  },
+  {
+   "sigla": "TCE-AC",
+   "metodo": "manual",
+   "home": "https://tceac.tc.br/site/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": [],
+   "dica": "Informativo de Jurisprudência trimestral em tceac.tc.br/site/inicio/jurisprudencia/ (1º e 2º trimestres de 2026 já vistos, sem tema de câmara; o do 1º trimestre é imagem e precisa de OCR). Site bloqueia IP de fora do Brasil."
+  },
+  {
+   "sigla": "TCE-AP",
+   "metodo": "manual",
+   "home": "https://www.tce.ap.gov.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": [],
+   "dica": "Respostas a consultas em www.tce.ap.gov.br/jurisprudencia/respostas-consultas. Site bloqueia IP de fora do Brasil."
+  },
+  {
+   "sigla": "TCE-RR",
+   "metodo": "manual",
+   "home": "https://www.tcerr.tc.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": [],
+   "dica": "Informativos em transparencia.tcerr.tc.br/#/sessoes/jurisprudencia/informativos (página em JavaScript). Site bloqueia IP de fora do Brasil."
+  },
+  {
+   "sigla": "TCDF",
+   "metodo": "manual",
+   "home": "https://www.tc.df.gov.br/",
+   "http": "000",
+   "acesso": "bloqueado/sem resposta",
+   "novos": []
+  },
+  {
+   "sigla": "TCU",
+   "metodo": "manual",
+   "home": "https://portal.tcu.gov.br/",
+   "http": "200",
+   "acesso": "ok",
+   "novos": []
+  }
+ ]
+}
