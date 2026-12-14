@@ -115,15 +115,32 @@
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/05/AC-CON-00007-21.pdf",
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/05/AC-CON-00005-22.pdf",
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/03/AC-CON-00004-22.pdf",
-   "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/03/AC-CON-00003-22.pdf"
+   "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/03/AC-CON-00003-22.pdf",
+   "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00019-26.pdf",
+   "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00018-26.pdf"
   ]
  },
  "TCE-PR": {
-  "ultimo": 187,
+  "ultimo": 201,
   "urls": [
    "https://www.tce.pr.gov.br/data/files/C2/00/8F/0E/81850A108F84120A026B6394/BJ%20186%20_rev_.pdf",
-   "https://www.tce.pr.gov.br/data/files/EC/50/37/FE/76850A105B26850A026B6394/BJ%20187%20_rev_.pdf"
-  ]
+   "https://www.tce.pr.gov.br/data/files/EC/50/37/FE/76850A105B26850A026B6394/BJ%20187%20_rev_.pdf",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-189-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-190-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-191-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-193-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-195-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-196-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-197-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-198-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-199-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-200-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-201-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-188-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-192-2026.htm",
+   "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-194-2026.htm"
+  ],
+  "nota": "BJ 188 a 201 analisados em 14/12/2026 (páginas \"conteudo/...htm\" com o docx embutido)"
  },
  "TCE-ES-jurisprudencia": {
   "urls": [
