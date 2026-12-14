@@ -3138,5 +3138,210 @@
   "escopo": "aplicavel",
   "fonte": "Boletim de Jurisprudência — edição consolidada fev/2014 a dez/2023",
   "fonte_url": "https://www.tce.mt.gov.br/index.php/conteudo/download/boletim-de-jurisprudencia-consolidado-fev-2014-a-dez-2023pdf/140886"
+ },
+ {
+  "slug": "tcmgo-consulta-19-2026-publicidade-agencia-dispensa-valor",
+  "tribunal": "TCM-GO",
+  "tipo": "Acórdão-Consulta",
+  "numero": "n. 19/2026",
+  "processo": "05029/26",
+  "orgao": "Tribunal Pleno",
+  "relator": "Laécio Guedes do Amaral (substituto)",
+  "data": "2026-12-08",
+  "data_tipo": "acórdão de",
+  "titulo": "A Câmara pode contratar agência de publicidade por dispensa em razão do valor?",
+  "tese": "Não. Os serviços de publicidade prestados por agência de propaganda (art. 2º da Lei 12.232/2010) seguem o regime especial dessa lei, e a Lei 14.133/2021 só se aplica de forma subsidiária (art. 186). Por isso, não cabe dispensa com base apenas no art. 75, II, da Lei 14.133/2021, mesmo abaixo do limite de valor, pois isso afastaria a seleção técnica exigida. Serviços de comunicação fora dos arts. 2º e 20-A da Lei 12.232/2010 seguem o regime geral, inclusive para contratação direta, se atendidos os requisitos.",
+  "contexto": "Consulta da Presidente da Câmara Municipal de Hidrolândia.",
+  "assuntos": [
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Acórdão-Consulta n. 19/2026",
+  "fonte_url": "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00019-26.pdf"
+ },
+ {
+  "slug": "tcepr-consulta-1081-2026-inativos-camara-rpps-extinto",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1081/2026",
+  "processo": "381679/2025",
+  "orgao": "Tribunal Pleno",
+  "relator": "Fabio de Souza Camargo",
+  "data": "2026-05-11",
+  "data_tipo": "sessão de",
+  "titulo": "Com o RPPS extinto, a Câmara responde pelos aposentados do Legislativo?",
+  "tese": "Não. A EC 109/2021 apenas passou a incluir inativos e pensionistas no limite de gasto do Legislativo (art. 29-A da CF), sem transferir à Câmara passivos previdenciários antigos, que continuam com o Município após a extinção do RPPS (art. 10 da Lei 9.717/1998). A Câmara também não pode criar fundo previdenciário próprio, nem para aposentados nem para ativos. Ainda que os proventos sejam pagos pelo Tesouro, a revisão geral anual desses inativos depende de participação normativa do Legislativo.",
+  "contexto": "Consulta da Câmara Municipal de Santo Antônio da Platina, em município que extinguiu o regime próprio de previdência; veiculada no DETC de 2/6/2026.",
+  "assuntos": [
+   "pessoal",
+   "duodecimo-limites"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 188",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-188-2026.htm"
+ },
+ {
+  "slug": "tcepr-denuncia-1538-2026-rito-regimental-camara",
+  "tribunal": "TCE-PR",
+  "tipo": "Denúncia",
+  "numero": "Acórdão 1538/2026",
+  "processo": "121859/2026",
+  "orgao": "Tribunal Pleno",
+  "relator": "Fernando Augusto Mello Guimarães",
+  "data": "2026-06-22",
+  "data_tipo": "sessão de",
+  "titulo": "O Tribunal de Contas revisa a tramitação regimental de projetos na Câmara?",
+  "tese": "Não como instância revisora de divergências sobre a dinâmica interna dos trabalhos legislativos. A atuação do Tribunal limita-se a aspectos administrativos, de controle interno, organização procedimental e transparência do processo legislativo, e só cabe sanção se houver ilegalidade material, dano ao erário ou violação a princípios. Falhas pontuais já corrigidas, sem paralisação das proposições, levaram à improcedência.",
+  "contexto": "Denúncia contra a Câmara Municipal de Antonina sobre o rito de tramitação de proposições; tema inserido no ProLegis (IN 197/2025); veiculada no DETC de 3/7/2026.",
+  "assuntos": [
+   "separacao-poderes",
+   "controle-interno"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 191",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-191-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-1569-2026-controle-interno-estagio-probatorio",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1569/2026",
+  "processo": "69064/2026",
+  "orgao": "Tribunal Pleno",
+  "relator": "Maurício Requião de Mello e Silva",
+  "data": "2026-06-22",
+  "data_tipo": "sessão de",
+  "titulo": "Servidor em estágio probatório pode responder pelo controle interno?",
+  "tese": "Sim, desde que a lei local autorize ou não proíba, que o servidor ocupe cargo efetivo, que haja compatibilidade entre o requisito técnico do cargo e as atribuições do controle interno e que a designação seja feita por ato motivado da autoridade competente. O Tribunal recomenda cautela para preservar a independência funcional, reafirmando entendimento de 2017.",
+  "contexto": "Consulta respondida pelo Tribunal Pleno; veiculada no DETC de 8/7/2026.",
+  "assuntos": [
+   "controle-interno",
+   "pessoal"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Boletim Informativo de Jurisprudência n. 191",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-191-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-1815-2026-credenciamento-parente-vereador",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1815/2026",
+  "processo": "701924/2025",
+  "orgao": "Tribunal Pleno",
+  "relator": "Ivan Lelis Bonilha",
+  "data": "2026-07-20",
+  "data_tipo": "sessão de",
+  "titulo": "Empresa de parente de vereador pode participar de credenciamento do Município?",
+  "tese": "Sim. A Lei 14.133/2021 restringe a participação de empresas ligadas a dirigentes do órgão contratante ou a agentes que conduzem o procedimento, e não estende a vedação, por si só, aos vereadores. Exigem-se, porém, critérios objetivos e prévios no edital, segregação de funções, registro transparente dos atos e abstenção do vereador em qualquer assunto ligado ao credenciamento.",
+  "contexto": "Consulta respondida pelo Tribunal Pleno; veiculada no DETC de 3/8/2026.",
+  "assuntos": [
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 193",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-193-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-1830-2026-controlador-assinatura-contabil",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 1830/2026",
+  "processo": "417231/2025",
+  "orgao": "Tribunal Pleno",
+  "relator": "José Durval Mattos do Amaral",
+  "data": "2026-07-20",
+  "data_tipo": "sessão de",
+  "titulo": "O responsável pelo controle interno precisa assinar balanços e livros contábeis?",
+  "tese": "Não, se nenhuma lei local impuser esse dever: a exigência do art. 4º da IN 89/2013 do TCE-PR extrapola o poder regulamentar do Tribunal, pois a responsabilidade técnica contábil é do profissional habilitado e a unidade de controle interno tem função fiscalizatória e orientativa. Continua valendo, porém, a comunicação ao controle interno dos pagamentos feitos por cheque acima do antigo limite do convite, usado como parâmetro de materialidade mesmo após a revogação da Lei 8.666/1993.",
+  "contexto": "Consulta respondida pelo Tribunal Pleno; veiculada no DETC de 3/8/2026.",
+  "assuntos": [
+   "controle-interno"
+  ],
+  "escopo": "aplicavel",
+  "fonte": "Boletim Informativo de Jurisprudência n. 193",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-193-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-2030-2026-vereador-licenca-auxilio-doenca",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 2030/2026",
+  "processo": "718711/2025",
+  "orgao": "Tribunal Pleno",
+  "relator": "Fabio de Souza Camargo",
+  "data": "2026-08-03",
+  "data_tipo": "sessão de",
+  "titulo": "Vereador em licença médica pode receber a diferença entre o auxílio-doença e o subsídio?",
+  "tese": "Sim, se houver previsão em lei municipal. Após 15 dias de afastamento, o vereador do RGPS vai para o INSS, e a Câmara só complementa a diferença até o subsídio, mesmo em licença acima de 120 dias com suplente convocado, limitada ao fim da legislatura. O pagamento retroativo é possível em tese, mas exige lei prévia (o regimento interno não basta), dotação orçamentária, processo formal com pareceres jurídico, contábil e do controle interno e ato da Mesa.",
+  "contexto": "Consulta da Câmara Municipal de Ubiratã; veiculada no DETC de 20/8/2026.",
+  "assuntos": [
+   "subsidio-vereadores",
+   "verbas-indenizatorias"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 194",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-194-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-2159-2026-emendas-impositivas-agrupamento-osc",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 2159/2026",
+  "processo": "42433/2026",
+  "orgao": "Tribunal Pleno",
+  "relator": "José Durval Mattos do Amaral",
+  "data": "2026-08-17",
+  "data_tipo": "sessão de",
+  "titulo": "Vereadores podem juntar emendas impositivas para um mesmo projeto de uma OSC?",
+  "tese": "Sim, com cada vereador fazendo sua indicação, para o mesmo objeto, com um único plano de trabalho e até conta única em nome do executor, desde que identificados autores e valores e garantidas transparência e rastreabilidade (ADPF 854). É vedado destinar emendas a entidades com parentes do vereador ou de seu assessor nos quadros, custear despesas administrativas gerais ou publicidade não ligada ao objeto, e o plano de trabalho não pode ampliar o objeto aprovado na emenda. Não cabe impor execução obrigatória de 'emendas de bancada' enquanto o STF não decidir a questão.",
+  "contexto": "Consulta respondida pelo Tribunal Pleno; veiculada no DETC de 2/9/2026. Se não for possível individualizar condutas, os vereadores indicantes podem responder solidariamente.",
+  "assuntos": [
+   "orcamento-emendas",
+   "transparencia"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 195",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-195-2026.htm"
+ },
+ {
+  "slug": "tcepr-agravo-2721-2026-ressarcimento-subsidios-ordenador",
+  "tribunal": "TCE-PR",
+  "tipo": "Recurso de Agravo",
+  "numero": "Acórdão 2721/2026",
+  "processo": "363631/2026",
+  "orgao": "Primeira Câmara",
+  "relator": "Ivan Lelis Bonilha",
+  "data": "2026-10-13",
+  "data_tipo": "sessão de",
+  "titulo": "Pode-se cobrar só do ordenador a devolução de subsídios pagos a mais sem ouvi-lo sobre isso?",
+  "tese": "Não. Mesmo que a responsabilização exclusiva do ordenador de despesas pelo ressarcimento de subsídios pagos a maior aos agentes políticos possa estar correta, ela deve ser precedida de intimação e fundamentação específicas sobre esse ponto. O Tribunal anulou só o capítulo patrimonial da decisão, mantendo a irregularidade e os cálculos, e reabriu o contraditório.",
+  "contexto": "Recurso de agravo em processo sobre subsídios pagos a maior a vereadores; veiculado no DETC de 16/10/2026.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 199",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-199-2026.htm"
+ },
+ {
+  "slug": "tcepr-consulta-2933-2026-subsidio-presidente-camara-teto",
+  "tribunal": "TCE-PR",
+  "tipo": "Consulta",
+  "numero": "Acórdão 2933/2026",
+  "processo": "176017/2026",
+  "orgao": "Tribunal Pleno",
+  "relator": "Ivan Lelis Bonilha",
+  "data": "2026-11-03",
+  "data_tipo": "sessão de",
+  "titulo": "Subsídio do Presidente da Câmara acima do teto: basta aplicar o redutor?",
+  "tese": "Não. O Presidente da Câmara pode ter subsídio diferenciado, mas dentro dos limites do art. 29, VI, da CF; a lei que fixa valor acima disso é inconstitucional na parte excedente, e o redutor no pagamento não a convalida. Deve ser pago o subsídio validamente fixado para os demais vereadores, sem direito a pagamento retroativo das diferenças retidas.",
+  "contexto": "Consulta respondida pelo Tribunal Pleno; veiculada no DETC de 17/11/2026.",
+  "assuntos": [
+   "subsidio-vereadores"
+  ],
+  "escopo": "especifica",
+  "fonte": "Boletim Informativo de Jurisprudência n. 200",
+  "fonte_url": "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-do-tce-pr-n-%C2%BA-200-2026.htm"
  }
 ]
