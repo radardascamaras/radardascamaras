@@ -60,6 +60,7 @@ small{color:var(--mut)}
 <main class="wrap">
 <div class="bar">
 <button class="pri" id="copy">Copiar para planilha</button>
+<button class="pri" id="dl">Baixar CSV</button>
 <button id="copyc">Copiar como CSV</button>
 <button id="undo">Desfazer última colagem</button>
 <button id="clear">Limpar tudo</button>
@@ -71,7 +72,7 @@ small{color:var(--mut)}
 </div>
 <div id="lojas"></div>
 <div class="scroll"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
-<p><small>"Copiar para planilha" copia em colunas separadas por tabulação: no Excel ou Google Sheets, clique na célula A1 e cole. Preços e km saem como números.</small></p>
+<p><small>"Baixar CSV" salva um arquivo que o Excel abre direto, já em colunas. "Copiar para planilha" copia em colunas separadas por tabulação: no Excel ou Google Sheets, clique na célula A1 e cole. Preços e km saem como números.</small></p>
 </main>
 
 <section class="how"><div class="wrap">
@@ -380,7 +381,8 @@ $('#th').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;
 $('#q').addEventListener('input',render);$('#onlyPrice').addEventListener('change',render);
 
 let tm;function say(t){$('#msg').textContent=t;clearTimeout(tm);tm=setTimeout(()=>$('#msg').textContent='',6000)}
-const cell=(r,k,sep)=>{const x=val(r,k);if(x==null)return '';if(typeof x==='number')return sep===','?String(x):String(x).replace('.',',');let s=String(x).replace(/[\t\r\n]+/g,' ');if(sep===','&&/[",\n]/.test(s))s='"'+s.replace(/"/g,'""')+'"';return s};
+const cell=(r,k,sep)=>{const x=val(r,k);if(x==null)return '';if(typeof x==='number')return sep===','?String(x):String(x).replace('.',',');let s=String(x).replace(/[\t\r\n]+/g,' ');if(sep!=='\t'&&(s.includes(sep)||s.includes('"')))s='"'+s.replace(/"/g,'""')+'"';return s};
+const table=(v,sep)=>[COLS.map(c=>c[1]).join(sep),...v.map(r=>COLS.map(([k])=>cell(r,k,sep)).join(sep))].join('\r\n');
 async function copyOut(sep){
   const v=view();if(!v.length){say('Tabela vazia');return}
   const t=[COLS.map(c=>c[1]).join(sep),...v.map(r=>COLS.map(([k])=>cell(r,k,sep)).join(sep))].join('\n');
@@ -388,6 +390,19 @@ async function copyOut(sep){
   catch(e){say('O navegador bloqueou a cópia. Selecione a tabela com o mouse e copie.')}
 }
 $('#copy').addEventListener('click',()=>copyOut('\t'));
+let dlP=null;try{if(window.claude&&claude.use)dlP=claude.use('downloads')}catch(e){dlP=null}
+$('#dl').addEventListener('click',async()=>{
+  const v=view();if(!v.length){say('Tabela vazia');return}
+  const d=new Date(),pad=n=>String(n).padStart(2,'0');
+  const name=`veiculos-${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}.csv`;
+  const data='\ufeff'+table(v,';');
+  if(dlP){
+    const dl=await dlP.catch(()=>null);
+    if(dl){try{await dl.save({filename:name,data});say(`${v.length} linhas salvas em ${name}`)}catch(e){say(e&&e.code==='declined'?'Download cancelado.':'Não foi possível baixar aqui. Use "Copiar para planilha".')}return}
+  }
+  try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/csv;charset=utf-8'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);say(`${v.length} linhas baixadas em ${name}`)}
+  catch(e){say('Não foi possível baixar aqui. Use "Copiar para planilha".')}
+});
 $('#copyc').addEventListener('click',()=>copyOut(','));
 $('#undo').addEventListener('click',()=>{if(!hist.length){say('Nada para desfazer');return}rows=rows.slice(0,hist.pop());save();renderLojas();render();say('Última colagem desfeita')});
 let armed=false;
