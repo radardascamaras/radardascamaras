@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colar grid em planilha</title>
+<meta name="claude:search" content="Ferramenta que transforma o conteúdo copiado (Ctrl+C) de páginas de listagem, como grids de veículos de revendas, em uma tabela organizada. O usuário cola a cópia, a página detecta cada card e separa título, versão, ano, km, cidade, preços e link, e copia o resultado para colar no Excel ou Google Sheets. Inclui um atalho de favoritos que carrega a lista inteira clicando em 'ver mais'. Também chamado de extrator de dados, scraper por copiar e colar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f0f8);--sky:#4fb3e8;--band:light-dark(#4fb3e8,#123a5c);--bandink:light-dark(#10223a,#e8f0f8);--acc:#ff7a1a;--line:light-dark(#d9e4ee,#24384f);--soft:light-dark(#f2f7fb,#102235);--mut:light-dark(#4a5d72,#9fb3c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,5vw,48px)}h2{font-size:24px;margin-bottom:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:var(--bandink);padding:28px 0 32px}
+header p{max-width:68ch;margin:10px 0 0;font-size:17px}
+#zone{margin-top:22px;border:3px dashed var(--bandink);border-radius:14px;padding:34px 20px;text-align:center;cursor:text;background:color-mix(in srgb,var(--bg) 18%,transparent);outline:none}
+#zone:focus{border-style:solid;border-color:var(--acc)}
+#zone b{display:block;font-family:Outfit,sans-serif;font-size:clamp(22px,3.4vw,30px)}
+#zone span{font-size:15px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 12px}
+button,.bm{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.pri{background:var(--acc);border-color:var(--acc);color:#10223a}
+button:focus-visible,.bm:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#stat{font-weight:600}#msg{color:var(--acc);font-weight:600}
+input[type=search]{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 220px}
+label.ck{display:inline-flex;gap:6px;align-items:center;min-height:44px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap;cursor:pointer;user-select:none}
+td.n{text-align:right;white-space:nowrap}td.p{color:var(--acc);font-weight:600}
+td a{color:var(--ink)}
+td.x{color:var(--mut);max-width:28ch}
+.empty{padding:40px 10px;text-align:center;color:var(--mut)}
+section{padding:30px 0}
+.how{background:var(--soft);border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.steps div{border-left:4px solid var(--sky);padding:4px 0 4px 14px}
+.steps b{display:block;font-family:Outfit,sans-serif;font-size:19px}
+code{background:var(--soft);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere;font-size:13px}
+pre{overflow-x:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12px;white-space:pre-wrap;word-break:break-all}
+small{color:var(--mut)}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Cole o grid, receba a planilha</h1>
+<p>Selecione os cards no site (ou Ctrl+A na página inteira), copie com Ctrl+C e cole aqui. Cada colagem soma à tabela e os repetidos são ignorados.</p>
+<div id="zone" tabindex="0" role="textbox" aria-label="Área para colar"><b>Clique aqui e aperte Ctrl+V</b><span>Funciona com a cópia direta do navegador e também com texto em Markdown, como o do seu exemplo</span></div>
+</div></header>
+
+<main class="wrap">
+<div class="bar">
+<button class="pri" id="copy">Copiar para planilha</button>
+<button id="copyc">Copiar como CSV</button>
+<button id="undo">Desfazer última colagem</button>
+<button id="clear">Limpar tudo</button>
+<span id="stat"></span><span id="msg" aria-live="polite"></span>
+</div>
+<div class="bar">
+<input type="search" id="q" placeholder="Filtrar (ex.: hilux, 2024, MG)">
+<label class="ck"><input type="checkbox" id="onlyPrice" checked> Só linhas com preço</label>
+</div>
+<div class="scroll"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+<p><small>"Copiar para planilha" copia em colunas separadas por tabulação: no Excel ou Google Sheets, clique na célula A1 e cole. Preços e km saem como números.</small></p>
+</main>
+
+<section class="how"><div class="wrap">
+<h2>Para sites que vão carregando aos poucos</h2>
+<div class="steps">
+<div><b>1. Instale o atalho</b>Arraste o botão abaixo para a barra de favoritos do Chrome (Ctrl+Shift+B mostra a barra). Se não arrastar, crie um favorito e cole o código abaixo no campo URL.</div>
+<div><b>2. Deixe ele rolar</b>Abra a listagem do site, suba até o topo e clique no favorito. Ele desce aos poucos, clica em "ver mais" sozinho e vai guardando cada veículo que aparece, mesmo nos sites que apagam os de cima.</div>
+<div><b>3. Copie e cole</b>Quando terminar, clique em "Copiar tudo" no aviso do canto e cole aqui com Ctrl+V. Não precisa de Ctrl+A.</div>
+</div>
+<p style="margin-top:22px"><a class="bm" id="bm" href="#">Coletar grid inteiro</a> <button id="copybm">Copiar código do atalho</button></p>
+<pre id="bmcode"></pre>
+<p><small>Com 1.470 veículos o atalho pode levar alguns minutos. O botão "Parar e copiar o que já tenho" encerra antes e copia o que juntou. Em sites muito pesados, cole em partes: cada colagem soma à tabela.</small></p>
+</div></section>
+
+<script type="text/plain" id="bmsrc">(async()=>{
+if(window.__gridRun){return;}window.__gridRun=1;
+const P=/R\$\s*\d/;const SH=/^(javascript:|mailto:|tel:|#)|whatsapp|wa\.me|sharer|intent\/tweet/i;
+const re=/^\s*(ver|carregar|mostrar|exibir|listar)\s+mais(\s+(ve[íi]culos|carros|resultados|ofertas|an[úu]ncios|itens|produtos))?\s*$|^\s*load more\s*$/i;
+const store=new Map();let stop=false;
+const box=document.createElement('div');box.style.cssText='position:fixed;right:16px;bottom:16px;z-index:2147483647;background:#10223a;color:#fff;font:600 15px/1.4 sans-serif;padding:14px 18px;border-radius:10px;box-shadow:0 4px 20px #0006;max-width:320px';
+const msg=document.createElement('div');const bt=document.createElement('button');bt.textContent='Parar e copiar o que já tenho';bt.style.cssText='margin-top:10px;font:600 15px sans-serif;padding:10px 14px;border:0;border-radius:8px;background:#ff7a1a;color:#10223a;cursor:pointer';
+box.append(msg,bt);document.body.appendChild(box);bt.onclick=()=>{stop=true;copy();};
+function harvest(){const memo=new Map();const cnt=el=>{if(memo.has(el))return memo.get(el);let n=0;for(const ch of el.children)if(P.test(ch.textContent))n++;memo.set(el,n);return n;};
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const done=new Set();let t;
+while(t=w.nextNode()){if(!/R\$/.test(t.nodeValue))continue;let c=t.parentElement,best=null,bn=2;
+while(c&&c.parentElement&&c!==document.body&&c!==box){const n=cnt(c.parentElement);if(n>=bn){best=c;bn=n;}c=c.parentElement;}
+if(!best||done.has(best))continue;done.add(best);put(best);}}
+function key(el){const f={};for(const a of el.querySelectorAll('a[href]'))if(!SH.test(a.getAttribute('href')))f[a.href]=(f[a.href]||0)+1;return Object.entries(f).sort((a,b)=>b[1]-a[1])[0]?.[0]||'';}
+function put(best){const kids=[...best.children].filter(ch=>P.test(ch.textContent));
+if(kids.length>=2){const ks=kids.map(key);if(ks.every(x=>x)&&new Set(ks).size===ks.length){kids.forEach(put);return;}}
+const as=[...best.querySelectorAll('a[href]')];
+const k=key(best)||best.textContent.replace(/\s+/g,' ').trim().slice(0,200);
+if(store.has(k))return;const cl=best.cloneNode(true);const ca=[...cl.querySelectorAll('a[href]')];ca.forEach((a,i)=>{if(as[i])a.setAttribute('href',as[i].href);});
+cl.querySelectorAll('img,svg,picture,source,script,style,video,iframe').forEach(e=>e.remove());store.set(k,cl.outerHTML);}
+async function copy(){const html='<div>'+[...store.values()].map(h=>'<div>'+h+'</div>').join('')+'</div>';
+const tmp=document.createElement('div');tmp.innerHTML=html;const txt=tmp.innerText||tmp.textContent;let ok=false;
+try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([txt],{type:'text/plain'})})]);ok=true;}catch(e){}
+if(!ok){const h=e=>{e.clipboardData.setData('text/html',html);e.clipboardData.setData('text/plain',txt);e.preventDefault();};document.addEventListener('copy',h);ok=document.execCommand('copy');document.removeEventListener('copy',h);}
+msg.textContent=ok?store.size+' veículos copiados! Agora cole na página da planilha (Ctrl+V).':'Não consegui copiar. Clique no botão de novo.';bt.textContent='Copiar de novo';bt.onclick=copy;box.style.background=ok?'#1f7a3a':'#10223a';window.__gridRun=0;}
+let quiet=0,i=0;
+while(!stop&&quiet<6&&i<1500){i++;harvest();const before=store.size;const atEnd=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-50;
+if(atEnd){const b=[...document.querySelectorAll('button,a,[role=button],input[type=button]')].find(e=>box!==e&&!box.contains(e)&&re.test(e.textContent||e.value||'')&&e.offsetParent!==null&&!(e.tagName==='A'&&e.getAttribute('href')&&!/^(#|javascript)/.test(e.getAttribute('href'))));if(b){b.scrollIntoView({block:'center'});b.click();}}
+else window.scrollBy(0,Math.round(window.innerHeight*0.6));
+await new Promise(r=>setTimeout(r,atEnd?1800:700));harvest();
+if(atEnd&&store.size===before&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-50)quiet++;else quiet=0;
+msg.textContent='Rolando e guardando... '+store.size+' veículos até agora';}
+if(!stop){msg.textContent=store.size+' veículos guardados. Clique abaixo para copiar.';bt.textContent='Copiar tudo';bt.onclick=copy;}
+})();</script>
+<script>
+{
+const COLS=[['titulo','Título'],['versao','Versão'],['ano','Ano'],['km','KM'],['cidade','Cidade'],['precoDe','Preço de / FIPE'],['preco','Preço'],['outros','Outros dados'],['link','Link']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let rows=[],hist=[],sortK=null,sortD=1;
+try{rows=JSON.parse(localStorage.getItem('gridRows')||'[]')}catch(e){rows=[]}
+const save=()=>{try{localStorage.setItem('gridRows',JSON.stringify(rows))}catch(e){}};
+
+const PRICE=/R\$\s*([\d.]+(?:,\d{1,2})?)/gi;
+const NOISE=/^(compartilhar|favoritar|comparar|simular( financiamento)?|tenho interesse|whatsapp|ver (mais )?(informa[çc][õo]es|detalhes|oferta|ve[íi]culo)|saiba mais|ver mais|fipe:?|por:?|de:?|a partir de:?|r\$|\d+\s*fotos?|novo|destaque|oferta|ofertas?)$/i;
+const SHARE=/^(javascript:|mailto:|tel:|#)|whatsapp|wa\.me|facebook\.com\/sharer|twitter\.com\/intent|linkedin\.com\/share|api\.whatsapp/i;
+const BLOCK=new Set('ADDRESS ARTICLE ASIDE BLOCKQUOTE BR DD DIV DL DT FIELDSET FIGCAPTION FIGURE FOOTER FORM H1 H2 H3 H4 H5 H6 HEADER HR LI MAIN NAV OL P PRE SECTION TABLE TD TH TR UL BUTTON'.split(' '));
+const num=s=>{const v=parseFloat(String(s).replace(/\./g,'').replace(',','.'));return isNaN(v)?null:v};
+const brl=v=>v==null?'':'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+
+/* ---------- linhas de texto de um elemento ---------- */
+function lines(el){
+  const out=[];let cur='',strike=false,href=null;
+  const flush=()=>{const t=cur.replace(/\s+/g,' ').trim();if(t)out.push({t,strike,href});cur='';strike=false;href=null};
+  const walk=n=>{
+    if(n.nodeType===3){if(n.nodeValue.trim()){cur+=n.nodeValue;const p=n.parentElement;if(p&&p.closest('s,del,strike'))strike=true;const a=p&&p.closest('a[href]');if(a&&!href)href=a.getAttribute('href')}else cur+=' ';return}
+    if(n.nodeType!==1)return;
+    const tg=n.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='NOSCRIPT'||tg==='SVG')return;
+    const b=BLOCK.has(tg);if(b)flush();
+    for(const c of n.childNodes)walk(c);
+    if(b)flush();
+  };
+  walk(el);flush();return out;
+}
+
+/* ---------- extrai campos de um card ---------- */
+function parseCard(ls,link){
+  const r={titulo:'',versao:'',ano:'',km:null,cidade:'',precoDe:null,preco:null,outros:'',link:link||''};
+  const rest=[];let prices=[],prevLabel='';
+  for(const {t,strike} of ls){
+    let s=t,used=false;
+    const ps=[...s.matchAll(PRICE)];
+    for(const m of ps){
+      const before=s.slice(Math.max(0,m.index-6),m.index);
+      if(/\d+\s*x\s*(de)?\s*$/i.test(before))continue; // parcela
+      const lab=(s.slice(0,m.index)+' '+prevLabel).toLowerCase();
+      prices.push({v:num(m[1]),strike,de:/fipe|\bde\b|era|tabela/.test(lab)&&!/por/.test(s.slice(0,m.index).toLowerCase())});
+      used=true;
+    }
+    if(ps.length){s=s.replace(PRICE,(m,v,o,str)=>/\d+\s*x\s*(de)?\s*$/i.test(str.slice(Math.max(0,o-6),o))?m:'');if(!/\d+\s*x\s*(de)?\s*R\$/i.test(s))s=s.replace(/\b(fipe|por|de|a partir de)\s*:?/gi,'');s=s.trim();}
+    if(r.km==null){const k=s.match(/([\d.]+)\s*km\b/i);if(k){r.km=num(k[1]);s=s.replace(k[0],'').trim();used=true}}
+    if(!r.ano){const a=s.match(/\b((?:19|20)\d{2})\s*\/\s*((?:19|20)\d{2})\b/)||(/^\s*(?:ano:?\s*)?((?:19|20)\d{2})\s*$/i.test(s)?s.match(/((?:19|20)\d{2})/):null);if(a){r.ano=a[2]?a[1]+'/'+a[2]:a[1];s=s.replace(a[0],'').trim();used=true}}
+    if(!r.cidade){const c=s.match(/^([A-Za-zÀ-ÿ' .]{3,}?)\s*[-\/–]\s*([A-Za-z]{2})$/);if(c){r.cidade=c[1].trim()+' - '+c[2].toUpperCase();s='';used=true}}
+    prevLabel=t.length<20?t:'';
+    s=s.replace(/^[|•·,\-–\s]+|[|•·,\-–\s]+$/g,'');
+    if(!s||NOISE.test(s))continue;
+    if(used&&s.length<3)continue;
+    if(!rest.includes(s))rest.push(s);
+  }
+  prices=prices.filter(p=>p.v!=null);
+  if(prices.length){
+    const main=[...prices].reverse().find(p=>!p.strike&&!p.de)||prices[prices.length-1];
+    r.preco=main.v;
+    const de=prices.find(p=>p!==main&&(p.strike||p.de))||prices.find(p=>p!==main);
+    if(de)r.precoDe=de.v;
+  }
+  r.titulo=rest[0]||'';r.versao=rest[1]||'';r.outros=rest.slice(2).join(' | ');
+  return r;
+}
+
+/* ---------- HTML: acha os grids pelos filhos que repetem preço ---------- */
+function fromHTML(html){
+  const doc=new DOMParser().parseFromString(html,'text/html');
+  const body=doc.body;
+  const sig=/R\$\s*\d/;
+  const has=el=>sig.test(el.textContent);
+  const cands=[];
+  for(const el of body.querySelectorAll('*')){
+    if(el.children.length<2)continue;
+    let c=0;for(const ch of el.children)if(has(ch))c++;
+    if(c>=2)cands.push([el,c]);
+  }
+  cands.sort((a,b)=>b[1]-a[1]);
+  const grids=[];
+  for(const [el,c] of cands){
+    if(c<2)break;
+    if(grids.some(g=>g.contains(el)||el.contains(g)))continue;
+    grids.push(el);
+  }
+  let cards=[];
+  for(const g of grids)for(const ch of g.children)if(has(ch))cards.push(ch);
+  if(!cards.length&&has(body))cards=[body];
+  cards.sort((a,b)=>a.compareDocumentPosition(b)&4?-1:1);
+  const all=lines(body).map(l=>({...l,href:l.href&&!SHARE.test(l.href)?l.href:null}));
+  const viaLink=byLink(all);
+  const viaGrid=cards.map(c=>{
+    const cnt={};
+    for(const a of c.querySelectorAll('a[href]')){const h=a.href||a.getAttribute('href');if(!SHARE.test(a.getAttribute('href'))&&!SHARE.test(h))cnt[h]=(cnt[h]||0)+1}
+    const link=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0]?.[0]||'';
+    return parseCard(lines(c),link);
+  });
+  return priced(viaLink)>priced(viaGrid)?viaLink:viaGrid;
+}
+
+/* ---------- agrupa linhas pelo link do card ---------- */
+function byLink(L){
+  const groups=[];let g=null;
+  for(const l of L){
+    if(l.href&&(!g||g.href!==l.href)){g={href:l.href,ls:[]};groups.push(g)}
+    if(g)g.ls.push(l);
+  }
+  return groups.map(g=>parseCard(g.ls,g.href));
+}
+const priced=l=>l.filter(r=>r.preco!=null).length;
+
+/* ---------- texto / markdown ---------- */
+function fromText(txt){
+  const L=[];
+  for(let raw of txt.split(/\r?\n/)){
+    let t=raw.replace(/^\s*[*\-•]\s+/,'').trim();if(!t)continue;
+    const strike=/~~/.test(t);
+    let href=null;
+    t=t.replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g,(m,a,u)=>{if(!href&&!SHARE.test(u))href=u;return a}).replace(/~~|\*\*|__/g,'').trim();
+    if(t)L.push({t,strike,href});
+  }
+  if(L.some(l=>l.href))return byLink(L);
+  const groups=[];let g=null;
+  {
+    let seenPrice=false;
+    for(const l of L){
+      const isP=/R\$\s*\d/.test(l.t),isN=NOISE.test(l.t);
+      if(!g||(seenPrice&&!isP&&!isN&&!/^(por|fipe|de)\b/i.test(l.t))){g={href:null,ls:[]};groups.push(g);seenPrice=false}
+      if(isP)seenPrice=true;
+      g.ls.push(l);
+    }
+  }
+  return groups.map(g=>parseCard(g.ls,g.href));
+}
+
+/* ---------- colar ---------- */
+const key=r=>r.link||[r.titulo,r.versao,r.ano,r.km,r.preco,r.cidade].join('|');
+function ingest(list){
+  const known=new Set(rows.map(key));let nw=0,dup=0;const before=rows.length;
+  for(const r of list){if(!r.titulo&&r.preco==null&&!r.km)continue;if(!r.link&&r.km==null&&!r.ano)continue;const k=key(r);if(known.has(k)){dup++;continue}known.add(k);rows.push(r);nw++}
+  hist.push(before);
+  save();render();
+  say(nw?`${nw} novos`+(dup?`, ${dup} repetidos ignorados`:''):(dup?`Nada novo: ${dup} já estavam na tabela`:'Não encontrei cards nesta cópia. Tente copiar a página inteira (Ctrl+A).'));
+}
+document.addEventListener('paste',e=>{
+  if(e.target.id==='q')return;
+  e.preventDefault();
+  const html=e.clipboardData.getData('text/html'),txt=e.clipboardData.getData('text/plain');
+  let list=[];
+  const looksMd=/\]\(https?:/.test(txt);
+  if(html&&!looksMd)list=fromHTML(html);
+  if(!list.length&&txt)list=fromText(txt);
+  ingest(list);
+});
+$('#zone').addEventListener('click',()=>$('#zone').focus());
+
+/* ---------- tabela ---------- */
+function view(){
+  const q=$('#q').value.trim().toLowerCase(),op=$('#onlyPrice').checked;
+  let v=rows.filter(r=>(!op||r.preco!=null)&&(!q||COLS.some(([k])=>String(r[k]??'').toLowerCase().includes(q))));
+  if(sortK)v=[...v].sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return (typeof x==='number'?x-y:String(x).localeCompare(String(y),'pt-BR'))*sortD});
+  return v;
+}
+function render(){
+  $('#th').innerHTML='<tr>'+COLS.map(([k,l])=>`<th data-k="${k}">${esc(l)}${sortK===k?(sortD>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>';
+  const v=view();
+  $('#tb').innerHTML=v.length?v.map(r=>'<tr>'+COLS.map(([k])=>{
+    const x=r[k];
+    if(k==='link')return `<td>${x?`<a href="${esc(x)}" target="_blank" rel="noopener">abrir</a>`:''}</td>`;
+    if(k==='preco')return `<td class="n p">${esc(brl(x))}</td>`;
+    if(k==='precoDe')return `<td class="n">${esc(brl(x))}</td>`;
+    if(k==='km')return `<td class="n">${x==null?'':esc(x.toLocaleString('pt-BR'))}</td>`;
+    if(k==='outros')return `<td class="x">${esc(x)}</td>`;
+    return `<td>${esc(x)}</td>`}).join('')+'</tr>').join('')
+    :`<tr><td colspan="${COLS.length}" class="empty">${rows.length?'Nenhuma linha com esse filtro.':'Nada colado ainda.'}</td></tr>`;
+  $('#stat').textContent=rows.length?`${v.length} de ${rows.length} linhas`:'';
+}
+$('#th').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k)return;if(sortK===k)sortD=-sortD;else{sortK=k;sortD=1}render()});
+$('#q').addEventListener('input',render);$('#onlyPrice').addEventListener('change',render);
+
+let tm;function say(t){$('#msg').textContent=t;clearTimeout(tm);tm=setTimeout(()=>$('#msg').textContent='',6000)}
+const cell=(r,k,sep)=>{const x=r[k];if(x==null)return '';if(typeof x==='number')return sep===','?String(x):String(x).replace('.',',');let s=String(x).replace(/[\t\r\n]+/g,' ');if(sep===','&&/[",\n]/.test(s))s='"'+s.replace(/"/g,'""')+'"';return s};
+async function copyOut(sep){
+  const v=view();if(!v.length){say('Tabela vazia');return}
+  const t=[COLS.map(c=>c[1]).join(sep),...v.map(r=>COLS.map(([k])=>cell(r,k,sep)).join(sep))].join('\n');
+  try{await navigator.clipboard.writeText(t);say(`${v.length} linhas copiadas. Cole na célula A1 da planilha.`)}
+  catch(e){say('O navegador bloqueou a cópia. Selecione a tabela com o mouse e copie.')}
+}
+$('#copy').addEventListener('click',()=>copyOut('\t'));
+$('#copyc').addEventListener('click',()=>copyOut(','));
+$('#undo').addEventListener('click',()=>{if(!hist.length){say('Nada para desfazer');return}rows=rows.slice(0,hist.pop());save();render();say('Última colagem desfeita')});
+let armed=false;
+$('#clear').addEventListener('click',()=>{if(!armed){armed=true;$('#clear').textContent='Clique de novo para confirmar';setTimeout(()=>{armed=false;$('#clear').textContent='Limpar tudo'},3000);return}armed=false;$('#clear').textContent='Limpar tudo';hist.push(rows.length);rows=[];hist=[];save();render();say('Tabela limpa')});
+
+/* ---------- atalho de favoritos ---------- */
+const BM='javascript:'+encodeURIComponent($('#bmsrc').textContent.split('\n').map(x=>x.trim()).join(''));
+$('#bm').setAttribute('href',BM);$('#bmcode').textContent=BM;
+$('#bm').addEventListener('click',e=>{e.preventDefault();say('Arraste este botão para a barra de favoritos; ele funciona no site, não aqui.')});
+$('#copybm').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(BM);say('Código copiado. Crie um favorito e cole no campo URL.')}catch(e){say('Selecione o código abaixo e copie.')}});
+
+render();
+}
+</script>
+</body>
+</html>
