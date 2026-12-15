@@ -122,7 +122,7 @@ if(!stop){msg.textContent=store.size+' veículos guardados. Clique abaixo para c
 })();</script>
 <script>
 {
-const COLS=[['site','Site'],['loja','Loja'],['titulo','Título'],['marca','Marca'],['modelo','Modelo'],['versao','Versão'],['ano','Ano'],['km','KM'],['cidade','Cidade'],['precoDe','Preço de / FIPE'],['preco','Preço'],['outros','Outros dados'],['link','Link']];
+const COLS=[['site','Site'],['loja','Loja'],['transcricao','Transcrição'],['titulo','Título'],['marca','Marca'],['modelo','Modelo'],['versao','Versão'],['ano','Ano'],['km','KM'],['cidade','Cidade'],['precoDe','Preço de / FIPE'],['preco','Preço'],['outros','Outros dados'],['link','Link']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let rows=[],hist=[],sortK=null,sortD=1;
@@ -135,24 +135,70 @@ const hostOf=r=>{try{return new URL(r.link).hostname.replace(/^www\./,'')}catch(
 const siteOf=r=>{try{return new URL(r.link).origin}catch(e){return ''}};
 const guess=h=>KNOWN[h]||(h.split('.')[0]||'').replace(/^./,c=>c.toUpperCase());
 const lojaOf=r=>{const h=hostOf(r);return h?(lojas[h]??guess(h)):''};
-const BRANDS='Alfa Romeo|Aston Martin|Audi|BMW|BYD|Caoa Chery|Chery|Chevrolet|GM|Chrysler|Citroën|Citroen|Dodge|Ferrari|Fiat|Ford|GWM|Great Wall|Haval|Honda|Hyundai|Iveco|JAC|Jaguar|Jeep|Kia|Lamborghini|Land Rover|Lexus|Lifan|Maserati|McLaren|Mercedes-Benz|Mercedes Benz|Mercedes|Mini|Mitsubishi|Nissan|Peugeot|Porsche|RAM|Renault|Rolls-Royce|Smart|Subaru|Suzuki|Toyota|Troller|Volkswagen|VW|Volvo|Zeekr|Omoda|Jaecoo|Neta|Leapmotor|Tesla|Polestar|Bentley|Shineray|Effa|Yamaha|Kawasaki|Harley-Davidson|Ducati|Triumph|Royal Enfield|Dafra|Scania|Agrale|Hyundai Caoa|Seres|GAC'.split('|');
-const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const BR=[...BRANDS].sort((a,b)=>b.length-a.length).map(b=>[norm(b),b]);
-const FIX={'vw':'Volkswagen','gm':'Chevrolet','mercedes benz':'Mercedes-Benz','mercedes':'Mercedes-Benz','citroen':'Citroën','great wall':'GWM','hyundai caoa':'Hyundai'};
-function splitTitle(r){
-  const t=(r.titulo||'').trim(),nt=norm(t);
-  for(const [nb,b] of BR)if(nt===nb||nt.startsWith(nb+' ')){
-    const w=t.split(/\s+/);let k=0,acc='';while(k<w.length&&norm(acc)!==nb){acc+=' '+w[k];k++}const rest=w.slice(k).join(' ');
-    return [FIX[nb]||b,rest];
-  }
-  let path='';try{path=norm(decodeURIComponent(new URL(r.link).pathname))}catch(e){}
-  for(const [nb,b] of BR)if((' '+path+' ').includes(' '+nb+' '))return [FIX[nb]||b,t];
-  const w=t.split(/\s+/);return w.length>1?[w[0],w.slice(1).join(' ')]:['',t];
+/* ---------- catálogo de marcas e modelos (* = só vale se a marca aparecer no card) ---------- */
+const CAT={
+'Chevrolet':'Onix Plus,Onix,Prisma,Cruze Sport6,Cruze,Tracker,Spin,S10,Montana,Equinox,Trailblazer,Camaro,Cobalt,Celta,Corsa,Astra,Vectra,Agile,*Classic,Captiva,Blazer,Silverado,Bolt,Spark,Malibu,Sonic,Zafira,Meriva,Omega,Joy',
+'Volkswagen':'Polo Track,Polo,Virtus,Nivus,T-Cross,Taos,Tiguan Allspace,Tiguan,Amarok,Saveiro,Gol,Voyage,CrossFox,SpaceFox,Fox,*Up,Jetta,Golf,Fusca,Passat,Tera,ID.4,ID.Buzz,Touareg,Kombi',
+'Fiat':'Argo,Cronos,Mobi,Uno,Palio Weekend,Palio,Grand Siena,Siena,Strada,Toro,Pulse,Fastback,Fiorino,Ducato,Doblò,Punto,Linea,Bravo,*Idea,Freemont,*500e,*500,Titano,Scudo,600e',
+'Ford':'Ka Sedan,*Ka,Fiesta,Focus,EcoSport,Ranger,Territory,Bronco Sport,Bronco,Maverick,Mustang Mach-E,Mustang,*Edge,Fusion,Courier,F-150,Transit',
+'Toyota':'Corolla Cross,Corolla,Hilux SW4,SW4,Hilux,Yaris Cross,Yaris,Etios,RAV4,Prius,Camry,Land Cruiser Prado,Land Cruiser,Bandeirante',
+'Honda':'Civic,*City,*Fit,HR-V,WR-V,CR-V,Accord,ZR-V',
+'Hyundai':'HB20S,HB20X,HB20,Creta,Tucson,Santa Fe,ix35,i30,Azera,Elantra,Veloster,Kona,Ioniq 5,Sonata',
+'Nissan':'Kicks,Versa,Sentra,*March,Frontier,Livina,Tiida,Leaf,X-Trail',
+'Renault':'Kwid,Sandero Stepway,Stepway,Sandero,Logan,Duster Oroch,Oroch,Duster,Captur,Kardian,Fluence,Clio,Megane,*Master,Kangoo,Koleos,Symbol,Zoe,Boreal',
+'Jeep':'Renegade,Compass,Commander,Wrangler,Grand Cherokee,Cherokee,Gladiator',
+'Peugeot':'*208,*2008,*3008,*5008,*308,*408,*207,*206,*307,*Partner,*Expert,*Boxer,e-208,e-2008',
+'Citroën':'C3 Aircross,C3,C4 Cactus,C4 Lounge,C4,Aircross,Basalt,Jumpy,Jumper,Xsara Picasso,C5',
+'Mitsubishi':'L200 Triton,L200,Pajero Sport,Pajero TR4,Pajero Full,Pajero,Outlander,Eclipse Cross,ASX,Lancer',
+'Kia':'Sportage,Sorento,Cerato,Picanto,*Soul,Stonic,Niro,Carnival,Seltos,Bongo,*EV5',
+'BYD':'Dolphin Mini,Dolphin Plus,Dolphin,Song Plus,Song Pro,*Seal,Yuan Plus,Yuan Pro,*Tan,*Han,*King,Shark,Seagull',
+'GWM':'Haval H6,*H6,Ora 03,Tank 300,Poer',
+'Caoa Chery':'Tiggo 2,Tiggo 3X,Tiggo 5X,Tiggo 7,Tiggo 8,Tiggo,Arrizo 5,Arrizo 6,Arrizo,*QQ,Celer,iCar',
+'RAM':'Rampage,*1500,*2500,*3500,*Classic,Dakota',
+'Audi':'*A1,*A3,*A4,*A5,*A6,*Q3,*Q5,*Q7,*Q8,*e-tron,*TT,*RS3,*Q3 Sportback',
+'BMW':'*118i,*120i,*320i,*330i,*X1,*X2,*X3,*X4,*X5,*X6,*M3,*iX1,*i3',
+'Mercedes-Benz':'*A 200,*C 180,*C 200,*C 300,GLA 200,*GLA,*GLB,*GLC,*GLE,*CLA,*Sprinter,*Classe A,*Classe C',
+'Volvo':'XC40,XC60,XC90,EX30,C40',
+'Land Rover':'Range Rover Evoque,Range Rover Velar,Range Rover Sport,Range Rover,Discovery Sport,Discovery,Defender,Freelander',
+'Lexus':'*NX,*RX,*UX,*LX',
+'Suzuki':'Jimny,Vitara,S-Cross,Swift',
+'Porsche':'Cayenne,Macan,*911,Panamera,Taycan',
+'Mini':'*Cooper,Countryman',
+'JAC':'*T40,*T50,*T60,*J3,*E-JS1',
+'Troller':'*T4','Iveco':'*Daily','Omoda':'*E5','Jaecoo':'*7','Zeekr':'*X'
+};
+const ALIAS={'Volkswagen':['vw'],'Chevrolet':['gm'],'Mercedes-Benz':['mercedes'],'GWM':['great wall','haval'],'Caoa Chery':['chery'],'Citroën':[]};
+const norm=x=>String(x).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const MODELS=[],BRANDN=[];
+for(const [b,list] of Object.entries(CAT)){
+  BRANDN.push([b,[norm(b),...(ALIAS[b]||[])]]);
+  for(let m of list.split(',')){const amb=m[0]==='*';if(amb)m=m.slice(1);MODELS.push({b,m,n:norm(m),amb})}
 }
-const val=(r,k)=>k==='site'?siteOf(r):k==='loja'?lojaOf(r):k==='marca'?splitTitle(r)[0]:k==='modelo'?splitTitle(r)[1]:r[k];
+MODELS.sort((a,b)=>b.n.length-a.n.length);
+const pos=(t,n)=>{const i=(' '+t+' ').indexOf(' '+n+' ');return i};
+const memo=new Map();
+function marcaModelo(r){
+  const raw=r.transcricao||[r.titulo,r.versao,r.outros].join(' | ');
+  if(memo.has(raw))return memo.get(raw);
+  const t=norm(raw);
+  const brands=new Map();
+  for(const [b,ns] of BRANDN)for(const n of ns){const i=pos(t,n);if(i>=0&&(!brands.has(b)||i<brands.get(b)))brands.set(b,i)}
+  let best=null;
+  for(const md of MODELS){
+    const i=pos(t,md.n);if(i<0)continue;
+    if(md.amb&&!brands.has(md.b))continue;
+    const score=(brands.has(md.b)?0:1e6)+i;
+    if(!best||score<best.score)best={...md,score};
+  }
+  let out;
+  if(best)out=[best.b,best.m];
+  else{const b=[...brands.entries()].sort((a,c)=>a[1]-c[1])[0];out=[b?b[0]:'',''];}
+  memo.set(raw,out);return out;
+}
+const val=(r,k)=>k==='site'?siteOf(r):k==='loja'?lojaOf(r):k==='marca'?marcaModelo(r)[0]:k==='modelo'?marcaModelo(r)[1]:r[k];
 
 const PRICE=/R\$\s*([\d.]+(?:,\d{1,2})?)/gi;
-const NOISE=/^(compartilhar|favoritar|(\+\s*)?(adicionar (ao|para) )?compar(ar|e|ador)( (ve[íi]culos?|carros?|este))?|selecionar para comparar|simular( financiamento)?|tenho interesse|whatsapp|ver (mais )?(informa[çc][õo]es|detalhes|oferta|ve[íi]culo)|saiba mais|ver mais|fipe:?|por:?|de:?|a partir de:?|r\$|\d+\s*fotos?|novo|destaque|oferta|ofertas?)$/i;
+const NOISE=/^(\d{1,3}\s*\/\s*\d{1,3}|\d{1,3}\s*de\s*\d{1,3}|comparando|compartilhar|favoritar|(\+\s*)?(adicionar (ao|para) )?compar(ar|e|ador)( (ve[íi]culos?|carros?|este))?|selecionar para comparar|simular( financiamento)?|tenho interesse|whatsapp|ver (mais )?(informa[çc][õo]es|detalhes|oferta|ve[íi]culo)|saiba mais|ver mais|fipe:?|por:?|de:?|a partir de:?|r\$|\d+\s*fotos?|novo|destaque|oferta|ofertas?)$/i;
 const SHARE=/^(javascript:|mailto:|tel:|#)|whatsapp|wa\.me|facebook\.com\/sharer|twitter\.com\/intent|linkedin\.com\/share|api\.whatsapp/i;
 const BLOCK=new Set('ADDRESS ARTICLE ASIDE BLOCKQUOTE BR DD DIV DL DT FIELDSET FIGCAPTION FIGURE FOOTER FORM H1 H2 H3 H4 H5 H6 HEADER HR LI MAIN NAV OL P PRE SECTION TABLE TD TH TR UL BUTTON'.split(' '));
 const num=s=>{const v=parseFloat(String(s).replace(/\./g,'').replace(',','.'));return isNaN(v)?null:v};
@@ -175,7 +221,7 @@ function lines(el){
 
 /* ---------- extrai campos de um card ---------- */
 function parseCard(ls,link){
-  const r={titulo:'',versao:'',ano:'',km:null,cidade:'',precoDe:null,preco:null,outros:'',link:link||''};
+  const r={transcricao:ls.map(l=>l.t).join(' | '),titulo:'',versao:'',ano:'',km:null,cidade:'',precoDe:null,preco:null,outros:'',link:link||''};
   const rest=[];let prices=[],prevLabel='';
   for(const {t,strike} of ls){
     let s=t,used=false;
@@ -187,11 +233,12 @@ function parseCard(ls,link){
       prices.push({v:num(m[1]),strike,de:/fipe|\bde\b|era|tabela/.test(lab)&&!/por/.test(s.slice(0,m.index).toLowerCase())});
       used=true;
     }
-    if(ps.length){s=s.replace(PRICE,(m,v,o,str)=>/\d+\s*x\s*(de)?\s*$/i.test(str.slice(Math.max(0,o-6),o))?m:'');if(!/\d+\s*x\s*(de)?\s*R\$/i.test(s))s=s.replace(/\b(fipe|por|de|a partir de)\s*:?/gi,'');s=s.trim();}
+    if(ps.length){s=s.replace(PRICE,(m,v,o,str)=>/\d+\s*x\s*(de)?\s*$/i.test(str.slice(Math.max(0,o-6),o))?m:'');if(!/\d+\s*x\s*(de)?\s*R\$/i.test(s)){s=s.replace(/\b(fipe|por|de|a partir de)\s*:/gi,' ');let o;do{o=s;s=s.replace(/(^|\s)(fipe|por|de|a partir de)\s*$/i,'').replace(/^\s*(fipe|por|de|a partir de)(\s|$)/i,'')}while(o!==s)}s=s.trim();}
     if(r.km==null){const k=s.match(/([\d.]+)\s*km\b/i);if(k){r.km=num(k[1]);s=s.replace(k[0],'').trim();used=true}}
     if(!r.ano){const a=s.match(/\b((?:19|20)\d{2})\s*\/\s*((?:19|20)\d{2})\b/)||(/^\s*(?:ano:?\s*)?((?:19|20)\d{2})\s*$/i.test(s)?s.match(/((?:19|20)\d{2})/):null);if(a){r.ano=a[2]?a[1]+'/'+a[2]:a[1];s=s.replace(a[0],'').trim();used=true}}
-    if(!r.cidade){const c=s.match(/^([A-Za-zÀ-ÿ' .]{3,}?)\s*[-\/–]\s*([A-Za-z]{2})$/);if(c){r.cidade=c[1].trim()+' - '+c[2].toUpperCase();s='';used=true}}
+    if(!r.cidade){const c=s.match(/^([A-Za-zÀ-ÿ' .]{3,}?)\s*(?:[-\/–]\s*([A-Za-z]{2})|\(\s*([A-Za-z]{2})\s*\))$/);if(c){r.cidade=c[1].trim()+' - '+(c[2]||c[3]).toUpperCase();s='';used=true}}
     prevLabel=t.length<20?t:'';
+    s=s.replace(/(^|\s)\d{1,3}\s*\/\s*\d{1,3}(?=\s|$)/g,' ').replace(/\bcomparando\b/gi,' ').replace(/\s+/g,' ').trim();
     s=s.replace(/^\s*(\+\s*)?compar(ar|e)\s+|\s+compar(ar|e)\s*$/i,'').replace(/^(favoritar|compartilhar)\s+|\s+(favoritar|compartilhar)$/i,'');
     s=s.replace(/^[|•·,\-–\s]+|[|•·,\-–\s]+$/g,'');
     if(!s||NOISE.test(s))continue;
@@ -324,7 +371,7 @@ function render(){
     if(k==='preco')return `<td class="n p">${esc(brl(x))}</td>`;
     if(k==='precoDe')return `<td class="n">${esc(brl(x))}</td>`;
     if(k==='km')return `<td class="n">${x==null?'':esc(x.toLocaleString('pt-BR'))}</td>`;
-    if(k==='outros')return `<td class="x">${esc(x)}</td>`;
+    if(k==='outros'||k==='transcricao')return `<td class="x">${esc(x)}</td>`;
     return `<td>${esc(x)}</td>`}).join('')+'</tr>').join('')
     :`<tr><td colspan="${COLS.length}" class="empty">${rows.length?'Nenhuma linha com esse filtro.':'Nada colado ainda.'}</td></tr>`;
   $('#stat').textContent=rows.length?`${v.length} de ${rows.length} linhas`:'';
