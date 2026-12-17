@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "slug": "tcees-decisao-4717-2026-parecer-previo-pedido-revisao",
+  "tribunal": "TCE-ES",
+  "tipo": "Decisão",
+  "numero": "TC-4717/2026",
+  "processo": "TC-02188/2026",
+  "orgao": "Plenário",
+  "relator": "Sebastião Carlos Ranna de Macedo",
+  "data": "2026-11-06",
+  "data_tipo": "publicado em",
+  "titulo": "Depois que o parecer prévio vai à Câmara, o ex-prefeito ainda pode pedir revisão ao TC?",
+  "tese": "Não. A lei orgânica e o regimento do TCEES vedam o pedido de revisão contra parecer prévio sobre contas anuais de governo, e o direito de petição também não serve para reabrir o caso. Com o trânsito em julgado do parecer, termina a atuação do Tribunal, e cabe à Câmara Municipal julgar as contas do prefeito, de forma independente.",
+  "contexto": "Pedido de revisão, com cautelar, de ex-prefeito de Conceição da Barra contra parecer prévio que recomendou a rejeição das contas de 2023, já enviado à Câmara para julgamento.",
+  "assuntos": [
+   "julgamento-contas-prefeito",
+   "separacao-poderes"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência n. 140",
+  "fonte_url": "https://diario.tcees.tc.br/edicao/2026/11/6/atos-plenario/outras-decisoes-plenario/noticia/86203"
+ }
+]
