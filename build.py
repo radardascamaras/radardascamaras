@@ -42,6 +42,11 @@ TRIBUNAIS = {
  'TCE-CE': ('tce-ce', 'Tribunal de Contas do Estado do Ceará'),
  'TCE-SC': ('tce-sc', 'Tribunal de Contas do Estado de Santa Catarina'),
  'TCE-MT': ('tce-mt', 'Tribunal de Contas do Estado de Mato Grosso'),
+ 'TCE-MS': ('tce-ms', 'Tribunal de Contas do Estado de Mato Grosso do Sul'),
+ 'TCE-PI': ('tce-pi', 'Tribunal de Contas do Estado do Piauí'),
+ 'TCE-RN': ('tce-rn', 'Tribunal de Contas do Estado do Rio Grande do Norte'),
+ 'TCE-SE': ('tce-se', 'Tribunal de Contas do Estado de Sergipe'),
+ 'TCE-TO': ('tce-to', 'Tribunal de Contas do Estado do Tocantins'),
 }
 MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 

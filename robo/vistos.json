@@ -6,7 +6,7 @@
   "ultimo": 140
  },
  "TCE-SP": {
-  "ultimo": 58
+  "ultimo": 59
  },
  "TCM-GO": {
   "urls": [
@@ -117,7 +117,8 @@
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/03/AC-CON-00004-22.pdf",
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2022/03/AC-CON-00003-22.pdf",
    "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00019-26.pdf",
-   "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00018-26.pdf"
+   "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00018-26.pdf",
+   "https://www.tcmgo.tc.br/site/wp-content/uploads/2017/06/AC-CON-00020-26.pdf"
   ]
  },
  "TCE-PR": {
@@ -267,5 +268,99 @@
  "TCE-AC": {
   "ultimo": 0,
   "nota": "Informativos 1º e 2º tri/2026 vistos em 11/12/2026, sem tema de câmara"
+ },
+ "TCM-RJ": {
+  "urls": [
+   "https://etcm.tcmrio.tc.br/Processo/ArquivoPublico/Boletim_016?auid=d0c1f78a-f59e-4406-8d6f-81763cde5801&cd=attachment&ctid=2377711&s=Boletim_016",
+   "https://etcm.tcmrio.tc.br/Processo/ArquivoPublico/Boletim_017?auid=0904307c-f1ec-478b-8380-e7ba54845b15&cd=attachment&ctid=2426734&s=Boletim_017",
+   "https://etcm.tcmrio.tc.br/Processo/ArquivoPublico/Boletim_018?auid=5f3ebc0d-a7d6-466a-af5d-705ca29fc411&cd=attachment&ctid=2486911&s=Boletim_018"
+  ],
+  "ultimo": 18,
+  "nota": "Boletim de Jurisprudência semestral em etcm.tcmrio.tc.br/tcmjuris/boletins/lista; n. 16-18 analisados em 21/12/2026, sem tema de câmara"
+ },
+ "TCM-SP": {
+  "urls": [
+   "https://portal.tcm.sp.gov.br/Management/InformeJurisprudencial/Documento/93?Download=True",
+   "https://portal.tcm.sp.gov.br/Management/InformeJurisprudencial/Documento/94?Download=True",
+   "https://portal.tcm.sp.gov.br/Management/InformeJurisprudencial/Documento/95?Download=True"
+  ],
+  "ultimo": 87,
+  "nota": "Boletim de Jurisprudência (portal.tcm.sp.gov.br/home/Informativos); n. 85-87 analisados em 21/12/2026, sem tema de câmara"
+ },
+ "TCE-PA": {
+  "urls": [
+   "https://www.tcepa.tc.br/images/pdf/informativos_jurispudencia/Informativo_TCE_Ano_10_Numero_1_Janeiro_a_Junho_de_2025.pdf",
+   "https://www.tcepa.tc.br/images/pdf/informativos_jurispudencia/Informativo_TCE_Ano_10_Numero_2_julho_a_dezembro_de_2025.pdf",
+   "https://www.tcepa.tc.br/images/pdf/informativos_jurispudencia/informativo_TCE_Ano_11_Numero_1_janeiro_a_junho_de_2026.pdf"
+  ],
+  "ultimo": "11-1",
+  "nota": "Informativo semestral (www.tcepa.tc.br/jurisdicionado/boletins-de-jurisprudencia); Ano 10 n.1-2 e Ano 11 n.1 analisados em 21/12/2026; tribunal só estadual"
+ },
+ "TCE-GO": {
+  "urls": [
+   "https://www.tce.go.gov.br/wp-content/uploads/2026/07/Boletim-Ano-VIII-no-30.pdf",
+   "https://www.tce.go.gov.br/wp-content/uploads/2026/10/Boletim-Ano-VIII-no-31.pdf",
+   "https://www.tce.go.gov.br/wp-content/uploads/2026/12/ANO_VIII_Edicao_32a_Outubro_Novembro-Assinado.pdf"
+  ],
+  "ultimo": 32,
+  "nota": "Boletim de Jurisprudência (www.tce.go.gov.br/publicacoes-oficiais/?tipo=boletins); n. 30-32 analisados em 21/12/2026; tribunal só estadual"
+ },
+ "TCE-MS": {
+  "urls": [
+   "https://portal-services.tce.ms.gov.br/portal-services/files/arquivo/nome/35745/11a8d45809a4d69b6ccbfe1a8679726e.pdf",
+   "https://portal-services.tce.ms.gov.br/portal-services/files/arquivo/nome/36022/b83676291d69e02c75b2ec790db6aa16.pdf",
+   "https://portal-services.tce.ms.gov.br/portal-services/files/arquivo/nome/36372/72a28a1bdbae71c843e465dd4e0a74c3.pdf"
+  ],
+  "ultimo": 72,
+  "nota": "Boletim de Jurisprudência mensal (www.tce.ms.gov.br/publicacoes/14); n. 70-72 analisados em 21/12/2026"
+ },
+ "TCE-RN": {
+  "urls": [
+   "https://www.tce.rn.gov.br/as/InformativoJurisprudencia/104/TCERN_BOLETIM_01_2025.pdf",
+   "https://www.tce.rn.gov.br/as/InformativoJurisprudencia/105/TCE_RN__BOLETIM_02__2025_nova_id_(1).pdf"
+  ],
+  "ultimo": "2025-02",
+  "nota": "Boletim de Jurisprudência bimestral; 01/2025 e 02/2025 analisados em 21/12/2026; edições posteriores devem estar em jurisprudencia.tce.rn.gov.br/informativos (não localizadas)"
+ },
+ "TCE-SE": {
+  "urls": [
+   "https://www.tce.se.gov.br/jurisprudencia/Boletins/Boletim%20de%20Jurisprud%C3%AAncia%20-%20Outubro%20-%20Dezembro%202025.pdf",
+   "https://www.tce.se.gov.br/jurisprudencia/Boletins/Boletim%20de%20Jurisprud%C3%AAncia%20%20-%20Abril%20-%20junho%20de%202025.pdf"
+  ],
+  "ultimo": "2025-4",
+  "nota": "Boletim trimestral (www.tce.se.gov.br/jurisprudencia/SitePages/boletim.aspx); abr-jun/2025 e out-dez/2025 analisados em 21/12/2026; edições de 2026 e jul-set/2025 não localizadas"
+ },
+ "TCE-PI": {
+  "urls": [
+   "https://www.tcepi.tc.br/wp-content/uploads/2026/10/Boletim-Setembro-2026.pdf",
+   "https://www.tcepi.tc.br/wp-content/uploads/2026/11/Boletim-Outubro-2026.pdf",
+   "https://www.tcepi.tc.br/wp-content/uploads/2026/12/boletim-novembro-2026.pdf"
+  ],
+  "ultimo": "2026-11",
+  "nota": "Boletim de Jurisprudência mensal (www.tcepi.tc.br/publicacoes/boletins-de-jurisprudencia/); set-nov/2026 analisados em 21/12/2026"
+ },
+ "TCE-TO": {
+  "urls": [
+   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-28.pdf",
+   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-29.pdf",
+   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-30.pdf"
+  ],
+  "ultimo": 30,
+  "nota": "Informativo de Jurisprudência mensal (jurisprudencia.tceto.tc.br/informativos); n. 28-30 analisados em 21/12/2026"
+ },
+ "TCU": {
+  "urls": [
+   "https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34124749",
+   "https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34162849",
+   "https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777"
+  ],
+  "ultimo": 613,
+  "nota": "Boletim de Jurisprudência; n. 611-613 analisados em 21/12/2026, sem tema de câmara"
+ },
+ "TCE-PB": {
+  "nota": "Não publica informativo de jurisprudência (verificado em 21/12/2026); só 2 súmulas antigas"
+ },
+ "TCE-MA": {
+  "nota": "Não publica informativo; Portal de Precedentes em precedentes.apps.tcema.tc.br/portal (verificado em 21/12/2026)"
  }
 }
