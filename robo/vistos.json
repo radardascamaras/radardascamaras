@@ -141,7 +141,7 @@
    "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-192-2026.htm",
    "https://www.tce.pr.gov.br/conteudo/boletim-informativo-de-jurisprudencia-n-%C2%BA-194-2026.htm"
   ],
-  "nota": "BJ 188 a 201 analisados em 14/12/2026 (páginas \"conteudo/...htm\" com o docx embutido); lista conferida em 22/12/2026, sem número novo"
+  "nota": "BJ 188 a 201 analisados em 14/12/2026 (páginas \"conteudo/...htm\" com o docx embutido); lista conferida em 28/12/2026, sem número novo"
  },
  "TCE-ES-jurisprudencia": {
   "urls": [
@@ -343,10 +343,11 @@
   "urls": [
    "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-28.pdf",
    "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-29.pdf",
-   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-30.pdf"
+   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-30.pdf",
+   "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-31.pdf"
   ],
-  "ultimo": 30,
-  "nota": "Informativo de Jurisprudência mensal (jurisprudencia.tceto.tc.br/informativos); n. 28-30 analisados em 21/12/2026"
+  "ultimo": 31,
+  "nota": "Informativo de Jurisprudência mensal (jurisprudencia.tceto.tc.br/informativos); n. 28-31 analisados (31 em 28/12/2026, por pedido à hospedagem)"
  },
  "TCU": {
   "urls": [
@@ -355,7 +356,7 @@
    "https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777"
   ],
   "ultimo": 613,
-  "nota": "Boletim de Jurisprudência; n. 611-613 analisados em 21/12/2026, sem tema de câmara"
+  "nota": "Boletim de Jurisprudência; n. 611-613 analisados em 21/12/2026, sem tema de câmara; portal conferido em 28/12/2026, sem número novo"
  },
  "TCE-PB": {
   "nota": "Não publica informativo de jurisprudência (verificado em 21/12/2026); só 2 súmulas antigas"
