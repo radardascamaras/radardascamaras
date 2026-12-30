@@ -3794,5 +3794,26 @@
   "escopo": "especifica",
   "fonte": "Informativo de Jurisprudência n. 30 (novembro/2026)",
   "fonte_url": "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-30.pdf"
+ },
+ {
+  "slug": "tceto-acordao-1471-2026-controle-interno-terceirizado-camara",
+  "tribunal": "TCE-TO",
+  "tipo": "Acórdão (representação)",
+  "numero": "Acórdão 1471/2026",
+  "processo": "15350/2025",
+  "orgao": "Pleno",
+  "relator": "André Luiz de Matos Gonçalves",
+  "data": "2026-12-11",
+  "data_tipo": "sessão de",
+  "titulo": "A Câmara pode contratar uma empresa para emitir pareceres e fazer o papel do controle interno?",
+  "tese": "Não. As funções centrais do controle interno (emitir pareceres sobre a regularidade dos atos de gestão, fazer auditorias que orientam decisões e definir o planejamento da gestão) são atividades típicas de Estado e não podem ser transferidas a particulares; só serviços acessórios ou de apoio podem ser contratados. Vale o que o contratado efetivamente faz, não o nome dado ao contrato. Autorizar essa contratação direta é erro grosseiro, e a existência de cotações de várias empresas mostra que não havia inviabilidade de competição para justificar a inexigibilidade.",
+  "contexto": "Representação sobre contratação direta (Dispensa nº 011/2025, R$ 39.360) de assessoria de controle interno por uma câmara municipal tocantinense, cuja contratada emitiu pareceres sobre atos da Câmara. O contrato foi julgado ilegal, com determinação de anulação e multa de R$ 4 mil ao então presidente da Câmara.",
+  "assuntos": [
+   "controle-interno",
+   "licitacoes-contratos"
+  ],
+  "escopo": "especifica",
+  "fonte": "Informativo de Jurisprudência n. 31 (dezembro/2026)",
+  "fonte_url": "https://jurisprudencia.tceto.tc.br/informativo/arquivo/informativo-31.pdf"
  }
 ]
